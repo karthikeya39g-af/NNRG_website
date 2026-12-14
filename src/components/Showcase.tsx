@@ -3,6 +3,53 @@ import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import { Monitor, Briefcase, Users, Target, Lightbulb, ArrowRight } from "lucide-react";
 
+/* ── Static Data (Extracted outside render function to avoid memory allocations) ── */
+const SHOWCASE_CARDS = [
+  {
+    title: "Industry-Focused Curriculum",
+    desc: "Our curriculum is designed in collaboration with industry trends, combining strong theoretical foundations with hands-on projects. Students learn modern technologies that prepare them for the future of AI, Data Science, and intelligent computing.",
+    img: "/images/card1.png",
+    icon: Target,
+    textColor: "text-brand-red",
+    bgColor: "bg-brand-red/10"
+  },
+  {
+    title: "Advanced Computing Labs",
+    desc: "Experience learning in cutting-edge laboratories equipped with over 400 Linux systems, high-performance computing resources, and specialized AI & Machine Learning environments that encourage experimentation and innovation.",
+    img: "/images/card2.png",
+    icon: Monitor,
+    textColor: "text-brand-blue",
+    bgColor: "bg-brand-blue/10"
+  },
+  {
+    title: "Research & Innovation",
+    desc: "Innovation is at the heart of our department. Students actively participate in research, hackathons, AI projects, robotics development, and technical competitions, transforming creative ideas into impactful solutions.",
+    img: "/images/card3.png",
+    icon: Lightbulb,
+    textColor: "text-brand-purple",
+    bgColor: "bg-brand-purple/10"
+  },
+  {
+    title: "Expert Faculty & Mentorship",
+    desc: "Learn from experienced faculty members who combine academic excellence with industry knowledge. Personalized mentorship, technical guidance, and continuous support help students grow both professionally and personally.",
+    img: "/images/card4.png",
+    icon: Users,
+    textColor: "text-indigo-600",
+    bgColor: "bg-indigo-600/10"
+  },
+  {
+    title: "Career & Placement Excellence",
+    desc: "From internships to campus placements, our Training & Placement Cell equips students with technical skills, interview preparation, and industry exposure, connecting them with leading recruiters and exciting career opportunities.",
+    img: "/images/card5.png",
+    icon: Briefcase,
+    textColor: "text-emerald-600",
+    bgColor: "bg-emerald-600/10"
+  }
+];
+
+// Duplicate cards once for infinite scroll loop
+const INFINITE_SHOWCASE_CARDS = [...SHOWCASE_CARDS, ...SHOWCASE_CARDS];
+
 export default function Showcase() {
   const [isVertPaused, setVertPaused] = useState(false);
   const vertTimeoutRef = useRef<any>(null);
@@ -17,11 +64,12 @@ export default function Showcase() {
     <>
       <style>{`
         @keyframes scroll-vertical {
-          0% { transform: translateY(0%); }
-          100% { transform: translateY(-50%); }
+          0% { transform: translate3d(0, 0%, 0); }
+          100% { transform: translate3d(0, -50%, 0); }
         }
         .animate-scroll-vertical {
           animation: scroll-vertical 35s linear infinite;
+          will-change: transform;
         }
       `}</style>
 
@@ -74,118 +122,39 @@ export default function Showcase() {
           </div>
 
           {/* Right Column (Auto-Rolling Vertical Marquee) */}
-          <div className="lg:w-[60%] xl:w-[65%] h-[600px] lg:h-[800px] overflow-hidden relative rounded-[24px] md:rounded-[40px]" style={{ maskImage: 'linear-gradient(to bottom, transparent, black 5%, black 95%, transparent)', WebkitMaskImage: 'linear-gradient(to bottom, transparent, black 5%, black 95%, transparent)' }}>
+          <div className="lg:w-[60%] xl:w-[65%] h-[min(750px,80vh)] overflow-hidden relative rounded-[24px] md:rounded-[40px]" style={{ maskImage: 'linear-gradient(to bottom, transparent, black 5%, black 95%, transparent)', WebkitMaskImage: 'linear-gradient(to bottom, transparent, black 5%, black 95%, transparent)' }}>
             <div
-              className="flex flex-col gap-6 md:gap-12 w-full animate-scroll-vertical cursor-pointer"
+              className="flex flex-col gap-6 md:gap-12 w-full animate-scroll-vertical cursor-pointer transform-gpu"
               style={{ animationPlayState: isVertPaused ? 'paused' : 'running' }}
               onClick={handleVertClick}
             >
-              {[
-                {
-                  title: "Industry-Focused Curriculum",
-                  desc: "Our curriculum is designed in collaboration with industry trends, combining strong theoretical foundations with hands-on projects. Students learn modern technologies that prepare them for the future of AI, Data Science, and intelligent computing.",
-                  img: "/images/card1.png",
-                  icon: Target,
-                  textColor: "text-brand-red",
-                  bgColor: "bg-brand-red/10"
-                },
-                {
-                  title: "Advanced Computing Labs",
-                  desc: "Experience learning in cutting-edge laboratories equipped with over 400 Linux systems, high-performance computing resources, and specialized AI & Machine Learning environments that encourage experimentation and innovation.",
-                  img: "/images/card2.png",
-                  icon: Monitor,
-                  textColor: "text-brand-blue",
-                  bgColor: "bg-brand-blue/10"
-                },
-                {
-                  title: "Research & Innovation",
-                  desc: "Innovation is at the heart of our department. Students actively participate in research, hackathons, AI projects, robotics development, and technical competitions, transforming creative ideas into impactful solutions.",
-                  img: "/images/card3.png",
-                  icon: Lightbulb,
-                  textColor: "text-brand-purple",
-                  bgColor: "bg-brand-purple/10"
-                },
-                {
-                  title: "Expert Faculty & Mentorship",
-                  desc: "Learn from experienced faculty members who combine academic excellence with industry knowledge. Personalized mentorship, technical guidance, and continuous support help students grow both professionally and personally.",
-                  img: "/images/card4.png",
-                  icon: Users,
-                  textColor: "text-indigo-600",
-                  bgColor: "bg-indigo-600/10"
-                },
-                {
-                  title: "Career & Placement Excellence",
-                  desc: "From internships to campus placements, our Training & Placement Cell equips students with technical skills, interview preparation, and industry exposure, connecting them with leading recruiters and exciting career opportunities.",
-                  img: "/images/card5.png",
-                  icon: Briefcase,
-                  textColor: "text-emerald-600",
-                  bgColor: "bg-emerald-600/10"
-                },
-                // Duplicate for seamless scroll loop
-                {
-                  title: "Industry-Focused Curriculum",
-                  desc: "Our curriculum is designed in collaboration with industry trends, combining strong theoretical foundations with hands-on projects. Students learn modern technologies that prepare them for the future of AI, Data Science, and intelligent computing.",
-                  img: "/images/card1.png",
-                  icon: Target,
-                  textColor: "text-brand-red",
-                  bgColor: "bg-brand-red/10"
-                },
-                {
-                  title: "Advanced Computing Labs",
-                  desc: "Experience learning in cutting-edge laboratories equipped with over 400 Linux systems, high-performance computing resources, and specialized AI & Machine Learning environments that encourage experimentation and innovation.",
-                  img: "/images/card2.png",
-                  icon: Monitor,
-                  textColor: "text-brand-blue",
-                  bgColor: "bg-brand-blue/10"
-                },
-                {
-                  title: "Research & Innovation",
-                  desc: "Innovation is at the heart of our department. Students actively participate in research, hackathons, AI projects, robotics development, and technical competitions, transforming creative ideas into impactful solutions.",
-                  img: "/images/card3.png",
-                  icon: Lightbulb,
-                  textColor: "text-brand-purple",
-                  bgColor: "bg-brand-purple/10"
-                },
-                {
-                  title: "Expert Faculty & Mentorship",
-                  desc: "Learn from experienced faculty members who combine academic excellence with industry knowledge. Personalized mentorship, technical guidance, and continuous support help students grow both professionally and personally.",
-                  img: "/images/card4.png",
-                  icon: Users,
-                  textColor: "text-indigo-600",
-                  bgColor: "bg-indigo-600/10"
-                },
-                {
-                  title: "Career & Placement Excellence",
-                  desc: "From internships to campus placements, our Training & Placement Cell equips students with technical skills, interview preparation, and industry exposure, connecting them with leading recruiters and exciting career opportunities.",
-                  img: "/images/card5.png",
-                  icon: Briefcase,
-                  textColor: "text-emerald-600",
-                  bgColor: "bg-emerald-600/10"
-                }
-              ].map((card, idx) => (
-                <div
-                  key={idx}
-                  className="bg-white/80 backdrop-blur-xl rounded-[24px] md:rounded-[40px] p-6 sm:p-8 md:p-10 shadow-[0_20px_40px_rgb(0,0,0,0.08)] border border-white/60 hover:border-brand-purple/40 transition-all overflow-hidden flex flex-col md:flex-row gap-6 md:gap-10 items-center w-full group"
-                >
-                  <div className="w-full md:w-[45%] aspect-[4/3] rounded-[16px] md:rounded-[32px] overflow-hidden relative shrink-0">
-                    <img src={card.img} alt={card.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
-                  </div>
+              {INFINITE_SHOWCASE_CARDS.map((card, idx) => {
+                const IconComponent = card.icon;
+                return (
+                  <div
+                    key={idx}
+                    className="bg-white/95 backdrop-blur-md rounded-[24px] md:rounded-[40px] p-6 sm:p-8 md:p-10 shadow-[0_20px_40px_rgb(0,0,0,0.08)] border border-white/60 hover:border-brand-purple/40 transition-all overflow-hidden flex flex-col md:flex-row gap-6 md:gap-10 items-center w-full group"
+                  >
+                    <div className="w-full md:w-[45%] aspect-[4/3] rounded-[16px] md:rounded-[32px] overflow-hidden relative shrink-0">
+                      <img src={card.img} alt={card.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none"></div>
+                    </div>
 
-                  <div className="w-full md:w-[55%] flex flex-col items-start">
-                    <div className={`mt-1 p-3 md:p-5 rounded-2xl md:rounded-3xl ${card.bgColor} ${card.textColor} transition-colors mb-4 md:mb-6`}>
-                      <card.icon className="w-6 h-6 md:w-9 md:h-9" />
-                    </div>
-                    <div>
-                      <h3 className="text-xl sm:text-2xl md:text-3xl font-bold font-poppins text-gray-900 mb-3 md:mb-4">{card.title}</h3>
-                      <p className="text-sm sm:text-base md:text-xl text-gray-600 font-inter leading-relaxed mb-4 md:mb-6">{card.desc}</p>
-                      <a href="#" className={`inline-flex items-center gap-2 text-base sm:text-lg md:text-xl font-bold hover:gap-4 transition-all ${card.textColor}`}>
-                        Learn More <ArrowRight className="w-5 h-5 md:w-6 md:h-6" />
-                      </a>
+                    <div className="w-full md:w-[55%] flex flex-col items-start">
+                      <div className={`mt-1 p-3 md:p-5 rounded-2xl md:rounded-3xl ${card.bgColor} ${card.textColor} transition-colors mb-4 md:mb-6`}>
+                        <IconComponent className="w-6 h-6 md:w-9 md:h-9" />
+                      </div>
+                      <div>
+                        <h3 className="text-xl sm:text-2xl md:text-3xl font-bold font-poppins text-gray-900 mb-3 md:mb-4">{card.title}</h3>
+                        <p className="text-sm sm:text-base md:text-xl text-gray-600 font-inter leading-relaxed mb-4 md:mb-6">{card.desc}</p>
+                        <a href="#" className={`inline-flex items-center gap-2 text-base sm:text-lg md:text-xl font-bold hover:gap-4 transition-all ${card.textColor}`}>
+                          Learn More <ArrowRight className="w-5 h-5 md:w-6 md:h-6" />
+                        </a>
+                      </div>
                     </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>
@@ -193,3 +162,4 @@ export default function Showcase() {
     </>
   );
 }
+

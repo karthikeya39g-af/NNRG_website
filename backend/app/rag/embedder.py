@@ -4,14 +4,30 @@ from app.core.config import settings
 from app.rag.chunker import TextChunk
 
 
-# Load the model only once when the application starts
-_embedding_model = SentenceTransformer(settings.EMBEDDING_MODEL)
+_embedding_model: SentenceTransformer | None = None
+
+
+def get_embedding_model() -> SentenceTransformer:
+    global _embedding_model
+    if _embedding_model is None:
+        try:
+            _embedding_model = SentenceTransformer(settings.EMBEDDING_MODEL)
+        except Exception as e:
+            print(f"⚠️ Network check failed when loading '{settings.EMBEDDING_MODEL}' ({e}). Falling back to local cache...")
+            try:
+                _embedding_model = SentenceTransformer(settings.EMBEDDING_MODEL, local_files_only=True)
+            except Exception as inner_e:
+                raise RuntimeError(
+                    f"Failed to load embedding model '{settings.EMBEDDING_MODEL}' locally and online."
+                ) from inner_e
+        print("⚡ Embedding model initialized successfully")
+    return _embedding_model
 
 
 class EmbeddingService:
-    def __init__(self) -> None:
-        self.model = _embedding_model
-        print("⚡ Embedding model initialized")
+    @property
+    def model(self) -> SentenceTransformer:
+        return get_embedding_model()
 
     def embed(self, text: str) -> list[float]:
         embedding = self.model.encode(

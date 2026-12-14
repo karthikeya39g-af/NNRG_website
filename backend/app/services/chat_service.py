@@ -1,12 +1,15 @@
+import inspect
 from app.ai.intent import IntentDetector
 from app.ai.memory import conversation_memory
 from app.rag.pipeline import RAGPipeline
+from app.ai.agent.agent import AIAgent
 from app.schemas.chat import ChatRequest, ChatResponse
 
 
 class ChatService:
     def __init__(self):
         self.pipeline = RAGPipeline()
+        self.agent = AIAgent()
 
     async def generate_response(
         self,
@@ -31,11 +34,18 @@ class ChatService:
                 response=response,
             )
 
-        # Generate RAG response
-        answer = await self.pipeline.generate(
-            question=question,
-            history=history,
-        )
+        # 1. Ask the AI Agent (Planner -> Tool Executor)
+        agent_result = await self.agent.process(question=question, history=history)
+
+        if agent_result.used_tool:
+            answer = agent_result.response
+        else:
+            # 2. Fallback to 4-Tier RAG Pipeline
+            pipeline_result = await self.pipeline.generate(
+                question=question,
+                history=history,
+            )
+            answer = pipeline_result.response
 
         # Save conversation
         conversation_memory.add(session_id, "user", question)
@@ -66,15 +76,26 @@ class ChatService:
             yield response
             return
 
-        # Stream RAG response
         chunks: list[str] = []
 
-        async for token in self.pipeline.stream_generate(
-            question=question,
-            history=history,
-        ):
-            chunks.append(token)
-            yield token
+        # 1. Ask the AI Agent Stream
+        agent_stream = self.agent.stream_process(question=question, history=history)
+        
+        # The first item yielded by stream_process is a boolean: True if a tool was used, False if not.
+        used_tool = await agent_stream.__anext__()
+        
+        if used_tool:
+            async for token in agent_stream:
+                chunks.append(token)
+                yield token
+        else:
+            # 2. Fallback to 4-Tier RAG Pipeline Stream
+            async for token in self.pipeline.stream_generate(
+                question=question,
+                history=history,
+            ):
+                chunks.append(token)
+                yield token
 
         answer = "".join(chunks)
 

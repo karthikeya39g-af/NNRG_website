@@ -3,7 +3,6 @@ from urllib.parse import urljoin
 from typing import List, Dict, Any
 
 from bs4 import BeautifulSoup
-import markdownify
 
 def clean_html(html_content: str) -> BeautifulSoup:
     """
@@ -16,7 +15,7 @@ def clean_html(html_content: str) -> BeautifulSoup:
         "nav", "header", "footer", "aside", "script", "style", "noscript", "iframe", "meta"
     ]
     unwanted_classes_ids = [
-        "menu", "sidebar", "navbar", "footer", "header", "social", "advertisement", "ads", "breadcrumb", "carousel", "slider"
+        "site-menu", "sidebar-menu", "top-navbar", "site-footer", "site-header", "social-share", "advertisement", "ads-banner", "breadcrumb", "carousel", "slider"
     ]
 
     for tag in soup.find_all(unwanted_tags):
@@ -74,13 +73,20 @@ def extract_metadata(soup: BeautifulSoup, url: str) -> Dict[str, Any]:
         "page_type": page_type
     }
 
+try:
+    import markdownify
+except ImportError:
+    markdownify = None
+
 def html_to_markdown(soup: BeautifulSoup) -> str:
     """
     Converts cleaned BeautifulSoup object to Markdown.
     """
-    # We use markdownify to convert html to markdown.
-    html_str = str(soup)
-    md_text = markdownify.markdownify(html_str, heading_style="ATX", escape_asterisks=False, escape_underscores=False)
+    if markdownify is not None:
+        html_str = str(soup)
+        md_text = markdownify.markdownify(html_str, heading_style="ATX", escape_asterisks=False, escape_underscores=False)
+    else:
+        md_text = soup.get_text(separator="\n\n")
     
     # Clean up excessive newlines
     lines = [line.strip() for line in md_text.splitlines() if line.strip()]

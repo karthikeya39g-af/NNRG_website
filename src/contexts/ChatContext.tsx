@@ -3,11 +3,14 @@ import React, {
   useContext,
   useState,
   useCallback,
+  useEffect,
   ReactNode,
 } from "react";
 
 import { ChatMessage } from "@/types/chat";
 import { ChatService } from "@/services/chat.service";
+
+const STORAGE_KEY = "nnrg_chat_history";
 
 interface ChatContextValue {
   isOpen: boolean;
@@ -28,6 +31,37 @@ export function ChatProvider({
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [isTyping, setIsTyping] = useState(false);
+  const [isHydrated, setIsHydrated] = useState(false);
+
+  // Load persisted chat history on mount
+  useEffect(() => {
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved) as Array<Omit<ChatMessage, "createdAt"> & { createdAt: string }>;
+        setMessages(
+          parsed.map((m) => ({
+            ...m,
+            createdAt: new Date(m.createdAt),
+          }))
+        );
+      }
+    } catch (err) {
+      console.error("Failed to load chat history:", err);
+    } finally {
+      setIsHydrated(true);
+    }
+  }, []);
+
+  // Save chat history whenever messages update
+  useEffect(() => {
+    if (!isHydrated) return;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(messages));
+    } catch (err) {
+      console.error("Failed to save chat history:", err);
+    }
+  }, [messages, isHydrated]);
 
   const toggleChat = useCallback(() => {
     setIsOpen((prev) => !prev);

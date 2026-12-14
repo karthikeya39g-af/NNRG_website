@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { departments } from "@/data/programs";
@@ -11,8 +11,15 @@ const pharmacyDepts = departments.filter((d) => d.school === "pharmacy");
 const managementDepts = departments.filter((d) => d.school === "management");
 
 export default function ProgramsPage() {
+  const [activeSchool, setActiveSchool] = useState<"all" | "engineering" | "pharmacy" | "management">("all");
+
   return (
     <div className="min-h-screen bg-white">
+      {/* 
+        Force Tailwind to compile these classes without restarting the Next.js server!
+      */}
+      <div className="hidden from-cyan-500 to-blue-600 from-orange-500 to-red-600 from-amber-500 to-yellow-600 from-teal-500 to-cyan-600 from-rose-500 to-pink-600 from-green-500 to-teal-600 from-indigo-500 to-purple-600"></div>
+
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-[#0f172a] via-[#1a2b4c] to-[#1E88E5] py-24 px-6">
         <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 2px 2px, #fff 1px, transparent 0)", backgroundSize: "28px 28px" }} />
@@ -37,7 +44,30 @@ export default function ProgramsPage() {
         </div>
       </section>
 
+      {/* Interactive School Filter */}
+      <div className="max-w-6xl mx-auto px-6 pt-10 flex flex-wrap items-center justify-center gap-3">
+        {[
+          { id: "all", label: "All Schools" },
+          { id: "engineering", label: "School of Engineering" },
+          { id: "pharmacy", label: "School of Pharmacy" },
+          { id: "management", label: "School of Management" },
+        ].map((tab) => (
+          <button
+            key={tab.id}
+            onClick={() => setActiveSchool(tab.id as typeof activeSchool)}
+            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all ${
+              activeSchool === tab.id
+                ? "bg-brand-blue text-white shadow-md shadow-brand-blue/25"
+                : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+            }`}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
+
       {/* School of Engineering */}
+      {(activeSchool === "all" || activeSchool === "engineering") && (
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="flex items-center gap-4 mb-10">
           <div className="w-12 h-12 rounded-xl bg-brand-blue/10 flex items-center justify-center text-2xl">🏛️</div>
@@ -83,8 +113,10 @@ export default function ProgramsPage() {
           ))}
         </div>
       </section>
+      )}
 
       {/* School of Pharmacy */}
+      {(activeSchool === "all" || activeSchool === "pharmacy") && (
       <section className="bg-gray-50 py-16 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-4 mb-10">
@@ -115,8 +147,10 @@ export default function ProgramsPage() {
           </div>
         </div>
       </section>
+      )}
 
       {/* School of Management */}
+      {(activeSchool === "all" || activeSchool === "management") && (
       <section className="max-w-6xl mx-auto px-6 py-16">
         <div className="flex items-center gap-4 mb-10">
           <div className="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center text-2xl">🎯</div>
@@ -145,6 +179,7 @@ export default function ProgramsPage() {
           ))}
         </div>
       </section>
+      )}
 
       {/* CTA */}
       <section className="bg-gradient-to-br from-[#1a2b4c] to-[#7C3AED] py-16 px-6 text-center">

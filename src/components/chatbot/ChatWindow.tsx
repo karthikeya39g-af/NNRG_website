@@ -39,13 +39,14 @@ function ChatWindowComponent() {
           }}
           className="
             fixed
-            bottom-24
-            right-6
+            bottom-20
+            right-4
+            sm:right-6
             z-50
             flex
-            h-[700px]
+            h-[min(700px,calc(100vh-6rem))]
             w-[400px]
-            max-w-[calc(100vw-2rem)]
+            max-w-[calc(100vw-1.5rem)]
             flex-col
             overflow-hidden
             rounded-3xl
@@ -53,7 +54,6 @@ function ChatWindowComponent() {
             border-gray-200
             bg-white
             shadow-2xl
-            sm:h-[700px]
             max-sm:bottom-0
             max-sm:right-0
             max-sm:h-[100dvh]

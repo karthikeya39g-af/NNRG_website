@@ -8,6 +8,15 @@ export interface Department {
   description: string;
   hodName: string;
   hodQualification: string;
+  hodDesignation?: string;
+  hodExperience?: string;
+  hodEmail?: string;
+  jntuhId?: string;
+  aicteId?: string;
+  institutionId?: string;
+  fdpCount?: number;
+  journalCount?: number;
+  conferenceCount?: number;
   vision: string;
   mission: string[];
   color: string;
@@ -68,8 +77,17 @@ export const departments: Department[] = [
     established: 2021,
     description:
       'The CSE (Data Science) program at NNRG prepares students to analyze and interpret complex data sets. The curriculum covers statistics, machine learning, big data analytics, data visualization, and database management. Students gain proficiency in tools like Python, R, Hadoop, and Tableau.',
-    hodName: 'Dr. P. Venkatesh',
-    hodQualification: 'Ph.D., M.Tech (CSE)',
+    hodName: 'Mrs. V. Indrani',
+    hodQualification: 'B.Tech(CSE), M.Tech(CSE), [Pursuing Ph.D]',
+    hodDesignation: 'HOD & Associate Professor',
+    hodExperience: '19 years',
+    hodEmail: 'indrani.v@cse.nnrg.edu.in',
+    jntuhId: '23150331-102456',
+    aicteId: '1-470793473',
+    institutionId: '24F5-1843',
+    fdpCount: 10,
+    journalCount: 9,
+    conferenceCount: 2,
     vision:
       'To be a leading department in Data Science education, empowering students to transform data into actionable insights.',
     mission: [

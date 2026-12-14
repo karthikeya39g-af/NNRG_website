@@ -87,17 +87,17 @@ export default function Contact() {
       {/* CONTACT SECTION */}
       <section id="contact" className="w-full py-24 relative overflow-hidden flex flex-col items-center">
         {/* Animated Neural Network Background Effect */}
+        <style>{`
+          @keyframes spin-cw { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+          @keyframes spin-ccw { 0% { transform: rotate(0deg); } 100% { transform: rotate(-360deg); } }
+          @keyframes pulse-glow { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(1.2); opacity: 1; } }
+          .animate-spin-cw { animation: spin-cw 150s linear infinite; will-change: transform; }
+          .animate-spin-ccw { animation: spin-ccw 100s linear infinite; will-change: transform; }
+          .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; will-change: transform, opacity; }
+        `}</style>
         <div className="absolute inset-0 z-0 flex items-center justify-center opacity-40 pointer-events-none">
-          <motion.div 
-            animate={{ rotate: 360 }} 
-            transition={{ duration: 150, repeat: Infinity, ease: "linear" }}
-            className="w-[800px] h-[800px] border border-brand-red/20 rounded-full absolute"
-          />
-          <motion.div 
-            animate={{ rotate: -360 }} 
-            transition={{ duration: 100, repeat: Infinity, ease: "linear" }}
-            className="w-[600px] h-[600px] border border-brand-blue/20 rounded-full absolute border-dashed"
-          />
+          <div className="w-[800px] h-[800px] border border-brand-red/20 rounded-full absolute animate-spin-cw transform-gpu" />
+          <div className="w-[600px] h-[600px] border border-brand-blue/20 rounded-full absolute border-dashed animate-spin-ccw transform-gpu" />
           <div className="absolute w-[1px] h-[1000px] bg-gradient-to-b from-transparent via-brand-red/30 to-transparent rotate-45" />
           <div className="absolute w-[1px] h-[1000px] bg-gradient-to-b from-transparent via-brand-blue/30 to-transparent -rotate-45" />
         </div>
@@ -138,11 +138,7 @@ export default function Contact() {
               {/* AI Core (Center) */}
               <div className="flex flex-col items-center text-center relative z-30 transform translate-y-4 sm:translate-y-8">
                 <div className="relative flex items-center justify-center">
-                  <motion.div 
-                    animate={{ scale: [1, 1.2, 1], opacity: [0.5, 1, 0.5] }} 
-                    transition={{ duration: 2, repeat: Infinity }}
-                    className="absolute w-24 h-24 sm:w-32 sm:h-32 bg-brand-red/20 rounded-full blur-xl"
-                  />
+                  <div className="absolute w-24 h-24 sm:w-32 sm:h-32 bg-brand-red/20 rounded-full blur-xl animate-pulse-glow transform-gpu" />
                   <motion.div 
                     whileHover={{ scale: 1.1, rotate: 180 }}
                     transition={{ duration: 0.5 }}
@@ -244,7 +240,7 @@ export default function Contact() {
       {/* Apply Modal */}
       {isApplyModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-          <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="bg-[#0f172a] border border-white/10 rounded-2xl p-8 max-w-md w-full relative shadow-[0_0_50px_rgba(239,68,68,0.1)]">
+          <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="bg-[#0f172a] border border-white/10 rounded-2xl p-6 sm:p-8 max-w-md w-full max-h-[90vh] overflow-y-auto relative shadow-[0_0_50px_rgba(239,68,68,0.1)]">
             <button onClick={() => setIsApplyModalOpen(false)} className="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors"><X size={24} /></button>
             <h3 className="text-2xl font-bold text-white mb-6">Apply Now</h3>
             <form onSubmit={handleApplySubmit} className="space-y-4">
@@ -264,7 +260,7 @@ export default function Contact() {
       {/* Tour Modal */}
       {isTourModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-          <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="bg-[#0f172a] border border-white/10 rounded-2xl p-8 max-w-md w-full relative shadow-[0_0_50px_rgba(56,189,248,0.1)]">
+          <motion.div initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="bg-[#0f172a] border border-white/10 rounded-2xl p-6 sm:p-8 max-w-md w-full max-h-[90vh] overflow-y-auto relative shadow-[0_0_50px_rgba(56,189,248,0.1)]">
             <button onClick={() => setIsTourModalOpen(false)} className="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors"><X size={24} /></button>
             <h3 className="text-2xl font-bold text-white mb-6">Book Campus Tour</h3>
             <form onSubmit={handleTourSubmit} className="space-y-4">

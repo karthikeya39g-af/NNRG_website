@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { mainNav } from "@/data/nav";
 
-/* ── Icon maps for mega-menus ─────────────────────────── */
+/* ── Icon maps for mega-menus (Static) ─────────────────────────── */
 const PROGRAM_ICONS: Record<string, React.ReactNode> = {
   CSE: <MonitorSmartphone size={18} />,
   "CSE (AI & ML)": <Cpu size={18} />,
@@ -40,7 +40,7 @@ const FACILITY_ICONS: Record<string, React.ReactNode> = {
   Clubs: <Leaf size={18} />,
 };
 
-/* ── Dropdown descriptions ────────────────────────────── */
+/* ── Dropdown descriptions (Static) ────────────────────────────── */
 const PROGRAM_DESCS: Record<string, string> = {
   CSE: "Core CS with software engineering",
   "CSE (AI & ML)": "Machine learning & deep learning",
@@ -73,6 +73,139 @@ const getGenericIcon = (label: string) => {
   if (l.includes("mail") || l.includes("erp") || l.includes("download") || l.includes("contact")) return <Globe size={16} />;
   return <ChevronRight size={16} />;
 };
+
+/* ── Mega-menu: Programs Component (Moved outside to prevent re-creation) ─── */
+const ProgramsMega = React.memo(({ item, index, keepOpen, close }: { item: typeof mainNav[0], index: number, keepOpen: () => void, close: () => void }) => {
+  const allDepts = item.children?.flatMap((c) =>
+    "children" in c && c.children ? c.children : [c]
+  ) ?? [];
+  return (
+    <div
+      className="absolute top-full left-1/2 -translate-x-1/2 z-[200]"
+      style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
+      onMouseEnter={keepOpen} onMouseLeave={close}
+    >
+      <div className="w-[min(680px,94vw)] max-h-[85vh] overflow-y-auto bg-white rounded-[18px] border border-[#E2E8F0]"
+        style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
+        <div className="px-6 pt-5 pb-3 border-b border-gray-100 flex items-center justify-between">
+          <div>
+            <h3 className="font-poppins font-bold text-[#1E293B] text-base">Programs Offered</h3>
+            <p className="text-xs text-gray-400 mt-0.5">Click a department to explore faculty, labs & curriculum</p>
+          </div>
+          <Link href="/programs" data-nav-level="sub" data-parent-index={index} className="text-xs font-semibold text-[#2563EB] hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]/50 rounded px-1 py-0.5 flex items-center gap-1">
+            View all <ChevronDown size={12} className="-rotate-90" />
+          </Link>
+        </div>
+        <div className="p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+          {allDepts.map((dept) => (
+            <Link key={dept.href} href={dept.href} data-nav-level="sub" data-parent-index={index}
+              className="group flex items-start gap-3 p-3 rounded-xl hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 transition-colors duration-150">
+              <div className="w-8 h-8 rounded-lg bg-[#EFF6FF] flex items-center justify-center text-[#2563EB] flex-shrink-0 group-hover:bg-[#2563EB] group-hover:text-white transition-colors">
+                {PROGRAM_ICONS[dept.label] ?? <GraduationCap size={16} />}
+              </div>
+              <div className="min-w-0">
+                <p className="text-[#1E293B] text-sm font-semibold leading-tight truncate">{dept.label}</p>
+                {PROGRAM_DESCS[dept.label] && (
+                  <p className="text-gray-400 text-[11px] mt-0.5 leading-tight line-clamp-1">{PROGRAM_DESCS[dept.label]}</p>
+                )}
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+});
+ProgramsMega.displayName = "ProgramsMega";
+
+/* ── Mega-menu: Facilities Component ─── */
+const FacilitiesMega = React.memo(({ item, index, keepOpen, close }: { item: typeof mainNav[0], index: number, keepOpen: () => void, close: () => void }) => (
+  <div
+    className="absolute top-full left-1/2 -translate-x-1/2 z-[200]"
+    style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
+    onMouseEnter={keepOpen} onMouseLeave={close}
+  >
+    <div className="w-[min(520px,94vw)] max-h-[85vh] overflow-y-auto bg-white rounded-[18px] border border-[#E2E8F0]"
+      style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
+      <div className="px-6 pt-5 pb-3 border-b border-gray-100">
+        <h3 className="font-poppins font-bold text-[#1E293B] text-base">Campus Facilities</h3>
+        <p className="text-xs text-gray-400 mt-0.5">World-class infrastructure for learning & growth</p>
+      </div>
+      <div className="p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+        {item.children?.map((child) => (
+          <Link key={child.href} href={child.href} data-nav-level="sub" data-parent-index={index}
+            className="group flex items-center gap-2.5 p-3 rounded-xl hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 transition-colors duration-150">
+            <div className="w-7 h-7 rounded-lg bg-[#EFF6FF] flex items-center justify-center text-[#2563EB] flex-shrink-0 group-hover:bg-[#2563EB] group-hover:text-white transition-colors">
+              {FACILITY_ICONS[child.label] ?? <Globe size={14} />}
+            </div>
+            <span className="text-[#1E293B] text-sm font-medium truncate">{child.label}</span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  </div>
+));
+FacilitiesMega.displayName = "FacilitiesMega";
+
+/* ── Standard floating dropdown Component ─── */
+const StandardDropdown = React.memo(({ item, index, keepOpen, close }: { item: typeof mainNav[0], index: number, keepOpen: () => void, close: () => void }) => {
+  const hasGrandchildren = item.children?.some(c => "children" in c && c.children);
+  const totalItems = item.children?.length || 0;
+  const isLarge = hasGrandchildren || totalItems > 5;
+  const isRightSide = item.label === "More" || item.label === "IQAC" || item.label === "Research & Innovation";
+  
+  return (
+    <div
+      className={`absolute top-full ${isRightSide ? 'right-0' : 'left-1/2 -translate-x-1/2'} z-[200]`}
+      style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
+      onMouseEnter={keepOpen} onMouseLeave={close}
+    >
+      <div className={`${isLarge ? 'w-[min(520px,94vw)]' : 'w-[min(256px,90vw)]'} max-h-[85vh] overflow-y-auto bg-white rounded-[18px] border border-[#E2E8F0]`}
+        style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
+        <div className={`p-4 ${isLarge ? 'grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-1' : 'flex flex-col space-y-1'}`}>
+          {item.children?.map((child) => {
+            const isExt = child.href.startsWith("http");
+            const hasGC = "children" in child && child.children;
+            return (
+              <div key={child.label} className={hasGC ? "col-span-1 mb-2" : ""}>
+                {hasGC ? (
+                  <>
+                    <p className="px-3 pt-2 pb-1.5 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-b border-gray-50 mb-1">{child.label}</p>
+                    <div className="space-y-0.5">
+                      {(child as any).children.map((gc: any) => (
+                        <Link key={gc.href} href={gc.href} data-nav-level="sub" data-parent-index={index}
+                          className="group flex items-center gap-2.5 px-3 py-2 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
+                          <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(gc.label)}</span>
+                          {gc.label}
+                        </Link>
+                      ))}
+                    </div>
+                  </>
+                ) : isExt ? (
+                  <a href={child.href} target="_blank" rel="noopener noreferrer" data-nav-level="sub" data-parent-index={index}
+                    className="group flex items-center justify-between px-3 py-2.5 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
+                    <div className="flex items-center gap-2.5">
+                      <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(child.label)}</span>
+                      {child.label}
+                    </div>
+                    <ExternalLink size={12} className="text-gray-400" />
+                  </a>
+                ) : (
+                  <Link href={child.href} data-nav-level="sub" data-parent-index={index}
+                    className="group flex items-center gap-2.5 px-3 py-2.5 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
+                    <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(child.label)}</span>
+                    {child.label}
+                  </Link>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+});
+StandardDropdown.displayName = "StandardDropdown";
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -129,145 +262,13 @@ export default function Navbar() {
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
-  /* ── Mega-menu: Programs ─── */
-  const ProgramsMega = ({ item, index }: { item: typeof mainNav[0], index: number }) => {
-    const allDepts = item.children?.flatMap((c) =>
-      "children" in c && c.children ? c.children : [c]
-    ) ?? [];
-    return (
-      <div
-        className="absolute top-full left-1/2 -translate-x-1/2 z-[200]"
-        style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
-        onMouseEnter={keepOpen} onMouseLeave={close}
-      >
-        <div className="w-[680px] bg-white rounded-[18px] border border-[#E2E8F0] overflow-hidden"
-          style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
-          <div className="px-6 pt-5 pb-3 border-b border-gray-100 flex items-center justify-between">
-            <div>
-              <h3 className="font-poppins font-bold text-[#1E293B] text-base">Programs Offered</h3>
-              <p className="text-xs text-gray-400 mt-0.5">Click a department to explore faculty, labs & curriculum</p>
-            </div>
-            <Link href="/programs" data-nav-level="sub" data-parent-index={index} className="text-xs font-semibold text-[#2563EB] hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB]/50 rounded px-1 py-0.5 flex items-center gap-1">
-              View all <ChevronDown size={12} className="-rotate-90" />
-            </Link>
-          </div>
-          <div className="p-4 grid grid-cols-3 gap-2">
-            {allDepts.map((dept) => (
-              <Link key={dept.href} href={dept.href} data-nav-level="sub" data-parent-index={index}
-                className="group flex items-start gap-3 p-3 rounded-xl hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 transition-colors duration-150">
-                <div className="w-8 h-8 rounded-lg bg-[#EFF6FF] flex items-center justify-center text-[#2563EB] flex-shrink-0 group-hover:bg-[#2563EB] group-hover:text-white transition-colors">
-                  {PROGRAM_ICONS[dept.label] ?? <GraduationCap size={16} />}
-                </div>
-                <div className="min-w-0">
-                  <p className="text-[#1E293B] text-sm font-semibold leading-tight truncate">{dept.label}</p>
-                  {PROGRAM_DESCS[dept.label] && (
-                    <p className="text-gray-400 text-[11px] mt-0.5 leading-tight line-clamp-1">{PROGRAM_DESCS[dept.label]}</p>
-                  )}
-                </div>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </div>
-    );
-  };
-
-  /* ── Mega-menu: Facilities ─── */
-  const FacilitiesMega = ({ item, index }: { item: typeof mainNav[0], index: number }) => (
-    <div
-      className="absolute top-full left-1/2 -translate-x-1/2 z-[200]"
-      style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
-      onMouseEnter={keepOpen} onMouseLeave={close}
-    >
-      <div className="w-[520px] bg-white rounded-[18px] border border-[#E2E8F0] overflow-hidden"
-        style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
-        <div className="px-6 pt-5 pb-3 border-b border-gray-100">
-          <h3 className="font-poppins font-bold text-[#1E293B] text-base">Campus Facilities</h3>
-          <p className="text-xs text-gray-400 mt-0.5">World-class infrastructure for learning & growth</p>
-        </div>
-        <div className="p-4 grid grid-cols-3 gap-2">
-          {item.children?.map((child) => (
-            <Link key={child.href} href={child.href} data-nav-level="sub" data-parent-index={index}
-              className="group flex items-center gap-2.5 p-3 rounded-xl hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 transition-colors duration-150">
-              <div className="w-7 h-7 rounded-lg bg-[#EFF6FF] flex items-center justify-center text-[#2563EB] flex-shrink-0 group-hover:bg-[#2563EB] group-hover:text-white transition-colors">
-                {FACILITY_ICONS[child.label] ?? <Globe size={14} />}
-              </div>
-              <span className="text-[#1E293B] text-sm font-medium truncate">{child.label}</span>
-            </Link>
-          ))}
-        </div>
-      </div>
-    </div>
-  );
-
-  /* ── Standard floating dropdown ─── */
-  const StandardDropdown = ({ item, index }: { item: typeof mainNav[0], index: number }) => {
-    // If it has grandchildren or many items, use a wider 2-column layout
-    const hasGrandchildren = item.children?.some(c => "children" in c && c.children);
-    const totalItems = item.children?.length || 0;
-    const isLarge = hasGrandchildren || totalItems > 5;
-    
-    // For dropdowns on the far right like "More" or "IQAC", keep them from overflowing
-    const isRightSide = item.label === "More" || item.label === "IQAC" || item.label === "Research & Innovation";
-    
-    return (
-      <div
-        className={`absolute top-full ${isRightSide ? 'right-0' : 'left-1/2 -translate-x-1/2'} z-[200]`}
-        style={{ paddingTop: '14px', paddingBottom: '15px', paddingLeft: '15px', paddingRight: '15px' }}
-        onMouseEnter={keepOpen} onMouseLeave={close}
-      >
-        <div className={`${isLarge ? 'w-[520px]' : 'w-64'} bg-white rounded-[18px] border border-[#E2E8F0] overflow-hidden`}
-          style={{ boxShadow: "0 15px 40px rgba(15,23,42,0.12)" }}>
-          <div className={`p-4 ${isLarge ? 'grid grid-cols-2 gap-x-6 gap-y-1' : 'flex flex-col space-y-1'}`}>
-            {item.children?.map((child) => {
-              const isExt = child.href.startsWith("http");
-              const hasGC = "children" in child && child.children;
-              return (
-                <div key={child.label} className={hasGC ? "col-span-1 mb-2" : ""}>
-                  {hasGC ? (
-                    <>
-                      <p className="px-3 pt-2 pb-1.5 text-[11px] font-bold text-gray-400 uppercase tracking-widest border-b border-gray-50 mb-1">{child.label}</p>
-                      <div className="space-y-0.5">
-                        {(child as any).children.map((gc: any) => (
-                          <Link key={gc.href} href={gc.href} data-nav-level="sub" data-parent-index={index}
-                            className="group flex items-center gap-2.5 px-3 py-2 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
-                            <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(gc.label)}</span>
-                            {gc.label}
-                          </Link>
-                        ))}
-                      </div>
-                    </>
-                  ) : isExt ? (
-                    <a href={child.href} target="_blank" rel="noopener noreferrer" data-nav-level="sub" data-parent-index={index}
-                      className="group flex items-center justify-between px-3 py-2.5 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
-                      <div className="flex items-center gap-2.5">
-                        <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(child.label)}</span>
-                        {child.label}
-                      </div>
-                      <ExternalLink size={12} className="text-gray-400" />
-                    </a>
-                  ) : (
-                    <Link href={child.href} data-nav-level="sub" data-parent-index={index}
-                      className="group flex items-center gap-2.5 px-3 py-2.5 text-sm text-[#1E293B] hover:text-[#2563EB] hover:bg-[#EFF6FF] focus:bg-[#EFF6FF] focus:text-[#2563EB] focus:outline-none focus:ring-2 focus:ring-[#2563EB]/50 rounded-xl transition-colors">
-                      <span className="text-gray-400 group-hover:text-[#2563EB] transition-colors">{getGenericIcon(child.label)}</span>
-                      {child.label}
-                    </Link>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-    );
-  };
-
   const getDropdown = (item: typeof mainNav[0], index: number) => {
     if (!item.children || activeMenu !== item.label) return null;
-    if (item.label === "Programs") return <ProgramsMega item={item} index={index} />;
-    if (item.label === "Facilities") return <FacilitiesMega item={item} index={index} />;
-    return <StandardDropdown item={item} index={index} />;
+    if (item.label === "Programs") return <ProgramsMega item={item} index={index} keepOpen={keepOpen} close={close} />;
+    if (item.label === "Facilities") return <FacilitiesMega item={item} index={index} keepOpen={keepOpen} close={close} />;
+    return <StandardDropdown item={item} index={index} keepOpen={keepOpen} close={close} />;
   };
+
 
   const handleKeyDown = useCallback((e: React.KeyboardEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;

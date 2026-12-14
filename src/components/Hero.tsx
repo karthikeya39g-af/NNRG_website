@@ -1,18 +1,22 @@
 "use client";
 import React from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="relative w-full h-[100vh] flex flex-col justify-center overflow-hidden bg-black">
+    <section className="relative w-full min-h-screen h-auto py-16 sm:py-24 flex flex-col justify-center overflow-hidden bg-black">
       {/* Background Image */}
       <div className="absolute inset-0 w-full h-full">
-        <img 
+        <Image 
           src="/images/nnrg-campus.png" 
           alt="NNRG Campus" 
-          className="w-full h-full object-cover object-[50%_80%]" 
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[50%_80%]" 
         />
       </div>
 
@@ -20,7 +24,8 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1d] via-[#0a0f1d]/50 to-transparent pointer-events-none"></div>
 
       {/* Content Layout - Centered Vertically */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 md:px-12 flex flex-col items-center text-center mt-20 md:mt-36">
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col items-center text-center mt-12 sm:mt-20 md:mt-28">
+
           
         <motion.h1 
           initial={{ opacity: 0, y: 30 }}
@@ -58,22 +63,31 @@ export default function Hero() {
           AI &bull; ML &bull; Big Data &bull; Cloud
         </motion.p>
 
-        {/* 3 Buttons */}
+        {/* 3 Interactive CTA Buttons */}
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.7 }}
           className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 sm:gap-6 w-full max-w-[280px] sm:max-w-none"
         >
-          <button className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-white text-black rounded-full font-bold text-base sm:text-lg shadow-[0_8px_24px_rgba(255,255,255,0.25)] hover:shadow-[0_12px_32px_rgba(255,255,255,0.4)] hover:-translate-y-1 transition-all flex items-center justify-center gap-2">
+          <Link
+            href="/programs"
+            className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-white text-black rounded-full font-bold text-base sm:text-lg shadow-[0_8px_24px_rgba(255,255,255,0.25)] hover:shadow-[0_12px_32px_rgba(255,255,255,0.4)] hover:-translate-y-1 transition-all flex items-center justify-center gap-2"
+          >
             🚀 Explore Programs
-          </button>
-          <button className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-transparent border-2 border-white/60 text-white rounded-full font-bold text-base sm:text-lg hover:bg-white/10 hover:border-white transition-all flex items-center justify-center gap-2">
+          </Link>
+          <Link
+            href="/curriculum"
+            className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-transparent border-2 border-white/60 text-white rounded-full font-bold text-base sm:text-lg hover:bg-white/10 hover:border-white hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
+          >
             📘 Curriculum
-          </button>
-          <button className="w-full sm:w-auto px-6 sm:px-6 py-3 sm:py-4 bg-transparent text-gray-300 rounded-full font-bold text-base sm:text-lg hover:text-white transition-all flex items-center justify-center gap-2 group">
+          </Link>
+          <Link
+            href="#contact"
+            className="w-full sm:w-auto px-6 sm:px-6 py-3 sm:py-4 bg-transparent text-gray-300 rounded-full font-bold text-base sm:text-lg hover:text-white transition-all flex items-center justify-center gap-2 group"
+          >
             Admissions <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-          </button>
+          </Link>
         </motion.div>
       </div>
 

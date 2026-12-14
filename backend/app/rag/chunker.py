@@ -89,9 +89,10 @@ class TextChunker:
                         if not part:
                             continue
 
+                        safe_title = re.sub(r'[^\w\-]', '_', title)
                         chunks.append(
                             TextChunk(
-                                id=f"{document['id']}_{title}_{chunk_index}",
+                                id=f"{document['id']}_{safe_title}_{chunk_index}",
                                 document_id=document["id"],
                                 url=document["url"],
                                 title=f"{document['title']} - {title}",

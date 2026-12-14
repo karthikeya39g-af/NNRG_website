@@ -18,8 +18,8 @@ class ConversationMemory:
             }
         )
 
-        # Keep only the last 10 messages
-        self.memory[session_id] = self.memory[session_id][-10:]
+        # Keep only the last 4 messages (2 conversation turns)
+        self.memory[session_id] = self.memory[session_id][-4:]
 
     def get(self, session_id: str) -> List[dict]:
         return self.memory.get(session_id, [])

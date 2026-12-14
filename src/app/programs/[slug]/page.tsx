@@ -28,8 +28,14 @@ export default function DepartmentPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero */}
-      <section className={`relative overflow-hidden bg-gradient-to-br ${dept.color} py-24 px-6`}>
-        <div className="absolute inset-0 bg-black/30" />
+      <section className={`relative overflow-hidden ${slug === 'cse-ds' ? 'bg-[#0f172a]' : `bg-gradient-to-br ${dept.color}`} py-24 px-6`}>
+        {slug === 'cse-ds' && (
+          <div 
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40" 
+            style={{ backgroundImage: "url('/images/chatgpt-banner.png')" }} 
+          />
+        )}
+        <div className="absolute inset-0 bg-black/40" />
         <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 2px 2px, #fff 1px, transparent 0)", backgroundSize: "28px 28px" }} />
         <div className="relative max-w-5xl mx-auto">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
