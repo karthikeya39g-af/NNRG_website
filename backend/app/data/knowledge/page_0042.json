@@ -1,89 +1,127 @@
 {
     "id": 42,
-    "url": "https://nnrg.edu.in/csebos.php",
-    "title": "BOS | Computer Science & Engineering ~ NNRG",
-    "headings": [],
-    "content": "ABOUT DEPARTMENT\nVISION, MISSION & PEOs\nPOs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nSTUDENT ACADEMIC PERFORMANCE\nFEEDBACK\nFAQ'S.No.\nName\nDesignation\nPosition\nDr. K. Rameswaraiah\nProfessor & HOD - CSE\nChairman\nDr. S Viswanadha Raju\nSenior Professor & Principal, University College Of Engineering, Jagtial\nUniversity Nominee Member\nDr. Salman Abdul Moiz\nProfessor, School of Computer and Information Sciences UoH, Hyderabad\nAcademic Council Nominee Member\nDr. Sanjaya Kumar Panda\nAssociate Professor, Dept. of Computer Science and Engineering NIT, Warangal.\nMr. A. Hari Prasad\nSr. Data Analyst, Capgemini, Hyderabad\nIndustry Nominee Member\nMr. K. Phani Kumar\nSr Consultant, HCL, Hyderabad\nDr. G. Sravan Kumar\nAssociate Professor & HOD - CSE(AI & ML)\nFaculty Member\nMrs. V. Indrani\nAssociate Professor & HOD - CSE(DS)\nDr. K. Srinivasa Babu\nProfessor, NNRG\n10\nDr. S. Sree Hari Raju\n11\nDr. A. Prasanthi\nAssociate Professor, NNRG\n12\nDr. P Santhi Priya\n13\nMr. A.Naveen\n14\nMr. B. Nagesh Kumar\nProject Manager, TCS, Hyderabad\nPostgraduate meritorious alumnus Member",
+    "url": "https://nnrg.edu.in/feedback/employer-online-classes.php",
+    "title": "Employer's Online Classes Feedback Form - NNRG (Hyderabad, India)",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Employer's Feedback on Online Teaching Mode *Mandatory * Name Of Employer : * Name Of The Organization : * Contact No : * Designation : * EmailId : * Name of the Department : --SELECT-- Computer Science & Engineering Electronics & Communication Engineering Electrical and Electronics Engineering Civil Engineering Mechanical Engineering School of Pharmacy School of Management Sciences"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
+        }
+    ],
+    "content": "Login\nEmployer's Feedback on Online Teaching Mode\n*Mandatory\nName Of Employer :\nName Of The Organization :\nContact No :\nDesignation :\nEmailId :\nName of the Department :\n--SELECT--\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nSchool of Pharmacy\nSchool of Management Sciences\n1:\nStrongly Disagree\n2:\nDisagree\n3:\nStatisfied\n4:\nAgree\n5:\nStrongly Agree\nSNo\nContent\nOnline education in professional programs helps the students to learn effectively\nOnline education improves skill set of the students\nIndustry prefers partial on line teaching/learning in educational institutions\nOnline education improves overall personality development of the students\nOnline education brings more opportunities to the students\nWhich type of Teaching Mode preferable for future?\nOnline\nOffline\nBoth\nSuggestions If Any :\nDesign & Developed by\nDepartment of CSE,NNRG.\nCopyright © 2020.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/HEADER.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0166_header.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "Online education in professional programs helps the students to learn effectively",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Online education improves skill set of the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Industry prefers partial on line teaching/learning in educational institutions",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Online education improves overall personality development of the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Online education brings more opportunities to the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/feedback/employer-online-classes.php",
+        "last_modified": ""
+    },
     "links": [
         {
-            "text": "ABOUT DEPARTMENT",
-            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
-        },
-        {
-            "text": "VISION, MISSION & PEOs",
-            "url": "https://nnrg.edu.in/cse-vision-mission.php"
-        },
-        {
-            "text": "POs & PSOs",
-            "url": "https://nnrg.edu.in/cse_po_pso.php"
-        },
-        {
-            "text": "BOARD OF STUDIES",
-            "url": "https://nnrg.edu.in/csebos.php"
-        },
-        {
-            "text": "COURSE STRUCTURE",
-            "url": "https://nnrg.edu.in/csesyllabus.php"
-        },
-        {
-            "text": "COURSE OUTCOMES",
-            "url": "https://nnrg.edu.in/PDF\\CO\\cse\\cse_cos.pdf"
-        },
-        {
-            "text": "POs & PSOs ATTAINMENT",
-            "url": "https://nnrg.edu.in/PDF\\CSEPOsPSOsAttainment.pdf"
-        },
-        {
-            "text": "DEPARTMENT HEAD PROFILE",
-            "url": "https://nnrg.edu.in/cseheadprofile.php"
-        },
-        {
-            "text": "DEPARTMENT FACULTY",
-            "url": "https://nnrg.edu.in/csestaff.php"
-        },
-        {
-            "text": "DEPARTMENT LABS",
-            "url": "https://nnrg.edu.in/cselabs.php"
-        },
-        {
-            "text": "DEPARTMENT ACTIVITIES",
-            "url": "https://nnrg.edu.in/cseevents.php"
-        },
-        {
-            "text": "FACULTY ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csefacultyachievement.php"
-        },
-        {
-            "text": "STUDENTS ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csestudentachievements.php"
-        },
-        {
-            "text": "STUDENT ACADEMIC PERFORMANCE",
-            "url": "https://nnrg.edu.in/spr/"
-        },
-        {
-            "text": "FEEDBACK",
-            "url": "https://nnrg.edu.in/csefd.php"
-        },
-        {
-            "text": "FAQ'S",
-            "url": "https://nnrg.edu.in/faq.php"
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/login.php"
         }
     ],
     "metadata": {
-        "url": "https://nnrg.edu.in/csebos.php",
+        "url": "https://nnrg.edu.in/feedback/employer-online-classes.php",
         "domain": "nnrg.edu.in",
-        "title": "BOS | Computer Science & Engineering ~ NNRG",
-        "word_count": 180,
-        "character_count": 1219,
+        "title": "Employer's Online Classes Feedback Form - NNRG (Hyderabad, India)",
+        "word_count": 137,
+        "character_count": 967,
         "reading_time_minutes": 1,
-        "heading_count": 0,
-        "link_count": 16,
+        "heading_count": 2,
+        "link_count": 1,
         "department": "Computer Science",
-        "category": "Departments",
+        "category": "Admissions",
         "language": "en",
-        "crawled_at": "2026-07-18T19:36:47.224950"
+        "crawled_at": "2026-12-27T07:43:06.113279"
     },
-    "checksum": "5e16b039b96a0befd5277aaba86ea2fc3f2fc0842bbc31680cb70e3b2b460141",
-    "saved_at": "2026-07-18T19:36:47.225009"
+    "checksum": "ff67379a1d835281a0878ccc6a9531f0b6f11a0ebc1a3afb45ef44214e3565b2",
+    "saved_at": "2026-12-27T07:49:32.388432+00:00"
 }

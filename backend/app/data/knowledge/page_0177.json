@@ -1,0 +1,73 @@
+{
+    "id": 177,
+    "url": "https://nnrg.edu.in/recruitment/",
+    "title": "NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Application Form"
+        }
+    ],
+    "content": "Login\nApplication Form\nPosition Applied for\nChoose option\nDirector\nProfessor\nAssociate Professor\nAssistant Professor\nAdministrative Officer\nRegistrar\nLab Assistant/Programmer/Technicians/System Admin\nOthers\nDepartment\nComputer Science and Engineering\nElectronics and Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nHumanities and Sciences\nPharmacy\nManagement Sciences\nName (as per SSC)\nGender\nMale\nFemale\nHighest Qualification\nTotal Experience\nPG Specialization\nPercentage / CGPA\nUG Specialization\nEmail\nPhone Number\nUpload Resume\nSubmit\n* Qualifications and Pay scale as per AICTE norms\nEligibility Norms for Recruitment",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/recruitment/NNRG-LOGO.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "85%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3233_nnrg-logo.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [
+        {
+            "text": "Eligibility Norms for Recruitment",
+            "url": "https://nnrg.edu.in/recruitment/./guidelines/Normsforrecruitemnetdrive2022.pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "Colorlib Templates",
+        "keywords": "Colorlib Templates",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/recruitment/login.php"
+        },
+        {
+            "text": "Eligibility Norms for Recruitment",
+            "url": "https://nnrg.edu.in/recruitment/./guidelines/Normsforrecruitemnetdrive2022.pdf"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/recruitment/",
+        "domain": "nnrg.edu.in",
+        "title": "NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 81,
+        "character_count": 679,
+        "reading_time_minutes": 1,
+        "heading_count": 1,
+        "link_count": 2,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:07.946090"
+    },
+    "checksum": "dbf1d4fff39346c2a8f6a08d7d83483bc891027475bc8b008e43e7ddc44bb10b",
+    "saved_at": "2026-12-27T07:49:32.596462+00:00"
+}

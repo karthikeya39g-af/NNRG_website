@@ -1,0 +1,62 @@
+{
+    "id": 178,
+    "url": "https://nnrg.edu.in/bcategory/index.php",
+    "title": "NNRG ~ B-Category Registration form",
+    "headings": [
+        {
+            "level": "H3",
+            "text": "Admission Registration form for B-Category"
+        }
+    ],
+    "content": "Admission Registration form for B-Category\nApplication Date :\nName (as per SSC)\nFather's Name\nGender\nMale\nFemale\nApplied For :\n--SELECT--\nB-Tech\nB-Pharmacy\nIntermediate Marks / Grade\nI YEAR\nII YEAR\nTotal Marks Obtained\nEAMCET / JEE\nHall Ticket No\nRank\nJEE\nAdmission Required in Course & Branch\n1st option\nCSE(AI&ML)\nCSE(Data Science)\nECE\nCivil\n2nd option\nAadhaar Number\nEmail\nStudent Mobile Number\nParent Mobile Number\nAddress for Communication\nPinCode\nSubmit\nCopyright ©\n2019\nNalla Narasimha Reddy Education Society's Group of Institutions - Integrated Campus.\nADMISSION ENQUIRY:\n040 29705282\nadminssions@nnrg.edu.in",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/bcategory/nnrg-logo.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "65%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3234_nnrg-logo.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [],
+    "contact_info": {
+        "emails": [
+            "adminssions@nnrg.edu.in"
+        ],
+        "phones": [
+            "040 29705282"
+        ],
+        "social_links": []
+    },
+    "meta": {
+        "description": "NNRG-B-Category",
+        "keywords": "NNRG-B-Category",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/bcategory/index.php",
+        "domain": "nnrg.edu.in",
+        "title": "NNRG ~ B-Category Registration form",
+        "word_count": 90,
+        "character_count": 617,
+        "reading_time_minutes": 1,
+        "heading_count": 1,
+        "link_count": 0,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:08.414507"
+    },
+    "checksum": "c5d380317727b7a8f73def1c5fc86f9a56d75a4067adbedc29319c3616bb13f0",
+    "saved_at": "2026-12-27T07:49:32.596560+00:00"
+}

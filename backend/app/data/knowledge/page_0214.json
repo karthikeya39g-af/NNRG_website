@@ -1,0 +1,62 @@
+{
+    "id": 214,
+    "url": "https://nnrg.edu.in/feedback/signin.php",
+    "title": "Login - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H4",
+            "text": "FEEDBACK REPORTS"
+        },
+        {
+            "level": "H3",
+            "text": "Login"
+        }
+    ],
+    "content": "FEEDBACK REPORTS\nLogin\nUser Name :\nPassword :\nDesign & Developed by\nDepartment of CSE,NNRG.\nCopyright © 2020.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/HEAD.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "60%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3141_head.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/signin.php",
+        "domain": "nnrg.edu.in",
+        "title": "Login - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 18,
+        "character_count": 109,
+        "reading_time_minutes": 1,
+        "heading_count": 2,
+        "link_count": 0,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:38.103356"
+    },
+    "checksum": "d83092cacc49028afe48bb8087990b29a4191fa7a318bc2c9f86e666085e80bd",
+    "saved_at": "2026-12-27T07:49:32.652914+00:00"
+}

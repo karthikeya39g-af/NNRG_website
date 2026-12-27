@@ -1,0 +1,60 @@
+{
+    "start_url": "https://nnrg.edu.in",
+    "full_crawl": true,
+    "started_at": "2026-12-27T07:42:39.358555+00:00",
+    "finished_at": "2026-12-27T07:49:32.654001+00:00",
+    "duration_seconds": 413.3,
+    "total_pages_extracted": 215,
+    "total_failed_urls": 6,
+    "total_unique_images": 4103,
+    "downloaded_images": 3920,
+    "total_unique_documents": 2019,
+    "categories": {
+        "Departments": 170,
+        "Placements": 8,
+        "Admissions": 20,
+        "Research": 2,
+        "Facilities": 1,
+        "Events": 10,
+        "General": 4
+    },
+    "departments": {
+        "Computer Science": 126,
+        "null": 43,
+        "EEE": 9,
+        "ECE": 6,
+        "Artificial Intelligence": 22,
+        "Mechanical Engineering": 4,
+        "Civil Engineering": 2,
+        "Data Science": 3
+    },
+    "knowledge_dir": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/knowledge",
+    "images_dir": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images",
+    "build_dir": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/site_build",
+    "failed_urls": [
+        {
+            "url": "https://nnrg.edu.in/clubs.php",
+            "error": "404 Client Error: Not Found for url: https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/Placement/landmark.jp",
+            "error": "404 Client Error: Not Found for url: https://nnrg.edu.in/images/Placement/landmark.jp"
+        },
+        {
+            "url": "https://nnrg.edu.in/successstories.php",
+            "error": "404 Client Error: Not Found for url: https://nnrg.edu.in/successstories.php"
+        },
+        {
+            "url": "https://nnrg.edu.in/sss/login.php",
+            "error": "404 Client Error: Not Found for url: https://nnrg.edu.in/sss/login.php"
+        },
+        {
+            "url": "https://nnrg.edu.in/PDF/events/mech",
+            "error": "403 Client Error: Forbidden for url: https://nnrg.edu.in/PDF/events/mech/"
+        },
+        {
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy",
+            "error": "403 Client Error: Forbidden for url: https://nnrg.edu.in/PDF/events/Pharmacy/"
+        }
+    ]
+}

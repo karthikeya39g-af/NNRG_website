@@ -10,23 +10,25 @@ const campusFacilities = [
   {
     id: "library",
     icon: BookOpen,
+    image: "/images/nnrg/facility-library.jpg",
     title: "Central Library",
     color: "text-brand-blue",
     bg: "bg-brand-blue/10",
     border: "border-brand-blue",
-    desc: "The main aim of the Library is to provide necessary support for teaching, learning, and research activities by creating state-of-the-art infrastructure. The library has a vast collection of books, journals, e-books, and digital resources including NPTEL, DELNET, and INFLIBNET access.",
-    stats: [{ label: "Books", value: "50,000+" }, { label: "Journals", value: "200+" }, { label: "E-resources", value: "1,00,000+" }],
+    desc: "Spread over 1,000 Sqm with separate lending, reading, journal, and digital library sections. Open 8:30 AM to 5:00 PM on all working days with an open-access system, DELNET/INFLIBNET/NPTEL access, 30,000 books, 228 print journals, and 600 online journals.",
+    stats: [{ label: "Books", value: "30,000" }, { label: "Print Journals", value: "228" }, { label: "Online Journals", value: "600" }],
     link: "https://nnrg.edu.in/central-library.php",
   },
   {
     id: "digital",
     icon: Wifi,
+    image: "/images/nnrg/gallery/academic_03.jpg",
     title: "Digital Library",
     color: "text-brand-purple",
     bg: "bg-brand-purple/10",
     border: "border-brand-purple",
-    desc: "Our digital library uses the latest technology for the prosperity of students. We provide access to a large number of journals over the internet. Students can access NPTEL video lectures, e-books, online databases, and research repositories 24×7.",
-    stats: [{ label: "Online Journals", value: "3,000+" }, { label: "E-books", value: "5,000+" }, { label: "Video Lectures", value: "10,000+" }],
+    desc: "Our digital library provides high-speed internet access to e-journals, NPTEL video lectures, e-books, and online research databases for students and faculty.",
+    stats: [{ label: "Online Journals", value: "600+" }, { label: "CD / DVDs", value: "500" }, { label: "Project Reports", value: "400" }],
     link: "https://nnrg.edu.in/digital-library.php",
   },
   {
@@ -36,35 +38,38 @@ const campusFacilities = [
     color: "text-brand-red",
     bg: "bg-brand-red/10",
     border: "border-brand-red",
-    desc: "Well-equipped seminar halls with modern audio-visual systems, projectors, and video conferencing facilities. These halls are used for conferences, workshops, guest lectures, and departmental events throughout the year.",
+    desc: "Well-equipped seminar halls with modern audio-visual systems, projectors, and video conferencing facilities. These halls host conferences, workshops, guest lectures, and departmental events throughout the year.",
     stats: [{ label: "Capacity", value: "500 seats" }, { label: "AC Halls", value: "3" }, { label: "Mini Rooms", value: "10+" }],
     link: "https://nnrg.edu.in/seminar-hall.php",
   },
   {
     id: "sports",
     icon: Trophy,
+    image: "/images/nnrg/facility-sports.jpg",
     title: "Sports & Games",
     color: "text-brand-orange",
     bg: "bg-brand-orange/10",
     border: "border-brand-orange",
-    desc: "NNRG believes in all-round development of students. The campus has extensive sports facilities including cricket ground, basketball court, volleyball court, badminton court, chess room, carrom, and indoor games areas.",
+    desc: "NNRG encourages both outdoor and indoor games with spacious green grounds and sports facilities for Cricket, Basketball, Volleyball, Throwball, Football, Kabaddi, Kho-Kho, Chess, and Carrom.",
     stats: [{ label: "Sports Events/Year", value: "20+" }, { label: "Outdoor Courts", value: "5+" }, { label: "Indoor Games", value: "10+" }],
     link: "https://nnrg.edu.in/sports-and-games.php",
   },
   {
     id: "hostel",
     icon: Home,
+    image: "/images/nnrg/facility-hostel.jpg",
     title: "Girls Hostel",
     color: "text-brand-blue",
     bg: "bg-brand-blue/10",
     border: "border-brand-blue",
-    desc: "The campus hostel offers boarding facility for outstation candidates. The institution provides girls with round-the-clock security and emergency care with 24×7 supervision. The hostel provides comfortable accommodation with nutritious meals three times a day.",
-    stats: [{ label: "Capacity", value: "300 students" }, { label: "Security", value: "24×7" }, { label: "Meals", value: "3 times/day" }],
+    desc: "Located in a 2-acre campus with spacious rooms, study room, solar hot water, treated RO drinking water, entertainment hall, visitors lounge, 24/7 security & medical care (with dedicated vehicle), and a ragging-free environment. Hostel Warden: A. Vijaya Laxmi.",
+    stats: [{ label: "Campus Area", value: "2 Acres" }, { label: "Security & Medical", value: "24×7" }, { label: "Water & Meals", value: "RO + 3x/day" }],
     link: "https://nnrg.edu.in/girls-hostel.php",
   },
   {
     id: "transport",
     icon: Bus,
+    image: "/images/nnrg/facility-transport.jpg",
     title: "Transportation",
     color: "text-brand-purple",
     bg: "bg-brand-purple/10",
@@ -76,6 +81,7 @@ const campusFacilities = [
   {
     id: "cafeteria",
     icon: UtensilsCrossed,
+    image: "/images/nnrg/facility-cafeteria.jpg",
     title: "Cafeteria",
     color: "text-brand-red",
     bg: "bg-brand-red/10",
@@ -158,9 +164,17 @@ export default function Facilities() {
               className={`bg-white rounded-3xl shadow-md border-l-4 ${facility.border} overflow-hidden`}
             >
               <div className="grid md:grid-cols-3">
-                {/* Icon Column */}
+                {/* Icon / Photo Column */}
                 <div className={`${facility.bg} p-8 flex flex-col items-center justify-center text-center`}>
-                  <facility.icon className={facility.color} size={48} />
+                  {"image" in facility && facility.image ? (
+                    <img
+                      src={facility.image as string}
+                      alt={facility.title}
+                      className="w-20 h-20 rounded-2xl object-cover shadow-md border-2 border-white"
+                    />
+                  ) : (
+                    <facility.icon className={facility.color} size={48} />
+                  )}
                   <h3 className="text-xl font-bold text-gray-900 mt-4 mb-5">{facility.title}</h3>
                   <div className="grid grid-cols-3 gap-2 w-full">
                     {facility.stats.map((stat, j) => (

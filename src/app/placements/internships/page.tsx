@@ -11,7 +11,20 @@ const internshipTypes = [
   { title: "Research Internship", duration: "Variable", timing: "Any Semester", desc: "Research-oriented internships at IITs, NITs, and research labs under IIIC coordination.", icon: "🔬" },
 ];
 
-const companies = ["TCS", "Infosys", "Wipro", "HCL", "Cognizant", "Capgemini", "Tech Mahindra", "Amazon", "IBM", "Zoho", "Deloitte", "NTT Data"];
+const companies = [
+  "Insemi Technology Services Pvt. Ltd.",
+  "Containe Technologies Limited",
+  "Sipani Defence Technologies LLP",
+  "Prasunet Pvt. Ltd.",
+  "SIMCO Calibration & Testing",
+  "Zest IoT",
+  "SiValley",
+  "Rodeo Car Experts",
+  "Zepto",
+  "TCS",
+  "Infosys",
+  "IBM SkillsBuild",
+];
 
 export default function InternshipsPage() {
   return (

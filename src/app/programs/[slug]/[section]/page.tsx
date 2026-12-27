@@ -87,8 +87,12 @@ export default function DeptSectionPage() {
                   transition={{ delay: i * 0.07 }}
                   className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex gap-5"
                 >
-                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${dept.color} flex items-center justify-center text-2xl flex-shrink-0`}>
-                    👤
+                  <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${dept.color} flex items-center justify-center text-2xl flex-shrink-0 overflow-hidden`}>
+                    {f.photo ? (
+                      <img src={f.photo} alt={f.name} className="w-full h-full object-cover object-top" />
+                    ) : (
+                      "👤"
+                    )}
                   </div>
                   <div className="flex-1">
                     <h3 className="font-bold text-gray-900 text-lg">{f.name}</h3>
@@ -113,8 +117,12 @@ export default function DeptSectionPage() {
             <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
               className="bg-white rounded-2xl shadow-lg p-8">
               <div className="flex gap-6 mb-8">
-                <div className={`w-24 h-24 rounded-2xl bg-gradient-to-br ${dept.color} flex items-center justify-center text-4xl flex-shrink-0`}>
-                  👨‍🏫
+                <div className={`w-24 h-24 rounded-2xl bg-gradient-to-br ${dept.color} flex items-center justify-center text-4xl flex-shrink-0 overflow-hidden`}>
+                  {dept.hodPhoto ? (
+                    <img src={dept.hodPhoto} alt={dept.hodName} className="w-full h-full object-cover object-top" />
+                  ) : (
+                    "👨‍🏫"
+                  )}
                 </div>
                 <div>
                   <p className="text-sm font-bold text-gray-400 uppercase tracking-wider mb-1">Head of Department</p>

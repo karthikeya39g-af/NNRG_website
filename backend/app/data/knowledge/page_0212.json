@@ -1,0 +1,172 @@
+{
+    "id": 212,
+    "url": "https://nnrg.edu.in/feedback/fdParent.php",
+    "title": "Parent Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Parent Feedback Cum Suggestions *Mandatory * Name Of Parent/Guardian : Contact No : Email-Id : Working Details : * Name of the Student : * Roll No : * Name of the Department : --SELECT-- Computer Science & Engineering Electronics & Communication Engineering Electrical and Electronics Engineering Civil Engineering Mechanical Engineering School of Pharmacy School of Management Sciences * Year : --SELECT-- I-YEAR II-YEAR III-YEAR IV-YEAR"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
+        }
+    ],
+    "content": "Login\nParent Feedback Cum Suggestions\n*Mandatory\nName Of Parent/Guardian :\nContact No :\nEmail-Id :\nWorking Details :\nName of the Student :\nRoll No :\nName of the Department :\n--SELECT--\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nSchool of Pharmacy\nSchool of Management Sciences\nYear :\nI-YEAR\nII-YEAR\nIII-YEAR\nIV-YEAR\n1:\nUnsatisfactory\n2:\nPoor\n3:\nModerate\n4:\nGood\n5:\nExcellent\nPlease rate each feature and select appropriate number box according to the following response scheme.\nSNo\nContent\nThe quality of infrastructure facilities namely laboratories, class rooms.\nTeaching-Learning process.\nIndustry exposure and technical skills achieved through industrial visits\nEncouragement to students for Participation in Co-curricular and Extra-curricular activities.\nWorkshops, Seminars, Conferences aided the professional development of student (your ward).\nSupport systems like Student Mentoring ,Elite-Gathering, Training and Placement etc.\nLearning resources such as Library, Internet and Journals etc\nConstant communication about your ward academic performance report, discipline and attendance.\nSupport for the improvement of communication skills of your ward.\n10\nApproachability of the Institution authorities for queries/information.\nSuggestions If Any :\nDesign & Developed by\nDepartment of CSE,NNRG.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/nnrg-logo-autonomous.webp",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_4103_nnrg-logo-autonomous.webp",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "The quality of infrastructure facilities namely laboratories, class rooms.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Teaching-Learning process.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Industry exposure and technical skills achieved through industrial visits",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Encouragement to students for Participation in Co-curricular and Extra-curricular activities.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Workshops, Seminars, Conferences aided the professional development of student (your ward).",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "6",
+                    "Support systems like Student Mentoring ,Elite-Gathering, Training and Placement etc.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "7",
+                    "Learning resources such as Library, Internet and Journals etc",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "8",
+                    "Constant communication about your ward academic performance report, discipline and attendance.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "9",
+                    "Support for the improvement of communication skills of your ward.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "10",
+                    "Approachability of the Institution authorities for queries/information.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/signin.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/fdParent.php",
+        "domain": "nnrg.edu.in",
+        "title": "Parent Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 188,
+        "character_count": 1409,
+        "reading_time_minutes": 1,
+        "heading_count": 2,
+        "link_count": 1,
+        "department": "Computer Science",
+        "category": "Events",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:37.091734"
+    },
+    "checksum": "ffff27278023bd46fe021c782f9b6d2dfef0b9b51868edc403dceae474ed1dc7",
+    "saved_at": "2026-12-27T07:49:32.652277+00:00"
+}

@@ -6,25 +6,26 @@ import { BookOpen, ClipboardList, IndianRupee, Calendar, BookMarked, Users, File
 import Link from "next/link";
 
 const programs = [
-  { name: "B.Tech Programs", count: "9 Specializations", icon: "🎓", color: "from-blue-500 to-indigo-600" },
-  { name: "B.Pharm", count: "60 Seats", icon: "💊", color: "from-green-500 to-teal-600" },
-  { name: "MBA", count: "60 Seats", icon: "📊", color: "from-purple-500 to-pink-600" },
+  { name: "B.Tech & M.Tech Programs", count: "CSE (420), AI&ML (240), DS (180), ECE (180), Civil (30), M.Tech (18)", icon: "🎓", color: "from-blue-500 to-indigo-600" },
+  { name: "School of Pharmacy", count: "B.Pharmacy (100 Seats) & M.Pharmacy (30 Seats)", icon: "💊", color: "from-green-500 to-teal-600" },
+  { name: "School of Management (MBA)", count: "MBA (60 Seats)", icon: "📊", color: "from-purple-500 to-pink-600" },
 ];
 
 const feeStructure = [
-  { program: "B.Tech (Engineering)", fee: "₹ 1,15,000 / Year", category: "Convener" },
-  { program: "B.Tech (Engineering)", fee: "₹ 1,35,000 / Year", category: "B-Category" },
-  { program: "B.Pharm", fee: "₹ 47,000 / Year", category: "Convener" },
-  { program: "MBA", fee: "₹ 55,000 / Year", category: "Convener" },
+  { program: "B.Tech (Engineering)", fee: "₹ 95,000 / Year (+ ₹ 5,500 Special Fee)", category: "Tuition & Special Fee" },
+  { program: "B.Pharmacy", fee: "₹ 75,000 / Year (+ ₹ 5,500 Special Fee)", category: "Tuition & Special Fee" },
+  { program: "MBA", fee: "₹ 45,000 / Year (+ ₹ 5,500 Special Fee)", category: "Tuition & Special Fee" },
+  { program: "M.Tech (Embedded Systems & VLSI)", fee: "₹ 57,000 / Year (+ ₹ 5,500 Special Fee)", category: "Tuition & Special Fee" },
+  { program: "M.Pharmacy", fee: "₹ 1,10,000 / Year (+ ₹ 5,500 Special Fee)", category: "Tuition & Special Fee" },
 ];
 
 const admissionSteps = [
-  { step: "01", title: "Eligibility Check", desc: "Verify eligibility criteria for your chosen program (10+2 with relevant subjects)." },
-  { step: "02", title: "Entrance Exam", desc: "Appear for EAPCET / ICET / TS POLYCET or other relevant entrance examinations." },
-  { step: "03", title: "Counseling", desc: "Participate in state-level counseling conducted by TSCHE / TSBSCHE." },
-  { step: "04", title: "Seat Allotment", desc: "Accept your allotted seat and pay the required fees online." },
-  { step: "05", title: "Document Verification", desc: "Report to the institution with original certificates for document verification." },
-  { step: "06", title: "Enrollment", desc: "Complete enrollment formalities and receive your student ID card." },
+  { step: "01", title: "Eligibility Check", desc: "Verify eligibility criteria for your chosen program (10+2 with PCM/BiPC for UG; relevant degree for PG)." },
+  { step: "02", title: "Entrance Exam", desc: "Appear for TGEAPCET / TGECET / TGICET / TGPGECET as applicable to your program." },
+  { step: "03", title: "Counseling (A-Category)", desc: "70% of seats are allotted through state-level TGCHE counseling based on entrance rank." },
+  { step: "04", title: "Management Quota (B-Category)", desc: "30% of seats are filled under B-Category / NRI / NRI-Sponsored norms as per guidelines." },
+  { step: "05", title: "Document Verification", desc: "Report to the campus with original certificates (SSC, 10+2, TC, Bonafide, Rank Card, Aadhar)." },
+  { step: "06", title: "Enrollment", desc: "Complete admission formalities at Chowdariguda campus and receive your student ID." },
 ];
 
 const committees = [
@@ -116,10 +117,10 @@ export default function AcademicsPage() {
             ))}
           </div>
           <div className="text-center mt-10">
-            <a href="https://www.nnrg.edu.in/admission-process.php" target="_blank" rel="noopener noreferrer"
+            <Link href="/academics/admission-guidelines"
               className="inline-flex items-center gap-2 px-6 py-3 bg-brand-purple text-white rounded-xl font-semibold hover:bg-purple-700 transition-colors">
               Full Admission Guidelines <ChevronRight size={18} />
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -166,12 +167,17 @@ export default function AcademicsPage() {
         <div className="max-w-4xl mx-auto text-center">
           <Calendar className="text-white/60 mx-auto mb-4" size={48} />
           <h2 className="text-3xl font-bold text-white mb-4">Academic Calendars</h2>
-          <p className="text-white/80 mb-8">Download the academic calendar for B.Tech & B.Pharmacy programs 2025-26.</p>
+          <p className="text-white/80 mb-8">Download the official academic calendar for each program (2025-26).</p>
           <div className="grid sm:grid-cols-2 gap-4">
-            {["B.Tech Academic Calendar 2025-26", "B.Pharm Academic Calendar 2025-26", "MBA Academic Calendar 2025-26", "Examination Schedule 2025-26"].map((cal) => (
-              <a key={cal} href="https://www.nnrg.edu.in/academic-calendars.php" target="_blank" rel="noopener noreferrer"
+            {[
+              { label: "B.Tech Academic Calendar 2025-26", url: "https://nnrg.edu.in/PDF/calendar/2025-26-B.TECH%20I,%20II,%20III%20&%20IV%20ACADEMIC%20CALENDER.pdf" },
+              { label: "B.Pharm Academic Calendar 2025-26", url: "https://nnrg.edu.in/PDF/calendar/2025-26-B.PHARM%20I,%20II,%20III%20&%20IV%20ACADEMIC%20CALENDER.pdf" },
+              { label: "MBA Academic Calendar 2025-26", url: "https://nnrg.edu.in/PDF/calendar/2025-26-MBA%20,%20MTECH%20I,%20II%20ACADEMIC%20CALENDER.pdf" },
+              { label: "Examination Schedule 2025-26", url: "https://nnrg.edu.in/exam-time-tables.php" },
+            ].map((cal) => (
+              <a key={cal.label} href={cal.url} target="_blank" rel="noopener noreferrer"
                 className="flex items-center justify-between bg-white/10 hover:bg-white/20 border border-white/20 rounded-2xl px-6 py-4 text-white font-medium transition-colors">
-                <span>{cal}</span>
+                <span>{cal.label}</span>
                 <ChevronRight size={18} className="text-white/60" />
               </a>
             ))}

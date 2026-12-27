@@ -11,6 +11,7 @@ export interface Department {
   hodDesignation?: string;
   hodExperience?: string;
   hodEmail?: string;
+  hodPhoto?: string;
   jntuhId?: string;
   aicteId?: string;
   institutionId?: string;
@@ -21,6 +22,7 @@ export interface Department {
   mission: string[];
   color: string;
   icon: string;
+  officialUrl?: string;
 }
 
 export const departments: Department[] = [
@@ -29,12 +31,16 @@ export const departments: Department[] = [
     name: 'Computer Science and Engineering',
     shortName: 'CSE',
     school: 'engineering',
-    intake: 180,
-    established: 2008,
+    intake: 420,
+    established: 2009,
     description:
-      'The Department of Computer Science and Engineering at NNRG offers a comprehensive B.Tech program that equips students with strong foundations in computing, software engineering, and emerging technologies. The department is committed to providing quality education, fostering innovation, and preparing students for successful careers in the IT industry.',
-    hodName: 'Dr. K. Srinivasa Rao',
-    hodQualification: 'Ph.D., M.Tech',
+      'The Department of Computer Science and Engineering at NNRG was established in 2009 and offers a 4-year B.Tech program with an intake of 420 students (294 A-Category, 126 B-Category). Equipped with advanced computing centers and experienced faculty, the department prepares students in software engineering, cloud computing, cybersecurity, and data analytics.',
+    hodName: 'Dr. K. Rameshwaraiah',
+    hodQualification: 'B.Tech(CSE), M.S(CSE), Ph.D(U.K)',
+    hodDesignation: 'HOD & Professor',
+    hodExperience: '21 Years',
+    hodEmail: 'hod.cse@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-cse.jpg',
     vision:
       'To be a center of excellence in Computer Science and Engineering education, research, and innovation that produces globally competent professionals.',
     mission: [
@@ -45,18 +51,23 @@ export const departments: Department[] = [
     ],
     color: 'from-blue-500 to-indigo-600',
     icon: '💻',
+    officialUrl: 'https://nnrg.edu.in/computer-science-and-engineering.php',
   },
   {
     slug: 'cse-aiml',
     name: 'CSE (Artificial Intelligence & Machine Learning)',
     shortName: 'CSE (AI&ML)',
     school: 'engineering',
-    intake: 120,
+    intake: 240,
     established: 2020,
     description:
-      'The CSE (AI&ML) department focuses on cutting-edge artificial intelligence and machine learning technologies. Students learn about deep learning, natural language processing, computer vision, and data-driven decision making. The curriculum is designed to meet the growing demand for AI professionals in the industry.',
-    hodName: 'Dr. M. Ramesh',
-    hodQualification: 'Ph.D., M.Tech (CSE)',
+      'The Department of CSE (Artificial Intelligence & Machine Learning) offers a 4-year B.Tech program with an intake of 240 students (168 A-Category, 72 B-Category). Students gain deep expertise in artificial intelligence, machine learning, deep learning, NLP, computer vision, and information security.',
+    hodName: 'Dr. G. Sravan Kumar',
+    hodQualification: 'B.Tech(CSE), M.Tech(CSE), Ph.D(CSE)',
+    hodDesignation: 'HOD & Professor',
+    hodExperience: '21 Years',
+    hodEmail: 'hod.csm@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-aiml.png',
     vision:
       'To emerge as a premier department in AI & Machine Learning education, producing innovators who can leverage AI for societal benefit.',
     mission: [
@@ -67,21 +78,23 @@ export const departments: Department[] = [
     ],
     color: 'from-purple-500 to-pink-600',
     icon: '🤖',
+    officialUrl: 'https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php',
   },
   {
     slug: 'cse-ds',
     name: 'CSE (Data Science)',
     shortName: 'CSE (DS)',
     school: 'engineering',
-    intake: 120,
+    intake: 180,
     established: 2021,
     description:
-      'The CSE (Data Science) program at NNRG prepares students to analyze and interpret complex data sets. The curriculum covers statistics, machine learning, big data analytics, data visualization, and database management. Students gain proficiency in tools like Python, R, Hadoop, and Tableau.',
-    hodName: 'Mrs. V. Indrani',
-    hodQualification: 'B.Tech(CSE), M.Tech(CSE), [Pursuing Ph.D]',
+      'The Department of CSE (Data Science) at NNRG offers a 4-year B.Tech program with an intake of 180 students (126 A-Category, 54 B-Category). The curriculum covers statistics, machine learning, big data analytics, cloud computing, and data visualization using Python, R, Hadoop, and TensorFlow.',
+    hodName: 'Dr. V. Indrani',
+    hodQualification: 'B.Tech(CSE), M.Tech(CSE), Ph.D(CSE)',
     hodDesignation: 'HOD & Associate Professor',
-    hodExperience: '19 years',
-    hodEmail: 'indrani.v@cse.nnrg.edu.in',
+    hodExperience: '19 Years',
+    hodEmail: 'hod.csd@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-ds.jpg',
     jntuhId: '23150331-102456',
     aicteId: '1-470793473',
     institutionId: '24F5-1843',
@@ -98,18 +111,22 @@ export const departments: Department[] = [
     ],
     color: 'from-cyan-500 to-blue-600',
     icon: '📊',
+    officialUrl: 'https://nnrg.edu.in/data-science.php',
   },
   {
     slug: 'ece',
     name: 'Electronics and Communication Engineering',
     shortName: 'ECE',
     school: 'engineering',
-    intake: 120,
-    established: 2008,
+    intake: 180,
+    established: 2009,
     description:
-      'The Department of Electronics and Communication Engineering offers a dynamic curriculum that covers VLSI design, embedded systems, signal processing, communication networks, and IoT. The department has well-equipped laboratories and experienced faculty dedicated to academic excellence.',
-    hodName: 'Dr. B. Pradeep Kumar',
-    hodQualification: 'Ph.D., M.Tech (ECE)',
+      'The Department of Electronics and Communication Engineering offers B.Tech (180 intake: 126 A-Category, 54 B-Category) and M.Tech in Embedded Systems & VLSI (18 intake). The department covers VLSI design, embedded systems, signal processing, communication networks, and IoT with modern laboratories.',
+    hodName: 'Dr. Ravi Bolimera',
+    hodQualification: 'M.Tech., Ph.D. (NIT Warangal)',
+    hodDesignation: 'HOD & Professor',
+    hodEmail: 'hod.ece@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-ece.jpg',
     vision:
       'To be a nationally recognized department producing competent engineers in Electronics and Communication.',
     mission: [
@@ -120,6 +137,7 @@ export const departments: Department[] = [
     ],
     color: 'from-green-500 to-emerald-600',
     icon: '📡',
+    officialUrl: 'https://nnrg.edu.in/electronics-and-communication-engineering.php',
   },
   {
     slug: 'mechanical',
@@ -127,11 +145,15 @@ export const departments: Department[] = [
     shortName: 'ME',
     school: 'engineering',
     intake: 60,
-    established: 2008,
+    established: 2009,
     description:
-      'The Mechanical Engineering department provides comprehensive education in design, manufacturing, thermal sciences, and industrial engineering. Students gain practical experience through well-equipped workshops and labs, industry visits, and project work.',
-    hodName: 'Dr. S. Ramana Reddy',
-    hodQualification: 'Ph.D., M.Tech (ME)',
+      'The Mechanical Engineering department provides comprehensive education in design, manufacturing, thermal sciences, and industrial engineering. Students gain practical experience through well-equipped workshops, CAD/CAM labs, industry visits, and project work.',
+    hodName: 'Dr. G. Janardhana Raju',
+    hodQualification: 'M.Tech, Ph.D. (JNTUH)',
+    hodDesignation: 'Dean - School of Engineering & HOD (ME)',
+    hodExperience: '27 Years',
+    hodEmail: 'deansoe@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-mech.jpg',
     vision:
       'To develop globally competitive mechanical engineers with strong design, analysis, and manufacturing capabilities.',
     mission: [
@@ -142,18 +164,23 @@ export const departments: Department[] = [
     ],
     color: 'from-orange-500 to-red-600',
     icon: '⚙️',
+    officialUrl: 'https://nnrg.edu.in/mechanical-engineering.php',
   },
   {
     slug: 'civil',
     name: 'Civil Engineering',
     shortName: 'CE',
     school: 'engineering',
-    intake: 60,
-    established: 2008,
+    intake: 30,
+    established: 2009,
     description:
-      'The Civil Engineering department equips students with knowledge in structural engineering, geotechnical engineering, transportation, water resources, and environmental engineering. The department emphasizes sustainable construction practices and modern design tools.',
-    hodName: 'Dr. G. Nagaraju',
-    hodQualification: 'Ph.D., M.Tech (Structural Engineering)',
+      'The Civil Engineering department offers a 4-year B.Tech program with an intake of 30 students (21 A-Category, 9 B-Category), covering structural engineering, geotechnical engineering, transportation, water resources, and materials and concrete technology.',
+    hodName: 'Mr. S. Hemanth Sai',
+    hodQualification: 'M.Tech, (Ph.D)',
+    hodDesignation: 'Head of Department',
+    hodExperience: '10 Years',
+    hodEmail: 'hod.civil@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-civil.jpg',
     vision:
       'To produce competent civil engineers who contribute to sustainable infrastructure development.',
     mission: [
@@ -164,6 +191,7 @@ export const departments: Department[] = [
     ],
     color: 'from-yellow-500 to-orange-600',
     icon: '🏗️',
+    officialUrl: 'https://nnrg.edu.in/civil-engineering.php',
   },
   {
     slug: 'eee',
@@ -171,11 +199,15 @@ export const departments: Department[] = [
     shortName: 'EEE',
     school: 'engineering',
     intake: 60,
-    established: 2008,
+    established: 2009,
     description:
-      'The EEE department offers education in power systems, electrical machines, control systems, power electronics, and renewable energy. Students are prepared for careers in the power sector, electronics industry, and research.',
-    hodName: 'Dr. K. Madhavi',
-    hodQualification: 'Ph.D., M.Tech (EEE)',
+      'The EEE department offers education in power systems, electrical machines, control systems, power electronics, soft computing, and renewable energy. Students are prepared for careers in the power sector, electronics industry, and research.',
+    hodName: 'Dr. P. Ramesh',
+    hodQualification: 'M.Tech, Ph.D.',
+    hodDesignation: 'HOD & Professor',
+    hodExperience: '14 Years',
+    hodEmail: 'hod.eee@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-eee.jpg',
     vision:
       'To be a center of excellence in Electrical and Electronics Engineering, producing competent professionals for the power and electronics sectors.',
     mission: [
@@ -186,6 +218,7 @@ export const departments: Department[] = [
     ],
     color: 'from-amber-500 to-yellow-600',
     icon: '⚡',
+    officialUrl: 'https://nnrg.edu.in/electrical-and-electronics-engineering.php',
   },
   {
     slug: 'it',
@@ -193,11 +226,11 @@ export const departments: Department[] = [
     shortName: 'IT',
     school: 'engineering',
     intake: 60,
-    established: 2008,
+    established: 2009,
     description:
-      'The IT department focuses on software development, web technologies, networking, cybersecurity, and cloud computing. Students gain comprehensive knowledge in information systems management and emerging IT trends.',
-    hodName: 'Dr. R. Vijaya Kumar',
-    hodQualification: 'Ph.D., M.Tech (IT)',
+      'The IT department focuses on software development, web technologies, networking, cybersecurity, and cloud computing, equipping students with strong foundations in information systems management and modern software engineering.',
+    hodName: 'Department of IT',
+    hodQualification: 'JNTUH & AICTE Approved',
     vision:
       'To produce IT professionals who are innovative, adaptable, and ready to meet global technological challenges.',
     mission: [
@@ -215,11 +248,15 @@ export const departments: Department[] = [
     shortName: 'H&S',
     school: 'engineering',
     intake: 0,
-    established: 2008,
+    established: 2009,
     description:
-      'The Department of Humanities and Sciences provides the foundational courses in Mathematics, Physics, Chemistry, English, and Management for all engineering programs. The department plays a vital role in building strong fundamentals for engineering education.',
-    hodName: 'Dr. L. Padmavathi',
-    hodQualification: 'Ph.D. (Mathematics)',
+      'The Department of Humanities and Sciences provides the foundational courses in Mathematics, Physics, Chemistry, English, and Management for all first-year engineering programs, building strong analytical and communication fundamentals.',
+    hodName: 'Dr. E. Chandra Shekar',
+    hodQualification: 'M.Sc., Ph.D',
+    hodDesignation: 'HOD & Professor',
+    hodExperience: '23 Years',
+    hodEmail: 'hod.hs@nnrg.edu.in',
+    hodPhoto: '/images/nnrg/hod-hs.jpg',
     vision:
       'To provide strong foundational education that supports engineering learning and personal development.',
     mission: [
@@ -230,18 +267,22 @@ export const departments: Department[] = [
     ],
     color: 'from-rose-500 to-pink-600',
     icon: '📚',
+    officialUrl: 'https://nnrg.edu.in/humanities-and-sciences.php',
   },
   {
     slug: 'pharmacy',
-    name: 'School of Pharmacy (B.Pharm)',
-    shortName: 'B.Pharm',
+    name: 'School of Pharmacy (B.Pharm & M.Pharm)',
+    shortName: 'Pharmacy',
     school: 'pharmacy',
-    intake: 60,
+    intake: 100,
     established: 2009,
     description:
-      'The School of Pharmacy at NNRG offers a comprehensive B.Pharm program approved by PCI and affiliated to JNTUH. The program covers pharmaceutical chemistry, pharmacology, pharmaceutics, and pharmacognosy, preparing students for careers in the pharmaceutical industry, research, and healthcare.',
-    hodName: 'Dr. V. Sridhar',
-    hodQualification: 'Ph.D., M.Pharm',
+      'The School of Pharmacy at NNRG offers PCI-approved and NBA-accredited B.Pharmacy (100 intake: 70 A-Category, 30 B-Category) and M.Pharmacy in Pharmaceutics (15 intake) and Pharmaceutical Analysis (15 intake), affiliated to JNTUH.',
+    hodName: 'Prof. Krishna Mohan Chinnala',
+    hodQualification: 'B.Pharm, M.Pharm, Ph.D, M.Sc',
+    hodDesignation: 'Dean - School of Pharmacy',
+    hodExperience: '25 Years',
+    hodPhoto: '/images/nnrg/dean-sop.jpg',
     vision:
       'To be a premier institution in pharmaceutical education, producing competent pharmacists who contribute to healthcare.',
     mission: [
@@ -252,6 +293,7 @@ export const departments: Department[] = [
     ],
     color: 'from-green-500 to-teal-600',
     icon: '💊',
+    officialUrl: 'https://nnrg.edu.in/school-of-pharmacy.php',
   },
   {
     slug: 'mba',
@@ -261,9 +303,13 @@ export const departments: Department[] = [
     intake: 60,
     established: 2009,
     description:
-      'The School of Management Sciences offers an MBA program that develops future business leaders. The program covers finance, marketing, human resources, operations, and business analytics. Students benefit from case study methodology, industry interactions, and guest lectures from corporate leaders.',
-    hodName: 'Dr. M. Suresh Babu',
-    hodQualification: 'Ph.D., MBA',
+      'The School of Management Sciences offers a 2-year JNTUH-affiliated MBA program with an intake of 60 students (42 A-Category, 18 B-Category), covering Finance, Marketing, Human Resources, Operations, and Business Analytics.',
+    hodName: 'Dr. T. Ravindra Reddy',
+    hodQualification: 'M.B.A., Ph.D.',
+    hodDesignation: 'Dean - School of Management Sciences',
+    hodExperience: '27 Years',
+    hodEmail: 'rreddymba@rediffmail.com',
+    hodPhoto: '/images/nnrg/hod-mba.jpg',
     vision:
       'To develop ethical and socially responsible business leaders who contribute to organizational and national development.',
     mission: [
@@ -274,6 +320,7 @@ export const departments: Department[] = [
     ],
     color: 'from-indigo-500 to-purple-600',
     icon: '🎯',
+    officialUrl: 'https://nnrg.edu.in/school-of-management-sciences.php',
   },
 ];
 

@@ -1,29 +1,172 @@
 {
     "id": 46,
-    "url": "https://nnrg.edu.in/cseheadprofile.php",
-    "title": "CSE Dept HOD PROFILE",
+    "url": "https://nnrg.edu.in/feedback/student-online-classes.php",
+    "title": "Student's Online Class Feedback Form | NNRG (Hyderabad, India)",
     "headings": [
         {
-            "level": "H3",
-            "text": "DR. K. RAMESHWARAIAH"
+            "level": "H2",
+            "text": "Student's Feedback on Online Teaching Mode *Mandatory * Name of the Student : * Year : --SELECT-- I-Year II-Year III-Year IV-Year * Name of the Department : --SELECT-- Computer Science & Engineering Electronics & Communication Engineering Electrical and Electronics Engineering Civil Engineering Mechanical Engineering School of Pharmacy School of Management Sciences * Semister : --SELECT-- I II"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
         }
     ],
-    "content": "",
-    "links": [],
+    "content": "Login\nStudent's Feedback on Online Teaching Mode\n*Mandatory\nName of the Student :\nYear :\n--SELECT--\nI-Year\nII-Year\nIII-Year\nIV-Year\nName of the Department :\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nSchool of Pharmacy\nSchool of Management Sciences\nSemister :\nII\n1:\nStrongly Disagree\n2:\nDisagree\n3:\nStatisfied\n4:\nAgree\n5:\nStrongly Agree\nSNo\nContent\nThe faculty stimulated my interest in the course topic\nThe faculty well prepared and organized for every class\nInteraction with faculty/peers is good in online mode\nNetworking issues are effecting learning\nLabs in online mode are preferable\nOnline evaluation is not justifiable\nOnline mode is hampering Learning\nMissing extra and co-curricular activities\nConcentration is good during sessions\n10\nOver all Online Learning is effective\nWhich type of Teaching Mode preferable for future?\nOnline\nOffline\nBoth\nSuggestions If Any :\nDesign & Developed by\nDepartment of CSE,NNRG.\nCopyright © 2020.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/HEADER.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0166_header.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "The faculty stimulated my interest in the course topic",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "The faculty well prepared and organized for every class",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Interaction with faculty/peers is good in online mode",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Networking issues are effecting learning",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Labs in online mode are preferable",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "6",
+                    "Online evaluation is not justifiable",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "7",
+                    "Online mode is hampering Learning",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "8",
+                    "Missing extra and co-curricular activities",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "9",
+                    "Concentration is good during sessions",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "10",
+                    "Over all Online Learning is effective",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/feedback/student-online-classes.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/login.php"
+        }
+    ],
     "metadata": {
-        "url": "https://nnrg.edu.in/cseheadprofile.php",
+        "url": "https://nnrg.edu.in/feedback/student-online-classes.php",
         "domain": "nnrg.edu.in",
-        "title": "CSE Dept HOD PROFILE",
-        "word_count": 0,
-        "character_count": 0,
+        "title": "Student's Online Class Feedback Form | NNRG (Hyderabad, India)",
+        "word_count": 154,
+        "character_count": 1046,
         "reading_time_minutes": 1,
-        "heading_count": 1,
-        "link_count": 0,
+        "heading_count": 2,
+        "link_count": 1,
         "department": "Computer Science",
         "category": "Departments",
         "language": "en",
-        "crawled_at": "2026-07-18T19:36:56.020283"
+        "crawled_at": "2026-12-27T07:43:08.176404"
     },
-    "checksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "saved_at": "2026-07-18T19:36:56.020335"
+    "checksum": "1d641d997829fb78bd21319b5875778faae2987588472e787da04c9b379257f9",
+    "saved_at": "2026-12-27T07:49:32.389092+00:00"
 }

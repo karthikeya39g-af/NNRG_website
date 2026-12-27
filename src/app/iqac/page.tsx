@@ -45,10 +45,10 @@ export default function IQACPage() {
           <div>
             <h2 className="text-2xl font-bold text-gray-900 mb-5">About IQAC</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              The Internal Quality Assurance Cell (IQAC) was established at NNRG in compliance with the NAAC guidelines. IQAC is the primary quality assurance mechanism and is responsible for channelizing all efforts and measures of the institution towards promoting holistic academic excellence.
+              The Internal Quality Assurance Cell (IQAC) was established at NNRG in the year 2016 in compliance with NAAC guidelines. IQAC is the primary quality assurance mechanism responsible for channelizing institutional efforts towards holistic academic excellence.
             </p>
             <p className="text-gray-600 leading-relaxed mb-6">
-              IQAC works as an internal vehicle of quality assurance to promote measures for institutional functioning towards quality enhancement through internalization of quality culture and institutionalization of best practices.
+              Since quality enhancement is a continuous process, IQAC works as an integral part of the institution to internalize quality culture and institutionalize best practices across academics and administration.
             </p>
             <div className="space-y-3">
               {["Developing quality benchmarks for academic activities", "Disseminating information on quality parameters", "Documentation of academic and administrative activities", "Preparation of AQAR report every year", "Organizing quality improvement programs for faculty"].map((pt, i) => (
@@ -61,10 +61,10 @@ export default function IQACPage() {
           </div>
           <div className="space-y-4">
             {[
-              { label: "NAAC Grade", value: "A+", color: "bg-green-500" },
-              { label: "CGPA (NAAC)", value: "3.28 / 4.0", color: "bg-brand-blue" },
-              { label: "NBA Accredited Programs", value: "6 Programs", color: "bg-brand-purple" },
-              { label: "NIRF Ranking Band", value: "501-600", color: "bg-brand-orange" },
+              { label: "IQAC Established", value: "2016", color: "bg-brand-blue" },
+              { label: "NAAC Accreditation", value: "A+ Grade", color: "bg-green-500" },
+              { label: "NBA Accreditation", value: "Engineering & Pharmacy", color: "bg-brand-purple" },
+              { label: "NIRF Participation", value: "2021 – 2026", color: "bg-brand-orange" },
             ].map((item, i) => (
               <div key={i} className="bg-white rounded-2xl shadow-md border border-gray-100 p-5 flex items-center gap-5">
                 <div className={`w-3 h-12 rounded-full ${item.color}`} />
@@ -85,14 +85,18 @@ export default function IQACPage() {
             <Target className="text-brand-blue mb-4" size={28} />
             <h2 className="text-xl font-bold text-gray-900 mb-4">IQAC Vision</h2>
             <p className="text-gray-600 leading-relaxed">
-              To make quality the defining element of higher education at NNRG by creating a quality culture that is internal, internalized, and institutionalized.
+              To initiate, sustain and enhance quality of academics and administration in NNRG.
             </p>
           </div>
           <div className="bg-white rounded-2xl p-8 shadow-md border-t-4 border-brand-purple">
             <BarChart3 className="text-brand-purple mb-4" size={28} />
             <h2 className="text-xl font-bold text-gray-900 mb-4">IQAC Mission</h2>
             <ul className="space-y-3">
-              {["To promote quality consciousness among stakeholders", "To develop mechanisms for conscious and consistent improvement in academic and administrative performance", "To prepare a resilient and dynamic quality assurance system"].map((m, i) => (
+              {[
+                "To construct a culture of excellence through the dissemination of knowledge on innovative and best practices.",
+                "To establish quality benchmarks in academics as well as administration.",
+                "To demeanor the periodic interactions and audits for elevating the performance of the institution.",
+              ].map((m, i) => (
                 <li key={i} className="text-gray-600 text-sm flex gap-2">
                   <span className="text-brand-purple font-bold">•</span>
                   {m}

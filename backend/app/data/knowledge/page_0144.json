@@ -1,0 +1,2176 @@
+{
+    "id": 144,
+    "url": "https://nnrg.edu.in/eeesyllabus.php",
+    "title": "EEE Dept Course Structure",
+    "headings": [
+        {
+            "level": "H5",
+            "text": "II-YEAR I-SEMESTER"
+        },
+        {
+            "level": "H5",
+            "text": "II-YEAR II-SEMESTER"
+        },
+        {
+            "level": "H5",
+            "text": "III-YEAR I-SEMESTER"
+        },
+        {
+            "level": "H5",
+            "text": "III-YEAR II-SEMESTER"
+        },
+        {
+            "level": "H5",
+            "text": "IV-YEAR I-SEMESTER"
+        },
+        {
+            "level": "H5",
+            "text": "IV-YEAR II-SEMESTER"
+        }
+    ],
+    "content": "ABOUT DEPARTMENT\nVISION & MISSION\nPEOs, POs & PSOs\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nFAQ's\nBachelors Degree B.Tech R18\nII-YEAR I-SEMESTER\nS. No.\nCourse Code\nCourse Title\nCredits\nEE301ES\nEngineering Mechanics\nEE302PC\nElectrical Circuit Analysis\nEE303PC\nAnalog Electronics\nEE304PC\nElectrical Machines - I\nEE305PC\nElectromagnetic Fields\nEE306PC\nElectrical Machines Lab - I\nEE307PC\nAnalog Electronics Lab\nEE308PC\nElectrical Circuits Lab\n*MC309\nGender Sensitization Lab\nTotal Credits\n15\n21\nII-YEAR II-SEMESTER\nMA401BS\nLaplace Transforms, Numerical Methods & Complex variables\nEE402PC\nElectrical Machines - II\nEE403PC\nDigital Electronics\nEE404PC\nControl Systems\nEE405PC\nPower System - I\nEE406PC\nDigital Electronics Lab\nEE407PC\nElectrical Machines Lab - II\nEE408PC\nControl Systems Lab\n*MC409\nConstitution of India\n18\nBachelors Degree B.Tech R16\nIII-YEAR I-SEMESTER\nEE501PC\nElectrical Measurements & Instrumentation\nEE502PC\nPower Systems - II\nEI503PC\nMicroprocessors and Microcontrollers\nSM504MS\nFundamentals of Management\nDisaster Management\nEE505PC\nElectrical Measurements & Instrumentation Lab\nEE506PC\nBasic Electrical simulation Lab\nEI507PC\nMicroprocessors and Microcontrollers Lab\n*MC500HS\nProfessional Ethics\n24\nIII-YEAR II-SEMESTER\nEE601PC\nPower Systems Analysis\nEE602PC\nPower Electronics\nEE603PC\nSwitch Gear and Protection\nCS621OE\nJava programming\nEM611PE\nComputer Organization\nEE604PC\nPower Systems Lab\nEE605PC\nPower Electronics Lab\nEN606HS\nAdvanced English Communication Skills Lab\nIV-YEAR I-SEMESTER\nEE701PC\nPower Semiconductor Drives\nEE702PC\nPower System Operation and control\nEE722PE\nHVDC Transmission\nEE732PE\nPower Quality\nEE744PE\nSpecial Machines\nEE703PC\nElectrical Systems Simulation Lab\nEE704PC\nElectrical Workshop\nEE705PC\nIndustry Oriented Mini Project\nEE706PC\nSeminar\n17\n11\nIV-YEAR II-SEMESTER\nEE852PE\nElectrical Distribution Systems\nEE863PE\nUtilization of Electric Power\nME853PE\nRenewable Energy Sources\nEE801PC\nMajor Project\n30",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/nnrg-logo-2025.jpeg",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0001_nnrg-logo-2025.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/banners/eee.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "1920",
+            "height": "278",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0159_eee.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "EE301ES",
+                    "Engineering Mechanics",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "2",
+                    "EE302PC",
+                    "Electrical Circuit Analysis",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "3",
+                    "EE303PC",
+                    "Analog Electronics",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "4",
+                    "EE304PC",
+                    "Electrical Machines - I",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "5",
+                    "EE305PC",
+                    "Electromagnetic Fields",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "6",
+                    "EE306PC",
+                    "Electrical Machines Lab - I",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "7",
+                    "EE307PC",
+                    "Analog Electronics Lab",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "8",
+                    "EE308PC",
+                    "Electrical Circuits Lab",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "9",
+                    "*MC309",
+                    "Gender Sensitization Lab",
+                    "0",
+                    "0",
+                    "2",
+                    "0"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "15",
+                    "3",
+                    "8",
+                    "21"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "MA401BS",
+                    "Laplace Transforms, Numerical Methods & Complex variables",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "2",
+                    "EE402PC",
+                    "Electrical Machines - II",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "3",
+                    "EE403PC",
+                    "Digital Electronics",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "4",
+                    "EE404PC",
+                    "Control Systems",
+                    "3",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "5",
+                    "EE405PC",
+                    "Power System - I",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "6",
+                    "EE406PC",
+                    "Digital Electronics Lab",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "7",
+                    "EE407PC",
+                    "Electrical Machines Lab - II",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "8",
+                    "EE408PC",
+                    "Control Systems Lab",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "9",
+                    "*MC409",
+                    "Constitution of India",
+                    "3",
+                    "0",
+                    "0",
+                    "0"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "18",
+                    "3",
+                    "6",
+                    "21"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "EE501PC",
+                    "Electrical Measurements & Instrumentation",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "2",
+                    "EE502PC",
+                    "Power Systems - II",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "3",
+                    "EI503PC",
+                    "Microprocessors and Microcontrollers",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "4",
+                    "SM504MS",
+                    "Fundamentals of Management",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "5",
+                    "",
+                    "Disaster Management",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "6",
+                    "EE505PC",
+                    "Electrical Measurements & Instrumentation Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "7",
+                    "EE506PC",
+                    "Basic Electrical simulation Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "8",
+                    "EI507PC",
+                    "Microprocessors and Microcontrollers Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "9",
+                    "*MC500HS",
+                    "Professional Ethics",
+                    "3",
+                    "0",
+                    "0",
+                    "0"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "21",
+                    "3",
+                    "9",
+                    "24"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "EE601PC",
+                    "Power Systems Analysis",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "2",
+                    "EE602PC",
+                    "Power Electronics",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "3",
+                    "EE603PC",
+                    "Switch Gear and Protection",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "4",
+                    "CS621OE",
+                    "Java programming",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "5",
+                    "EM611PE",
+                    "Computer Organization",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "6",
+                    "EE604PC",
+                    "Power Systems Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "7",
+                    "EE605PC",
+                    "Power Electronics Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "8",
+                    "EN606HS",
+                    "Advanced English Communication Skills Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "18",
+                    "3",
+                    "9",
+                    "24"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "EE701PC",
+                    "Power Semiconductor Drives",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "2",
+                    "EE702PC",
+                    "Power System Operation and control",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "3",
+                    "EE722PE",
+                    "HVDC Transmission",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "4",
+                    "EE732PE",
+                    "Power Quality",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "5",
+                    "EE744PE",
+                    "Special Machines",
+                    "4",
+                    "1",
+                    "0",
+                    "4"
+                ],
+                [
+                    "6",
+                    "EE703PC",
+                    "Electrical Systems Simulation Lab",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "7",
+                    "EE704PC",
+                    "Electrical Workshop",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "8",
+                    "EE705PC",
+                    "Industry Oriented Mini Project",
+                    "0",
+                    "0",
+                    "3",
+                    "2"
+                ],
+                [
+                    "9",
+                    "EE706PC",
+                    "Seminar",
+                    "0",
+                    "0",
+                    "2",
+                    "1"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "17",
+                    "2",
+                    "11",
+                    "24"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S. No.",
+                "Course Code",
+                "Course Title",
+                "L",
+                "T",
+                "P",
+                "Credits"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "EE852PE",
+                    "Electrical Distribution Systems",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "2",
+                    "EE863PE",
+                    "Utilization of Electric Power",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "3",
+                    "ME853PE",
+                    "Renewable Energy Sources",
+                    "3",
+                    "0",
+                    "0",
+                    "3"
+                ],
+                [
+                    "4",
+                    "EE801PC",
+                    "Major Project",
+                    "0",
+                    "0",
+                    "30",
+                    "15"
+                ],
+                [
+                    "",
+                    "",
+                    "Total Credits",
+                    "9",
+                    "0",
+                    "30",
+                    "24"
+                ]
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/eee/eeecos.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/eeePOsPSOsAttainment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering Mechanics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ENGINEERINGMECHANICS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Circuit Analysis",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICALCIRCUITANALYSIS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Analog Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ANALOG ELECTRONICS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Machines - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL MACHINES - I.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electromagnetic Fields",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTROMAGNETIC FIELDS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Machines Lab - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL MACHINES LAB – I.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Analog Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ANALOG ELECTRONICS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Circuits Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL CIRCUITS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Gender Sensitization Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/GENDER SENSITIZATION LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Laplace Transforms, Numerical Methods & Complex variables",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/LAPLACETRANSFORMS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Machines - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/ELECTRICAL MACHINES – II.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Digital Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/DIGITAL ELECTRONICS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Control Systems",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONTROLSYSTEMS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power System - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/POWERSYSTEMI.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Digital Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/DIGITAL ELECTRONICS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Machines Lab - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/ELECTRICAL MACHINES LAB – II.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Control Systems Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONTROL SYSTEMS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Constitution of India",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONSTITUTION OF INDIA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Measurements & Instrumentation",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/ELECTRICAL MEASUREMENTS & INSTRUMENTATION.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Systems - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/POWER SYSTEMS - II.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Microprocessors and Microcontrollers",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/MICROPROCESSORS AND MICROCONTROLLERS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Fundamentals of Management",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/FUNDAMENTALS OF MANAGEMENT.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Disaster Management",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/DISASTER MANAGEMENT.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Measurements & Instrumentation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/ELECTRICAL MEASUREMENTS & INSTRUMENTATION LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Basic Electrical simulation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/BASIC ELECTRICAL SIMULATION LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Microprocessors and Microcontrollers Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/MICROPROCESSORS AND MICROCONTROLLERS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Professional Ethics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/PROFESSIONAL ETHICS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Systems Analysis",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER SYSTEMS ANALYSIS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER ELECTRONICS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Switch Gear and Protection",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/SWITCH GEAR AND PROTECTION.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Java programming",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/JAVA PROGRAMMING.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Computer Organization",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/COMPUTER ORGANIZATION.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Systems Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER SYSTEMS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER ELECTRONICS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advanced English Communication Skills Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/ADVANCED ENGLISH COMMUNICATION SKILLS LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Semiconductor Drives",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER SEMICONDUCTOR DRIVES.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power System Operation and control",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER SYSTEM OPERATION AND CONTROL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HVDC Transmission",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/HVDC TRANSMISSION.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Power Quality",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER QUALITY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Special Machines",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/SPECIAL MACHINES.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Systems Simulation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/ELECTRICAL SYSTEMS SIMULATION LAB.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Workshop",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/ELECTRICAL WORKSHOP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Electrical Distribution Systems",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/II/ELECTRICAL DISTRIBUTION SYSTEMS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Utilization of Electric Power",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/II/UTILIZATION OF ELECTRIC POWER.pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/eeesyllabus.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "Home",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "About NNRG",
+            "url": "https://nnrg.edu.in/about-us.php"
+        },
+        {
+            "text": "Vision, Mission, Core Values & HALLMARKS",
+            "url": "https://nnrg.edu.in/vision-and-mission.php"
+        },
+        {
+            "text": "Chairman's Desk",
+            "url": "https://nnrg.edu.in/chairman-desk.php"
+        },
+        {
+            "text": "Director's Desk",
+            "url": "https://nnrg.edu.in/director-desk.php"
+        },
+        {
+            "text": "Dean's Desk",
+            "url": "https://nnrg.edu.in/deans-desk.php"
+        },
+        {
+            "text": "Approvals / Affiliations",
+            "url": "https://nnrg.edu.in/affiliations.php"
+        },
+        {
+            "text": "UGC",
+            "url": "https://nnrg.edu.in/approvals-ugc.php"
+        },
+        {
+            "text": "AICTE",
+            "url": "https://nnrg.edu.in/approvals-aicte.php"
+        },
+        {
+            "text": "PCI",
+            "url": "https://nnrg.edu.in/approvals-pci.php"
+        },
+        {
+            "text": "JNTUH",
+            "url": "https://nnrg.edu.in/affiliations-jntuh.php"
+        },
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf"
+        },
+        {
+            "text": "Budget",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf"
+        },
+        {
+            "text": "Organizational Chart",
+            "url": "https://nnrg.edu.in/images/organization-chart.png"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf"
+        },
+        {
+            "text": "Courses Offered",
+            "url": "https://nnrg.edu.in/courses-offered.php"
+        },
+        {
+            "text": "Admission Process",
+            "url": "https://nnrg.edu.in/admission-process.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admission-fee-structure.php"
+        },
+        {
+            "text": "Academic Calendars",
+            "url": "https://nnrg.edu.in/academic-calendars.php"
+        },
+        {
+            "text": "Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "About Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "Time Tables",
+            "url": "https://nnrg.edu.in/exam-time-tables.php"
+        },
+        {
+            "text": "Results",
+            "url": "https://nnrg.edu.in/exam-results.php"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf"
+        },
+        {
+            "text": "Terms and Conditions",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-downloads.php"
+        },
+        {
+            "text": "Academic Regulations",
+            "url": "https://nnrg.edu.in/rules-and-regulations.php"
+        },
+        {
+            "text": "Committees",
+            "url": "https://nnrg.edu.in/committees.php"
+        },
+        {
+            "text": "School of Engineering",
+            "url": "https://nnrg.edu.in/school-of-engineering.php"
+        },
+        {
+            "text": "CSE",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "CSE(AI&ML)",
+            "url": "https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php"
+        },
+        {
+            "text": "CSE(DS)",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "ECE",
+            "url": "https://nnrg.edu.in/electronics-and-communication-engineering.php"
+        },
+        {
+            "text": "MECHANICAL",
+            "url": "https://nnrg.edu.in/mechanical-engineering.php"
+        },
+        {
+            "text": "CIVIL",
+            "url": "https://nnrg.edu.in/civil-engineering.php"
+        },
+        {
+            "text": "EEE",
+            "url": "https://nnrg.edu.in/electrical-and-electronics-engineering.php"
+        },
+        {
+            "text": "IT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "H&S",
+            "url": "https://nnrg.edu.in/humanities-and-sciences.php"
+        },
+        {
+            "text": "School of Pharmacy",
+            "url": "https://nnrg.edu.in/school-of-pharmacy.php"
+        },
+        {
+            "text": "School of Management Sciences",
+            "url": "https://nnrg.edu.in/school-of-management-sciences.php"
+        },
+        {
+            "text": "NPTEL Local Chapter",
+            "url": "https://nptel.ac.in/LocalChapter/statistics/421/"
+        },
+        {
+            "text": "CENTRAL LIBRARY",
+            "url": "https://nnrg.edu.in/central-library.php"
+        },
+        {
+            "text": "DIGITAL LIBRARY",
+            "url": "https://nnrg.edu.in/digital-library.php"
+        },
+        {
+            "text": "SEMINAR HALL",
+            "url": "https://nnrg.edu.in/seminar-hall.php"
+        },
+        {
+            "text": "INTERNET FACILITY",
+            "url": "https://nnrg.edu.in/internet-facility.php"
+        },
+        {
+            "text": "SPORTS & GAMES",
+            "url": "https://nnrg.edu.in/sports-and-games.php"
+        },
+        {
+            "text": "GIRLS HOSTEL",
+            "url": "https://nnrg.edu.in/girls-hostel.php"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf"
+        },
+        {
+            "text": "Anti-Ragging Cell",
+            "url": "https://nnrg.edu.in/anti-ragging-cell.php"
+        },
+        {
+            "text": "Transportation",
+            "url": "https://nnrg.edu.in/transportation.php"
+        },
+        {
+            "text": "Cafeteria",
+            "url": "https://nnrg.edu.in/cafeteria.php"
+        },
+        {
+            "text": "NCC",
+            "url": "https://nnrg.edu.in/national-cadet-crops.php"
+        },
+        {
+            "text": "NSS",
+            "url": "https://nnrg.edu.in/national-service-scheme.php"
+        },
+        {
+            "text": "CLUBS",
+            "url": "https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "text": "Elite Gathering",
+            "url": "https://nnrg.edu.in/public-speaking-club.php"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/alumni.php"
+        },
+        {
+            "text": "Women Cell",
+            "url": "https://nnrg.edu.in/women-cell.php"
+        },
+        {
+            "text": "GRIEVANCE AND READDRESSAL CELL",
+            "url": "https://nnrg.edu.in/Grievance_and_Readdressalcell.php"
+        },
+        {
+            "text": "Grievances",
+            "url": "https://nnrg.edu.in/grievances/index.php"
+        },
+        {
+            "text": "SSS",
+            "url": "https://nnrg.edu.in/sss/index.php"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf"
+        },
+        {
+            "text": "E-Content Facility",
+            "url": "https://nnrg.edu.in/e-ContentFacility.php"
+        },
+        {
+            "text": "Placement Cell",
+            "url": "https://nnrg.edu.in/placement-cell.php"
+        },
+        {
+            "text": "Training & Placement Team",
+            "url": "https://nnrg.edu.in/training-and-placement.php"
+        },
+        {
+            "text": "Placement Records",
+            "url": "https://nnrg.edu.in/placement-records.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Task",
+            "url": "https://nnrg.edu.in/task.php"
+        },
+        {
+            "text": "About IQAC",
+            "url": "https://nnrg.edu.in/iqac.php"
+        },
+        {
+            "text": "Vision and Mission",
+            "url": "https://nnrg.edu.in/iqac-vision-and-mission.php"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf"
+        },
+        {
+            "text": "Initiations",
+            "url": "https://nnrg.edu.in/iqac-initiations.php"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf"
+        },
+        {
+            "text": "AQAR Data",
+            "url": "https://nnrg.edu.in/iqac-aqar.php"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf"
+        },
+        {
+            "text": "Achievements",
+            "url": "https://nnrg.edu.in/iic-achievement.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iicevents.php"
+        },
+        {
+            "text": "About",
+            "url": "https://nnrg.edu.in/iiicabout.php"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf"
+        },
+        {
+            "text": "MoUs",
+            "url": "https://nnrg.edu.in/mous.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iiicevents.php"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/parent.php"
+        },
+        {
+            "text": "Teacher",
+            "url": "https://nnrg.edu.in/feedback/teacher.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student-online-classes.php"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer-online-classes.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/online-class-parent.php"
+        },
+        {
+            "text": "StakeHolders-AICTE",
+            "url": "https://css.aicte-india.org/login"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf"
+        },
+        {
+            "text": "events gallery",
+            "url": "https://nnrg.edu.in/events-gallery.php"
+        },
+        {
+            "text": "nnrg @ Media",
+            "url": "https://nnrg.edu.in/media-gallery.php"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "SSR",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "Contact Us",
+            "url": "https://nnrg.edu.in/contact-us.php"
+        },
+        {
+            "text": "Route Map",
+            "url": "https://nnrg.edu.in/route-map.php"
+        },
+        {
+            "text": "About Hyderabad",
+            "url": "https://nnrg.edu.in/about-hyderabad.php"
+        },
+        {
+            "text": "About Telangana",
+            "url": "https://nnrg.edu.in/about-telangana.php"
+        },
+        {
+            "text": "FAQ’S",
+            "url": "https://nnrg.edu.in/FAQS.php"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf"
+        },
+        {
+            "text": "Web Mail",
+            "url": "https://mail.hostinger.com/auth/login"
+        },
+        {
+            "text": "ERP",
+            "url": "https://nnrg.beessoftware.cloud/CloudilyaUnited"
+        },
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/eeeaboutus.php"
+        },
+        {
+            "text": "VISION & MISSION",
+            "url": "https://nnrg.edu.in/eeevm.php"
+        },
+        {
+            "text": "PEOs, POs & PSOs",
+            "url": "https://nnrg.edu.in/eeeobe.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/eeesyllabus.php"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/eee/eeecos.pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/eeePOsPSOsAttainment.pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/eeeheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/eeestaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/eeelabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/eeeevents.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/eeefacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/eeestudentachievements.php"
+        },
+        {
+            "text": "FAQ's",
+            "url": "https://nnrg.edu.in/eee-faq.php"
+        },
+        {
+            "text": "Engineering Mechanics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ENGINEERINGMECHANICS.pdf"
+        },
+        {
+            "text": "Electrical Circuit Analysis",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICALCIRCUITANALYSIS.pdf"
+        },
+        {
+            "text": "Analog Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ANALOG ELECTRONICS.pdf"
+        },
+        {
+            "text": "Electrical Machines - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL MACHINES - I.pdf"
+        },
+        {
+            "text": "Electromagnetic Fields",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTROMAGNETIC FIELDS.pdf"
+        },
+        {
+            "text": "Electrical Machines Lab - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL MACHINES LAB – I.pdf"
+        },
+        {
+            "text": "Analog Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ANALOG ELECTRONICS LAB.pdf"
+        },
+        {
+            "text": "Electrical Circuits Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/ELECTRICAL CIRCUITS LAB.pdf"
+        },
+        {
+            "text": "Gender Sensitization Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/I/GENDER SENSITIZATION LAB.pdf"
+        },
+        {
+            "text": "Laplace Transforms, Numerical Methods & Complex variables",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/LAPLACETRANSFORMS.pdf"
+        },
+        {
+            "text": "Electrical Machines - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/ELECTRICAL MACHINES – II.pdf"
+        },
+        {
+            "text": "Digital Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/DIGITAL ELECTRONICS.pdf"
+        },
+        {
+            "text": "Control Systems",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONTROLSYSTEMS.pdf"
+        },
+        {
+            "text": "Power System - I",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/POWERSYSTEMI.pdf"
+        },
+        {
+            "text": "Digital Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/DIGITAL ELECTRONICS LAB.pdf"
+        },
+        {
+            "text": "Electrical Machines Lab - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/ELECTRICAL MACHINES LAB – II.pdf"
+        },
+        {
+            "text": "Control Systems Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONTROL SYSTEMS LAB.pdf"
+        },
+        {
+            "text": "Constitution of India",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R18/II/II/CONSTITUTION OF INDIA.pdf"
+        },
+        {
+            "text": "Electrical Measurements & Instrumentation",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/ELECTRICAL MEASUREMENTS & INSTRUMENTATION.pdf"
+        },
+        {
+            "text": "Power Systems - II",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/POWER SYSTEMS - II.pdf"
+        },
+        {
+            "text": "Microprocessors and Microcontrollers",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/MICROPROCESSORS AND MICROCONTROLLERS.pdf"
+        },
+        {
+            "text": "Fundamentals of Management",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/FUNDAMENTALS OF MANAGEMENT.pdf"
+        },
+        {
+            "text": "Disaster Management",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/DISASTER MANAGEMENT.pdf"
+        },
+        {
+            "text": "Electrical Measurements & Instrumentation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/ELECTRICAL MEASUREMENTS & INSTRUMENTATION LAB.pdf"
+        },
+        {
+            "text": "Basic Electrical simulation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/BASIC ELECTRICAL SIMULATION LAB.pdf"
+        },
+        {
+            "text": "Microprocessors and Microcontrollers Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/MICROPROCESSORS AND MICROCONTROLLERS LAB.pdf"
+        },
+        {
+            "text": "Professional Ethics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/I/PROFESSIONAL ETHICS.pdf"
+        },
+        {
+            "text": "Power Systems Analysis",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER SYSTEMS ANALYSIS.pdf"
+        },
+        {
+            "text": "Power Electronics",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER ELECTRONICS.pdf"
+        },
+        {
+            "text": "Switch Gear and Protection",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/SWITCH GEAR AND PROTECTION.pdf"
+        },
+        {
+            "text": "Java programming",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/JAVA PROGRAMMING.pdf"
+        },
+        {
+            "text": "Computer Organization",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/COMPUTER ORGANIZATION.pdf"
+        },
+        {
+            "text": "Power Systems Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER SYSTEMS LAB.pdf"
+        },
+        {
+            "text": "Power Electronics Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/POWER ELECTRONICS LAB.pdf"
+        },
+        {
+            "text": "Advanced English Communication Skills Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/III/II/ADVANCED ENGLISH COMMUNICATION SKILLS LAB.pdf"
+        },
+        {
+            "text": "Power Semiconductor Drives",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER SEMICONDUCTOR DRIVES.pdf"
+        },
+        {
+            "text": "Power System Operation and control",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER SYSTEM OPERATION AND CONTROL.pdf"
+        },
+        {
+            "text": "HVDC Transmission",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/HVDC TRANSMISSION.pdf"
+        },
+        {
+            "text": "Power Quality",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/POWER QUALITY.pdf"
+        },
+        {
+            "text": "Special Machines",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/SPECIAL MACHINES.pdf"
+        },
+        {
+            "text": "Electrical Systems Simulation Lab",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/ELECTRICAL SYSTEMS SIMULATION LAB.pdf"
+        },
+        {
+            "text": "Electrical Workshop",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/I/ELECTRICAL WORKSHOP.pdf"
+        },
+        {
+            "text": "Electrical Distribution Systems",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/II/ELECTRICAL DISTRIBUTION SYSTEMS.pdf"
+        },
+        {
+            "text": "Utilization of Electric Power",
+            "url": "https://nnrg.edu.in/PDF/Course/eee/R16/IV/II/UTILIZATION OF ELECTRIC POWER.pdf"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/eeesyllabus.php",
+        "domain": "nnrg.edu.in",
+        "title": "EEE Dept Course Structure",
+        "word_count": 266,
+        "character_count": 2085,
+        "reading_time_minutes": 2,
+        "heading_count": 6,
+        "link_count": 226,
+        "department": "EEE",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:43.249334"
+    },
+    "checksum": "3a95e13f13781ea6437d5ad57fd2a5ab5dff6a9fa857a89f8422956202ff714c",
+    "saved_at": "2026-12-27T07:49:32.541814+00:00"
+}

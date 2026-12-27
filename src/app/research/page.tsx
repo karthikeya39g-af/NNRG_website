@@ -5,19 +5,18 @@ import { motion } from "framer-motion";
 import { FlaskConical, Lightbulb, Building2, Handshake, ChevronRight, ExternalLink, Rocket } from "lucide-react";
 
 const iicEvents = [
-  { title: "Smart India Hackathon 2024", date: "March 2024", participants: 120, award: "National Level Finalist" },
-  { title: "Innovation Day Celebration", date: "October 2023", participants: 200, award: "—" },
-  { title: "Start-Up Bootcamp", date: "August 2023", participants: 80, award: "—" },
-  { title: "Design Thinking Workshop", date: "July 2023", participants: 60, award: "—" },
+  { title: "MSME-5.0 Idea Hackathon 2025", date: "2025", participants: 150, award: "Host Institute (HI) Winners" },
+  { title: "Internal Hackathon for SIH-2025", date: "September 2025", participants: 180, award: "Smart India Hackathon" },
+  { title: "ZSCALER Zero Trust Cloud Security TechCamp", date: "October 2025", participants: 120, award: "EDUSKILLS Foundation" },
+  { title: "IBM SkillsBuild AI & Cyber Security", date: "October 2025", participants: 100, award: "IBM & ICT Academy" },
 ];
 
 const mous = [
-  { company: "Microsoft Corporation", type: "Technology Partner", year: 2023, benefit: "Azure cloud labs, certifications, internships" },
-  { company: "TCS iON", type: "Training Partner", year: 2022, benefit: "Assessment platforms, skill development programs" },
-  { company: "Infosys Springboard", type: "Academic Partner", year: 2023, benefit: "Free courses, training resources for students" },
-  { company: "NASSCOM", type: "Industry Association", year: 2022, benefit: "FutureSkills platform access, industry connections" },
-  { company: "IBM SkillsBuild", type: "Technology Partner", year: 2023, benefit: "AI & Cloud certifications, mentoring" },
-  { company: "Google for Education", type: "Technology Partner", year: 2024, benefit: "Google Workspace, training resources" },
+  { company: "GyanNidhi Innovations Pvt. Ltd., Secunderabad", type: "Innovation & Research Partner", year: 2024, benefit: "Technical collaboration, innovation projects, and student mentoring" },
+  { company: "IRISET (Indian Railways Institute of Signal Engineering & Telecommunications)", type: "Premier Institute MoU", year: 2025, benefit: "Signal engineering, telecommunications training, and technical exchange" },
+  { company: "CSR BOX in collaboration with IBM-SkillsBuild", type: "Technology & Skills Partner", year: 2024, benefit: "AI, Cloud, and Cyber Security training programs for students" },
+  { company: "EDUSKILLS Foundation", type: "Skill Development Partner", year: 2024, benefit: "Zscaler Zero Trust Cloud Security & industry-aligned tech camps" },
+  { company: "Naveen Investment India Pvt. Ltd., Hyderabad", type: "Industry Partner", year: 2024, benefit: "Management, finance, and industry interaction programs" },
 ];
 
 export default function ResearchPage() {

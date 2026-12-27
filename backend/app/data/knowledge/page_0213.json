@@ -1,0 +1,178 @@
+{
+    "id": 213,
+    "url": "https://nnrg.edu.in/feedback/fdexitsurvey.php",
+    "title": "EXIT SURVEY Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "EXIT SURVEY"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
+        }
+    ],
+    "content": "Login\nEXIT SURVEY\nDear Student,\nAs Part of the Department's effort to provide the most effective and relevant degree programs, we would like to hear your perspective on a number of topics. While completing this survey, please try to consider your overall experiences, rather than focusing up on a single aspect. There is no right or wrong answer to any of these questions so the first response that comes to mind is likely also the best response. We thank you for your help in this process and we wish you success and fulfilment in your future endeavours. If you have any concerns/suggestions about the PROGRAM EXIT SURVEY.\n*Mandatory\nName of the Student :\nRoll No :\nPlease select the option that best describes your opinion with regard to the following statements\nSNo\nContent\nAn ability to apply knowledge of computing and mathematics in Computer Science & Engineering.\nAn ability to analyze a problem, identify and define the computing requirements appropriate for engineering applications\nAn ability to design and implement software applications to meet specified needs by considering societal, environmental, public, health and safety aspects.\nAn ability to conduct investigations, interpret data and provide conclusions to complex problems related to computer science & engineering.\nAbility to model complex engineering problems and find solutions using appropriate techniques and modern tools.\nAn ability to apply reasoning in assessing societal, safety and legal issues related to engineering practice.\nAn ability to understand contemporary issues related to society and environmental context for sustainable development of engineering solutions.\nApply professional, ethical and security issues related to engineering practice.\nAn ability to perform effectively as an individual and as a member/ leader in/for a group with the capacity to accomplish a goal.\n10\nAn ability to communicate effectively on complex engineering activities and also to generate reports and documentation.\n11\nAn ability to demonstrate knowledge on project management principles and entrepreneurship skills.\n12\nAn ability to engage in continuing professional development and life-long learning\n13\nAbility to analyze and develop computer programming skills towards development of innovative applications.\n14\nAbility to apply standard practices and strategies in software project development using software tools to excel as an entrepreneur.\nDesign & Developed by\nDepartment of CSE,NNRG.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/nnrg-logo-autonomous.webp",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_4103_nnrg-logo-autonomous.webp",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "3",
+                "2",
+                "1"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "An ability to apply knowledge of computing and mathematics in Computer Science & Engineering.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "An ability to analyze a problem, identify and define the computing requirements appropriate for engineering applications",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "An ability to design and implement software applications to meet specified needs by considering societal, environmental, public, health and safety aspects.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "An ability to conduct investigations, interpret data and provide conclusions to complex problems related to computer science & engineering.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Ability to model complex engineering problems and find solutions using appropriate techniques and modern tools.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "6",
+                    "An ability to apply reasoning in assessing societal, safety and legal issues related to engineering practice.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "7",
+                    "An ability to understand contemporary issues related to society and environmental context for sustainable development of engineering solutions.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "8",
+                    "Apply professional, ethical and security issues related to engineering practice.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "9",
+                    "An ability to perform effectively as an individual and as a member/ leader in/for a group with the capacity to accomplish a goal.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "10",
+                    "An ability to communicate effectively on complex engineering activities and also to generate reports and documentation.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "11",
+                    "An ability to demonstrate knowledge on project management principles and entrepreneurship skills.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "12",
+                    "An ability to engage in continuing professional development and life-long learning",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "13",
+                    "Ability to analyze and develop computer programming skills towards development of innovative applications.",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "14",
+                    "Ability to apply standard practices and strategies in software project development using software tools to excel as an entrepreneur.",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/signin.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/fdexitsurvey.php",
+        "domain": "nnrg.edu.in",
+        "title": "EXIT SURVEY Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 368,
+        "character_count": 2466,
+        "reading_time_minutes": 2,
+        "heading_count": 2,
+        "link_count": 1,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:37.602670"
+    },
+    "checksum": "da74eec9d88cd77e3934bcc7877d73a36ada0d0e697648eda23bda9aaf39414a",
+    "saved_at": "2026-12-27T07:49:32.652577+00:00"
+}

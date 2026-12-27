@@ -1,102 +1,130 @@
 {
     "id": 40,
-    "url": "https://nnrg.edu.in/cse-vision-mission.php",
-    "title": "CSE Dept Vision & Mission",
+    "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php",
+    "title": "Alumni's Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
     "headings": [
         {
-            "level": "H5",
-            "text": "VISION"
+            "level": "H2",
+            "text": "Alumni's Feedback on Online Teaching Mode *Mandatory * Name Of The Alumni : * Name of the Department : --SELECT-- Computer Science & Engineering Electronics & Communication Engineering Electrical and Electronics Engineering Civil Engineering Mechanical Engineering School of Pharmacy School of Management Sciences * Year Of Passing : --SELECT-- 2013 2014 2015 2016 2017 2018 2019"
         },
         {
             "level": "H5",
-            "text": "MISSION"
-        },
-        {
-            "level": "H5",
-            "text": "Program Educational Objectives (PEOs)"
+            "text": "*Mandatory"
         }
     ],
-    "content": "ABOUT DEPARTMENT\nVISION, MISSION & PEOs\nPOs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nSTUDENT ACADEMIC PERFORMANCE\nFEEDBACK\nFAQ'S\nVISION\nTo be a center of excellence for creative and innovative Computer Science and Engineering graduates with strong programming skills, research, and industry-ready for building value-based society.\nMISSION\nImparting the quality technical education through effective teaching learning process for producing global competent IT professionals with moral values.\nProviding the state of the art infrastructure and ICT for Continuous innovative learning and research.\nUndertake collaboration & Internship with industry to produce industry ready graduates.\nProgram Educational Objectives (PEOs)\nPEO1\nGraduates of the programme will continue to learn and adapt latest technologies to take up higher education and research.\nPEO2\nGraduates of the programme will be successful in their professional careers, including entrepreneurship using their knowledge of Computer Science and Engineering.\nPEO3\nGraduates will practice the profession with ethics, integrity and leadership qualities.",
+    "content": "Login\nAlumni's Feedback on Online Teaching Mode\n*Mandatory\nName Of The Alumni :\nName of the Department :\n--SELECT--\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nSchool of Pharmacy\nSchool of Management Sciences\n* Year Of Passing :\n2013\n2014\n2015\n2016\n2017\n2018\n2019\n1:\nStrongly Disagree\n2:\nDisagree\n3:\nStatisfied\n4:\nAgree\n5:\nStrongly Agree\nSNo\nContent\nOnline education in professional programs helps the students to learn effectively\nOnline education improves skill set of the students\nIndustry prefers partial on line teaching/learning in educational institutions\nOnline education improves overall personality development of the students\nOnline education brings more opportunities to the students\nWhich type of Teaching Mode preferable for future?\nOnline\nOffline\nBoth\nSuggestions If Any :\nDesign & Developed by\nDepartment of CSE,NNRG.\nCopyright © 2020.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/HEADER.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0166_header.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "Online education in professional programs helps the students to learn effectively",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Online education improves skill set of the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Industry prefers partial on line teaching/learning in educational institutions",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Online education improves overall personality development of the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Online education brings more opportunities to the students",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [
+            "2013\n\n2014\n\n2015",
+            "2016\n\n2017\n\n2018"
+        ],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/feedback/alumni-online-classes.php",
+        "last_modified": ""
+    },
     "links": [
         {
-            "text": "ABOUT DEPARTMENT",
-            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
-        },
-        {
-            "text": "VISION, MISSION & PEOs",
-            "url": "https://nnrg.edu.in/cse-vision-mission.php"
-        },
-        {
-            "text": "POs & PSOs",
-            "url": "https://nnrg.edu.in/cse_po_pso.php"
-        },
-        {
-            "text": "BOARD OF STUDIES",
-            "url": "https://nnrg.edu.in/csebos.php"
-        },
-        {
-            "text": "COURSE STRUCTURE",
-            "url": "https://nnrg.edu.in/csesyllabus.php"
-        },
-        {
-            "text": "COURSE OUTCOMES",
-            "url": "https://nnrg.edu.in/PDF\\CO\\cse\\cse_cos.pdf"
-        },
-        {
-            "text": "POs & PSOs ATTAINMENT",
-            "url": "https://nnrg.edu.in/PDF\\CSEPOsPSOsAttainment.pdf"
-        },
-        {
-            "text": "DEPARTMENT HEAD PROFILE",
-            "url": "https://nnrg.edu.in/cseheadprofile.php"
-        },
-        {
-            "text": "DEPARTMENT FACULTY",
-            "url": "https://nnrg.edu.in/csestaff.php"
-        },
-        {
-            "text": "DEPARTMENT LABS",
-            "url": "https://nnrg.edu.in/cselabs.php"
-        },
-        {
-            "text": "DEPARTMENT ACTIVITIES",
-            "url": "https://nnrg.edu.in/cseevents.php"
-        },
-        {
-            "text": "FACULTY ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csefacultyachievement.php"
-        },
-        {
-            "text": "STUDENTS ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csestudentachievements.php"
-        },
-        {
-            "text": "STUDENT ACADEMIC PERFORMANCE",
-            "url": "https://nnrg.edu.in/spr/"
-        },
-        {
-            "text": "FEEDBACK",
-            "url": "https://nnrg.edu.in/csefd.php"
-        },
-        {
-            "text": "FAQ'S",
-            "url": "https://nnrg.edu.in/faq.php"
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/login.php"
         }
     ],
     "metadata": {
-        "url": "https://nnrg.edu.in/cse-vision-mission.php",
+        "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php",
         "domain": "nnrg.edu.in",
-        "title": "CSE Dept Vision & Mission",
-        "word_count": 169,
-        "character_count": 1270,
+        "title": "Alumni's Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 138,
+        "character_count": 958,
         "reading_time_minutes": 1,
-        "heading_count": 3,
-        "link_count": 16,
+        "heading_count": 2,
+        "link_count": 1,
         "department": "Computer Science",
-        "category": "Departments",
+        "category": "Admissions",
         "language": "en",
-        "crawled_at": "2026-07-18T19:36:43.006862"
+        "crawled_at": "2026-12-27T07:43:05.171477"
     },
-    "checksum": "5809d6c441ff190310ad187dec39c29aaed0e3231ceeab5775a55a2be475a1b7",
-    "saved_at": "2026-07-18T19:36:43.006913"
+    "checksum": "d6af23769954630e72ae103e164bc28bb2c8fb85bf60cd2090c83308a6c4201e",
+    "saved_at": "2026-12-27T07:49:32.388071+00:00"
 }

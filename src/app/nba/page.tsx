@@ -75,12 +75,17 @@ export default function NBAPage() {
         </div>
 
         <div className="grid sm:grid-cols-2 gap-4">
-          {["NBA Certificate 2024", "SAR Report", "PO/PSO Attainment Report", "NBA Compliance Documents"].map((doc, i) => (
-            <a key={i} href="https://www.nnrg.edu.in" target="_blank" rel="noopener noreferrer"
+          {[
+            { title: "NBA Accreditation Status (Updated)", url: "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf" },
+            { title: "NBA Self Assessment Report (SAR)", url: "https://nnrg.edu.in/PDF/events/iic/NBA%20Self%20Assessment%20Report(SAR).pdf" },
+            { title: "Outcome-Based Education (OBE) & NBA", url: "https://nnrg.edu.in/PDF/events/ISTE-STTP-OBE-NBA.pdf" },
+            { title: "UG Pharmacy NBA Accreditation Info", url: "https://nnrg.edu.in/school-of-pharmacy.php" },
+          ].map((doc, i) => (
+            <a key={i} href={doc.url} target="_blank" rel="noopener noreferrer"
               className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-blue/30 transition-all group">
               <div className="flex items-center gap-3">
                 <Download size={16} className="text-brand-blue" />
-                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-blue transition-colors">{doc}</span>
+                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-blue transition-colors">{doc.title}</span>
               </div>
               <ExternalLink size={14} className="text-gray-300 group-hover:text-brand-blue" />
             </a>

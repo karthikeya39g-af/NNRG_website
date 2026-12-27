@@ -1,0 +1,58 @@
+{
+    "id": 109,
+    "url": "https://nnrg.edu.in/cse-attendance/login.php",
+    "title": "Login - Nalla Narasimha Reddy Education Society's Group of Institutions",
+    "headings": [
+        {
+            "level": "H1",
+            "text": "Attendance Register"
+        }
+    ],
+    "content": "Attendance Register\nSign in to continue\nUsername\nPassword\nLog in\nFaculty accounts are created by the administrator. Students: your first password is your H.T. No; change it after logging in.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/cse-attendance/uploads/logo-425f19fd.jpg?v=1796978264",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2614_logo-425f19fd.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/cse-attendance/login.php",
+        "domain": "nnrg.edu.in",
+        "title": "Login - Nalla Narasimha Reddy Education Society's Group of Institutions",
+        "word_count": 30,
+        "character_count": 190,
+        "reading_time_minutes": 1,
+        "heading_count": 1,
+        "link_count": 0,
+        "department": null,
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:22.350902"
+    },
+    "checksum": "5fb33b54bd65ee0124ef5515cc7a6e5723171a11c98f71d9bf65b6773956b2a2",
+    "saved_at": "2026-12-27T07:49:32.484611+00:00"
+}

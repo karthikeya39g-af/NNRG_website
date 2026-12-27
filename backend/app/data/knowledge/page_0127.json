@@ -1,0 +1,1441 @@
+{
+    "id": 127,
+    "url": "https://nnrg.edu.in/dslabs.php",
+    "title": "CSE Dept Laboratories",
+    "headings": [
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER I / I"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER I / II"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER III"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER IV"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER V"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER VI"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER VII"
+        }
+    ],
+    "content": "ABOUT DEPARTMENT\nVISION & MISSION\nPOs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nACADEMIC PLAN\nCOURSE OUTCOMES\nSUSTAINABLE DEVELOPMENT GOAL(SDG)\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nPEDAGOGICAL INNOVATIONS IN TEACHING & LEARNING\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nFEEDBACK\nCOMPUTER CENTER I / I\nName of the Laboratory\nWeb Technologies & Linux Programming\nNumber of systems\n30\nSystems configuration\nHP DX G2\nIntel Core I3 - 9100/9\nth\nGen\n4GB DDR4\n1TB Hard Disk\nHP 18.5” LED Monitor\nHP Keyboard\nHP Optical Mouse\nCOMPUTER CENTER I / II\nIT Workshop & Software Engineering\nCOMPUTER CENTER III\nComputer Networks & Cryptography and Network Security\n60\nHP 4000 SFF Desktop\nIntel Core2 Duo 2.93GHZ Processor\n2GB DDR3\n500 GB Hard Disk\nCOMPUTER CENTER IV\nResearch and Development\nHP 280 G3(LHM24AV)\nCore i5 7500/ 7 th Generation\n4GB DDR4,\n1 TB Hard Disk\n21.5” LED Monitor\nCOMPUTER CENTER V\nObject Oriented Programming through Java,\nDatabase Management Systems &\nDesign and Analysis of Algorithms\nLenovo ThinkCentre\nIntel Dual Core 2.90GHZ Processor\nLenovo 18.5” LED Monitor\nLenovo Keyboard\nLenovo Optical Mouse\nCOMPUTER CENTER VI\nData Structures through C++,\nOperating Systems &\nData Warehousing and mining\n32\nHP Dx 2400 Desktop\nIntel Dual Core 2 duo 2.8GHZ Processor\n2GB DDR2\n160 GB Hard Disk\nHP 18.5” LCD Monitor\nCOMPUTER CENTER VII\nAdvanced Algorithms & Internet Technologies and Services\n28\n8GB DDR4\n2GB Graphic Card",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/nnrg-logo-2025.jpeg",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0001_nnrg-logo-2025.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ds/banners/ds_about_us.JPEG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "1920",
+            "height": "278",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0155_ds_about_us.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 1_1.JPG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER I / I",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2408_computer_center_-_1_1.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 1_2.JPG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER I / II",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2409_computer_center_-_1_2.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 3.JPG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER III",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2410_computer_center_-_3.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 4.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER IV",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2411_computer_center_-_4.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 5.JPG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER V",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2412_computer_center_-_5.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 6.JPG",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER VI",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2642_computer_center_-_6.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cse/labs/computer center - 7.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "COMPUTER CENTER VII",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2643_computer_center_-_7.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Web Technologies & Linux Programming"
+                ],
+                [
+                    "Number of systems",
+                    "30"
+                ],
+                [
+                    "Systems configuration",
+                    "HP DX G2 Intel Core I3 - 9100/9 th Gen 4GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "IT Workshop & Software Engineering"
+                ],
+                [
+                    "Number of systems",
+                    "30"
+                ],
+                [
+                    "Systems configuration",
+                    "HP DX G2 Intel Core I3 - 9100/9 th Gen 4GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Computer Networks & Cryptography and Network Security"
+                ],
+                [
+                    "Number of systems",
+                    "60"
+                ],
+                [
+                    "Systems configuration",
+                    "HP 4000 SFF Desktop Intel Core2 Duo 2.93GHZ Processor 2GB DDR3 500 GB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Research and Development"
+                ],
+                [
+                    "Number of systems",
+                    "30"
+                ],
+                [
+                    "Systems configuration",
+                    "HP 280 G3(LHM24AV) Core i5 7500/ 7 th Generation 4GB DDR4, 1 TB Hard Disk 21.5” LED Monitor HP Keyboard HP Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Object Oriented Programming through Java, Database Management Systems & Design and Analysis of Algorithms"
+                ],
+                [
+                    "Number of systems",
+                    "60"
+                ],
+                [
+                    "Systems configuration",
+                    "Lenovo ThinkCentre Intel Dual Core 2.90GHZ Processor 2GB DDR3 500 GB Hard Disk Lenovo 18.5” LED Monitor Lenovo Keyboard Lenovo Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Data Structures through C++, Operating Systems & Data Warehousing and mining"
+                ],
+                [
+                    "Number of systems",
+                    "32"
+                ],
+                [
+                    "Systems configuration",
+                    "HP Dx 2400 Desktop Intel Dual Core 2 duo 2.8GHZ Processor 2GB DDR2 160 GB Hard Disk HP 18.5” LCD Monitor HP Keyboard HP Optical Mouse"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Name of the Laboratory",
+                    "Advanced Algorithms & Internet Technologies and Services"
+                ],
+                [
+                    "Number of systems",
+                    "28"
+                ],
+                [
+                    "Systems configuration",
+                    "HP DX G2 Intel Core I3 - 9100/9 th Gen 8GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse 2GB Graphic Card"
+                ]
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC PLAN",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/II_III_IV_YEAR_AP_2026-2027.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/R25_R22_COURSE_OUTCOMES.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SUSTAINABLE DEVELOPMENT GOAL(SDG)",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/Sustainable-Development-Goal(SDG).pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/cselabs.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "Home",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "About NNRG",
+            "url": "https://nnrg.edu.in/about-us.php"
+        },
+        {
+            "text": "Vision, Mission, Core Values & HALLMARKS",
+            "url": "https://nnrg.edu.in/vision-and-mission.php"
+        },
+        {
+            "text": "Chairman's Desk",
+            "url": "https://nnrg.edu.in/chairman-desk.php"
+        },
+        {
+            "text": "Director's Desk",
+            "url": "https://nnrg.edu.in/director-desk.php"
+        },
+        {
+            "text": "Dean's Desk",
+            "url": "https://nnrg.edu.in/deans-desk.php"
+        },
+        {
+            "text": "Approvals / Affiliations",
+            "url": "https://nnrg.edu.in/affiliations.php"
+        },
+        {
+            "text": "UGC",
+            "url": "https://nnrg.edu.in/approvals-ugc.php"
+        },
+        {
+            "text": "AICTE",
+            "url": "https://nnrg.edu.in/approvals-aicte.php"
+        },
+        {
+            "text": "PCI",
+            "url": "https://nnrg.edu.in/approvals-pci.php"
+        },
+        {
+            "text": "JNTUH",
+            "url": "https://nnrg.edu.in/affiliations-jntuh.php"
+        },
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf"
+        },
+        {
+            "text": "Budget",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf"
+        },
+        {
+            "text": "Organizational Chart",
+            "url": "https://nnrg.edu.in/images/organization-chart.png"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf"
+        },
+        {
+            "text": "Courses Offered",
+            "url": "https://nnrg.edu.in/courses-offered.php"
+        },
+        {
+            "text": "Admission Process",
+            "url": "https://nnrg.edu.in/admission-process.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admission-fee-structure.php"
+        },
+        {
+            "text": "Academic Calendars",
+            "url": "https://nnrg.edu.in/academic-calendars.php"
+        },
+        {
+            "text": "Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "About Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "Time Tables",
+            "url": "https://nnrg.edu.in/exam-time-tables.php"
+        },
+        {
+            "text": "Results",
+            "url": "https://nnrg.edu.in/exam-results.php"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf"
+        },
+        {
+            "text": "Terms and Conditions",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-downloads.php"
+        },
+        {
+            "text": "Academic Regulations",
+            "url": "https://nnrg.edu.in/rules-and-regulations.php"
+        },
+        {
+            "text": "Committees",
+            "url": "https://nnrg.edu.in/committees.php"
+        },
+        {
+            "text": "School of Engineering",
+            "url": "https://nnrg.edu.in/school-of-engineering.php"
+        },
+        {
+            "text": "CSE",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "CSE(AI&ML)",
+            "url": "https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php"
+        },
+        {
+            "text": "CSE(DS)",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "ECE",
+            "url": "https://nnrg.edu.in/electronics-and-communication-engineering.php"
+        },
+        {
+            "text": "MECHANICAL",
+            "url": "https://nnrg.edu.in/mechanical-engineering.php"
+        },
+        {
+            "text": "CIVIL",
+            "url": "https://nnrg.edu.in/civil-engineering.php"
+        },
+        {
+            "text": "EEE",
+            "url": "https://nnrg.edu.in/electrical-and-electronics-engineering.php"
+        },
+        {
+            "text": "IT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "H&S",
+            "url": "https://nnrg.edu.in/humanities-and-sciences.php"
+        },
+        {
+            "text": "School of Pharmacy",
+            "url": "https://nnrg.edu.in/school-of-pharmacy.php"
+        },
+        {
+            "text": "School of Management Sciences",
+            "url": "https://nnrg.edu.in/school-of-management-sciences.php"
+        },
+        {
+            "text": "NPTEL Local Chapter",
+            "url": "https://nptel.ac.in/LocalChapter/statistics/421/"
+        },
+        {
+            "text": "CENTRAL LIBRARY",
+            "url": "https://nnrg.edu.in/central-library.php"
+        },
+        {
+            "text": "DIGITAL LIBRARY",
+            "url": "https://nnrg.edu.in/digital-library.php"
+        },
+        {
+            "text": "SEMINAR HALL",
+            "url": "https://nnrg.edu.in/seminar-hall.php"
+        },
+        {
+            "text": "INTERNET FACILITY",
+            "url": "https://nnrg.edu.in/internet-facility.php"
+        },
+        {
+            "text": "SPORTS & GAMES",
+            "url": "https://nnrg.edu.in/sports-and-games.php"
+        },
+        {
+            "text": "GIRLS HOSTEL",
+            "url": "https://nnrg.edu.in/girls-hostel.php"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf"
+        },
+        {
+            "text": "Anti-Ragging Cell",
+            "url": "https://nnrg.edu.in/anti-ragging-cell.php"
+        },
+        {
+            "text": "Transportation",
+            "url": "https://nnrg.edu.in/transportation.php"
+        },
+        {
+            "text": "Cafeteria",
+            "url": "https://nnrg.edu.in/cafeteria.php"
+        },
+        {
+            "text": "NCC",
+            "url": "https://nnrg.edu.in/national-cadet-crops.php"
+        },
+        {
+            "text": "NSS",
+            "url": "https://nnrg.edu.in/national-service-scheme.php"
+        },
+        {
+            "text": "CLUBS",
+            "url": "https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "text": "Elite Gathering",
+            "url": "https://nnrg.edu.in/public-speaking-club.php"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/alumni.php"
+        },
+        {
+            "text": "Women Cell",
+            "url": "https://nnrg.edu.in/women-cell.php"
+        },
+        {
+            "text": "GRIEVANCE AND READDRESSAL CELL",
+            "url": "https://nnrg.edu.in/Grievance_and_Readdressalcell.php"
+        },
+        {
+            "text": "Grievances",
+            "url": "https://nnrg.edu.in/grievances/index.php"
+        },
+        {
+            "text": "SSS",
+            "url": "https://nnrg.edu.in/sss/index.php"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf"
+        },
+        {
+            "text": "E-Content Facility",
+            "url": "https://nnrg.edu.in/e-ContentFacility.php"
+        },
+        {
+            "text": "Placement Cell",
+            "url": "https://nnrg.edu.in/placement-cell.php"
+        },
+        {
+            "text": "Training & Placement Team",
+            "url": "https://nnrg.edu.in/training-and-placement.php"
+        },
+        {
+            "text": "Placement Records",
+            "url": "https://nnrg.edu.in/placement-records.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Task",
+            "url": "https://nnrg.edu.in/task.php"
+        },
+        {
+            "text": "About IQAC",
+            "url": "https://nnrg.edu.in/iqac.php"
+        },
+        {
+            "text": "Vision and Mission",
+            "url": "https://nnrg.edu.in/iqac-vision-and-mission.php"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf"
+        },
+        {
+            "text": "Initiations",
+            "url": "https://nnrg.edu.in/iqac-initiations.php"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf"
+        },
+        {
+            "text": "AQAR Data",
+            "url": "https://nnrg.edu.in/iqac-aqar.php"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf"
+        },
+        {
+            "text": "Achievements",
+            "url": "https://nnrg.edu.in/iic-achievement.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iicevents.php"
+        },
+        {
+            "text": "About",
+            "url": "https://nnrg.edu.in/iiicabout.php"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf"
+        },
+        {
+            "text": "MoUs",
+            "url": "https://nnrg.edu.in/mous.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iiicevents.php"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/parent.php"
+        },
+        {
+            "text": "Teacher",
+            "url": "https://nnrg.edu.in/feedback/teacher.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student-online-classes.php"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer-online-classes.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/online-class-parent.php"
+        },
+        {
+            "text": "StakeHolders-AICTE",
+            "url": "https://css.aicte-india.org/login"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf"
+        },
+        {
+            "text": "events gallery",
+            "url": "https://nnrg.edu.in/events-gallery.php"
+        },
+        {
+            "text": "nnrg @ Media",
+            "url": "https://nnrg.edu.in/media-gallery.php"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "SSR",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "Contact Us",
+            "url": "https://nnrg.edu.in/contact-us.php"
+        },
+        {
+            "text": "Route Map",
+            "url": "https://nnrg.edu.in/route-map.php"
+        },
+        {
+            "text": "About Hyderabad",
+            "url": "https://nnrg.edu.in/about-hyderabad.php"
+        },
+        {
+            "text": "About Telangana",
+            "url": "https://nnrg.edu.in/about-telangana.php"
+        },
+        {
+            "text": "FAQ’S",
+            "url": "https://nnrg.edu.in/FAQS.php"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf"
+        },
+        {
+            "text": "Web Mail",
+            "url": "https://mail.hostinger.com/auth/login"
+        },
+        {
+            "text": "ERP",
+            "url": "https://nnrg.beessoftware.cloud/CloudilyaUnited"
+        },
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "VISION & MISSION",
+            "url": "https://nnrg.edu.in/ds-vision-mission.php"
+        },
+        {
+            "text": "POs & PSOs",
+            "url": "https://nnrg.edu.in/dsobe.php"
+        },
+        {
+            "text": "BOARD OF STUDIES",
+            "url": "https://nnrg.edu.in/dsbos.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/dssyllabus.php"
+        },
+        {
+            "text": "ACADEMIC PLAN",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/II_III_IV_YEAR_AP_2026-2027.pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/R25_R22_COURSE_OUTCOMES.pdf"
+        },
+        {
+            "text": "SUSTAINABLE DEVELOPMENT GOAL(SDG)",
+            "url": "https://nnrg.edu.in/PDF/CO/ds/Sustainable-Development-Goal(SDG).pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/dsheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/dsstaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/dslabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/dsevents.php"
+        },
+        {
+            "text": "PEDAGOGICAL INNOVATIONS IN TEACHING & LEARNING",
+            "url": "https://nnrg.edu.in/dspitl.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/dsfacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/dsstudentachievements.php"
+        },
+        {
+            "text": "FEEDBACK",
+            "url": "https://feedbacksystem-alpha.vercel.app/login"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/dslabs.php",
+        "domain": "nnrg.edu.in",
+        "title": "CSE Dept Laboratories",
+        "word_count": 229,
+        "character_count": 1459,
+        "reading_time_minutes": 2,
+        "heading_count": 7,
+        "link_count": 185,
+        "department": "Computer Science",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:33.427378"
+    },
+    "checksum": "a133c67563a5e9e6b6f95f65af4cb763a20dca6c7143308e87039a55b3321d34",
+    "saved_at": "2026-12-27T07:49:32.516750+00:00"
+}

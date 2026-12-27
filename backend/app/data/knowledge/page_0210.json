@@ -1,0 +1,163 @@
+{
+    "id": 210,
+    "url": "https://nnrg.edu.in/feedback/fdAlumni.php",
+    "title": "Alumni Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Alumni Feedback"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
+        }
+    ],
+    "content": "Login\nAlumni Feedback\nDear former students,\nWe are delighted that you have spent four valuable years in Nalla Narasimha Reddy Education Society's Group of Institutions and completed your B.Tech Course. You might have seen that the institution is being grown as per the vision of the Institution.\nWe would like to place on record that your cooperation and support have contributed to a great extent for this achievement.\nWe welcome you wholeheartedly to the Alumni celebrations being conducted in the campus and we would be glad to have your feedback during your study in the institution and also your valuable suggestions for further improvement of the Institution.\n*Mandatory\nName Of Alumni :\nName of the Department :\n--SELECT--\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nSchool of Pharmacy\nSchool of Management Sciences\nEmail-Id :\nRoll No :\nContact No :\nCompany Details :\n1:\nPoor\n2:\nAverage\n3:\nGood\n4:\nVery Good\n5:\nExcellent\nPlease rate the following\nSNo\nAttribution\nEnvironment & Ambience of the Institution\nLaboratories\nLibrary\nTraining & Placement\nSports & Canteen\nHow do you rate your Teaching/Learning Process during your study in the institution?\nWhat extent the curriculum of your course of study helpful to your career.\nHow do you rate the programs on life skills such as, CRT, Human values and Professional ethics and others conducted in the institution?\nHow do you rate the co curricular activities such as guest lectures, industrial visits, tech fests, workshops organized in the institution to enrich your skills\nDesign & Developed by\nDepartment of CSE,NNRG.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/nnrg-logo-autonomous.webp",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_4103_nnrg-logo-autonomous.webp",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Attribution",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "Environment & Ambience of the Institution",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Laboratories",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Library",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Training & Placement",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Sports & Canteen",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "6",
+                    "How do you rate your Teaching/Learning Process during your study in the institution?",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "7",
+                    "What extent the curriculum of your course of study helpful to your career.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "8",
+                    "How do you rate the programs on life skills such as, CRT, Human values and Professional ethics and others conducted in the institution?",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "9",
+                    "How do you rate the co curricular activities such as guest lectures, industrial visits, tech fests, workshops organized in the institution to enrich your skills",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/signin.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/fdAlumni.php",
+        "domain": "nnrg.edu.in",
+        "title": "Alumni Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 264,
+        "character_count": 1680,
+        "reading_time_minutes": 2,
+        "heading_count": 2,
+        "link_count": 1,
+        "department": "Computer Science",
+        "category": "Placements",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:36.077589"
+    },
+    "checksum": "772e62f18fd6d76c30d503802e6eca8f1ef1aa1eb73c43385ab5e97ba113baba",
+    "saved_at": "2026-12-27T07:49:32.651677+00:00"
+}

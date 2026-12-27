@@ -20,18 +20,16 @@ export default function Hero() {
         />
       </div>
 
-      {/* Soft Dark Gradient Overlay from bottom */}
-      <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1d] via-[#0a0f1d]/50 to-transparent pointer-events-none"></div>
+      {/* Rich Dark Gradient Overlay for clear text legibility while showing NNRG campus */}
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0a0f1d]/40 via-[#0a0f1d]/55 to-[#0a0f1d]/90 pointer-events-none"></div>
 
       {/* Content Layout - Centered Vertically */}
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col items-center text-center mt-12 sm:mt-20 md:mt-28">
-
-          
+      <div className="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 md:px-12 flex flex-col items-center text-center mt-12 sm:mt-16 md:mt-20">
         <motion.h1 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="text-2xl md:text-3xl font-semibold text-white tracking-[0.15em] mb-3 uppercase drop-shadow-sm"
+          className="text-2xl md:text-3xl font-semibold text-white tracking-[0.2em] mb-3 uppercase drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]"
         >
           NNRG
         </motion.h1>
@@ -40,7 +38,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-poppins text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-orange-400 to-purple-500 hover:to-blue-500 transition-all duration-1000 leading-[1.1] mb-6 drop-shadow-[0_4px_24px_rgba(0,0,0,0.5)]"
+          className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black font-poppins text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-orange-300 to-purple-400 leading-[1.1] mb-5 drop-shadow-[0_6px_24px_rgba(0,0,0,0.75)]"
         >
           Department of<br className="hidden md:block" /> Data Science
         </motion.h2>
@@ -49,16 +47,16 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="text-xl sm:text-2xl md:text-3xl font-light text-gray-200 mb-8 drop-shadow-md"
+          className="text-xl sm:text-2xl md:text-3xl font-medium text-white mb-6 drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]"
         >
-          Building Tomorrow's AI Leaders
+          Building Tomorrow&apos;s AI Leaders
         </motion.h3>
 
         <motion.p 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
-          className="text-[10px] sm:text-xs md:text-sm text-gray-300 font-inter font-semibold tracking-[0.25em] uppercase mb-12 drop-shadow-md"
+          className="inline-block px-4 py-1.5 rounded-full bg-black/35 backdrop-blur-sm border border-white/15 text-[10px] sm:text-xs md:text-sm text-gray-100 font-inter font-semibold tracking-[0.25em] uppercase mb-10 shadow-md"
         >
           AI &bull; ML &bull; Big Data &bull; Cloud
         </motion.p>
@@ -78,31 +76,31 @@ export default function Hero() {
           </Link>
           <Link
             href="/curriculum"
-            className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-transparent border-2 border-white/60 text-white rounded-full font-bold text-base sm:text-lg hover:bg-white/10 hover:border-white hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-6 sm:px-10 py-3 sm:py-4 bg-black/40 backdrop-blur-sm border-2 border-white/70 text-white rounded-full font-bold text-base sm:text-lg hover:bg-white/15 hover:border-white hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
           >
             📘 Curriculum
           </Link>
           <Link
             href="#contact"
-            className="w-full sm:w-auto px-6 sm:px-6 py-3 sm:py-4 bg-transparent text-gray-300 rounded-full font-bold text-base sm:text-lg hover:text-white transition-all flex items-center justify-center gap-2 group"
+            className="w-full sm:w-auto px-6 sm:px-6 py-3 sm:py-4 bg-black/30 backdrop-blur-sm text-gray-100 rounded-full font-bold text-base sm:text-lg hover:text-white hover:bg-black/45 transition-all flex items-center justify-center gap-2 group"
           >
             Admissions <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
           </Link>
         </motion.div>
-      </div>
 
-      {/* Scroll Indicator */}
-      <motion.div 
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.5, duration: 1 }}
-        className="absolute bottom-36 left-1/2 -translate-x-1/2 flex flex-col items-center text-gray-400"
-      >
-        <span className="text-[10px] font-semibold tracking-[0.3em] uppercase mb-3 text-center">Explore the<br/>Department</span>
-        <motion.div animate={{ y: [0, 8, 0] }} transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}>
-          <ArrowRight className="rotate-90" size={16} />
+        {/* Scroll Indicator (in-flow below CTA buttons so it never collides) */}
+        <motion.div 
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 1.2, duration: 0.8 }}
+          className="mt-10 flex flex-col items-center text-gray-300"
+        >
+          <span className="text-[10px] font-semibold tracking-[0.3em] uppercase mb-2 text-center drop-shadow">Explore the Department</span>
+          <motion.div animate={{ y: [0, 6, 0] }} transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}>
+            <ArrowRight className="rotate-90" size={16} />
+          </motion.div>
         </motion.div>
-      </motion.div>
+      </div>
     </section>
   );
 }

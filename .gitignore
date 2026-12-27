@@ -1,5 +1,25 @@
 node_modules
+frontend/node_modules
 .next
 .env
 .env.local
 .DS_Store
+tsconfig.tsbuildinfo
+
+# Python virtual environments & caches
+venv/
+backend/venv/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Large raw crawler outputs (regenerated via backend/build_college_data.py)
+backend/app/data/images/
+backend/app/data/pdfs/
+backend/app/data/chroma_db/
+backend/chroma_db/
+backend/logs/
+*.db
+
+# Local reference/edit notes
+edits/

@@ -1,0 +1,93 @@
+{
+    "id": 179,
+    "url": "https://nnrg.edu.in/cetcse2k20.php",
+    "title": "3rd National Conference on CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING",
+    "headings": [
+        {
+            "level": "H1",
+            "text": "Department of Computer Science and Engineering"
+        },
+        {
+            "level": "H2",
+            "text": "3 rd National Conference on \"CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING\""
+        }
+    ],
+    "content": "Department of Computer Science and Engineering\nrd\nNational Conference on\n\"CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING\"\nAuthors are requested to submit papers through Easy chair account :\nhttps://easychair.org/conferences/?conf=cetcse2k20",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/HEADER.png",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "80%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3235_header.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cetcse2k20brochure-01.jpg",
+            "alt": "brochure",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "3 rd National Conference on \"CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING\"",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3236_cetcse2k20brochure-01.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/cetcse2k20brochure-02.jpg",
+            "alt": "brochure",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "3 rd National Conference on \"CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING\"",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3237_cetcse2k20brochure-02.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/cetcse2k20.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "https://easychair.org/conferences/?conf=cetcse2k20",
+            "url": "https://easychair.org/cfp/cetcse2k20"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/cetcse2k20.php",
+        "domain": "nnrg.edu.in",
+        "title": "3rd National Conference on CONVERGENCE OF EMERGING TECHNOLOGIES IN COMPUTER SCIENCE & ENGINEERING",
+        "word_count": 31,
+        "character_count": 264,
+        "reading_time_minutes": 1,
+        "heading_count": 2,
+        "link_count": 2,
+        "department": "Computer Science",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:08.867941"
+    },
+    "checksum": "8d7462b309a151df06a4b1e8e2d5754a22de50e8cfab095544fcbecb5c7ec318",
+    "saved_at": "2026-12-27T07:49:32.596640+00:00"
+}

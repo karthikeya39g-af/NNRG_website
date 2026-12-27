@@ -1,0 +1,76 @@
+{
+    "id": 98,
+    "url": "https://nnrg.edu.in/spr/",
+    "title": "Student Results",
+    "headings": [],
+    "content": "HallTicketNo:",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/spr/images/nnrgHeader.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "60%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2467_nnrgheader.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/spr/images/bgbic.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2468_bgbic.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "HallTicketNo:",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/spr/",
+        "domain": "nnrg.edu.in",
+        "title": "Student Results",
+        "word_count": 1,
+        "character_count": 13,
+        "reading_time_minutes": 1,
+        "heading_count": 0,
+        "link_count": 0,
+        "department": null,
+        "category": "General",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:14.719978"
+    },
+    "checksum": "d3eacf8df9a4e7f0e6a7d3d3afad07ba6131857c55d68722c9079ef0d54c8d7c",
+    "saved_at": "2026-12-27T07:49:32.471513+00:00"
+}

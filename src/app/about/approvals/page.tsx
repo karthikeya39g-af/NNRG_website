@@ -4,6 +4,13 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Shield, ExternalLink, CheckCircle, Award } from "lucide-react";
 
+const approvalLinks: Record<string, string> = {
+  ugc: "https://nnrg.edu.in/approvals-ugc.php",
+  aicte: "https://nnrg.edu.in/PDF/AICTE/AICTE_EOA%202026-27.PDF",
+  pci: "https://nnrg.edu.in/PDF/PCI/PCI%20Approval%20letter%202026-27.pdf",
+  jntuh: "https://nnrg.edu.in/PDF/JNTUH/JNTUH-Approvals.pdf",
+};
+
 const approvals = [
   {
     id: "ugc",
@@ -33,8 +40,8 @@ const approvals = [
     border: "border-brand-purple",
     textColor: "text-brand-purple",
     points: [
-      "AICTE approved institution since 2008",
-      "Annual approval for all B.Tech programs",
+      "AICTE approved institution since 2009",
+      "Continuous annual approvals up to Academic Year 2026-27",
       "Compliance with AICTE model curriculum",
       "Eligible for AICTE scholarships",
     ],
@@ -50,10 +57,10 @@ const approvals = [
     border: "border-brand-red",
     textColor: "text-brand-red",
     points: [
-      "PCI approved B.Pharm program",
-      "Compliance with D. Pharm and B. Pharm regulations",
+      "PCI approved B.Pharm (100) and M.Pharm programs",
+      "Continuous annual approvals up to Academic Year 2026-27",
       "State-of-the-art pharmacy laboratories",
-      "Registered pharmacists on faculty",
+      "NBA Accredited UG Pharmacy Program",
     ],
   },
   {
@@ -67,7 +74,7 @@ const approvals = [
     border: "border-brand-orange",
     textColor: "text-brand-orange",
     points: [
-      "Affiliated since 2008",
+      "Affiliated since 2009",
       "JNTUH approved curriculum and syllabus",
       "University examinations conducted by JNTUH",
       "JNTUH degree certificate issued to graduates",
@@ -137,7 +144,7 @@ export default function ApprovalsPage() {
                   ))}
                 </ul>
                 <a
-                  href={`https://www.nnrg.edu.in/approvals-${a.name.toLowerCase()}.php`}
+                  href={approvalLinks[a.id] || `https://www.nnrg.edu.in/approvals-${a.name.toLowerCase()}.php`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`inline-flex items-center gap-2 mt-6 px-5 py-2.5 rounded-xl ${a.bg} ${a.textColor} font-semibold text-sm hover:opacity-80 transition-opacity`}
@@ -158,7 +165,7 @@ export default function ApprovalsPage() {
             {[
               { label: "Mandatory Disclosure", href: "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf" },
               { label: "Governing Body Committee 2025-26", href: "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf" },
-              { label: "NAAC Certificate", href: "https://www.nnrg.edu.in" },
+              { label: "NAAC Certificate", href: "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf" },
               { label: "Organizational Chart", href: "https://nnrg.edu.in/images/organization-chart.png" },
             ].map((doc) => (
               <a

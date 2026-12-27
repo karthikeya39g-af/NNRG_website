@@ -1,0 +1,1824 @@
+{
+    "id": 203,
+    "url": "https://nnrg.edu.in/sopiftl.php",
+    "title": "Pharmacy Dept TFTL",
+    "headings": [],
+    "content": "ABOUT DEPARTMENT\nVISION & MISSION\nPEOs, POs & PSOs\nCOURSE STRUCTURE\nCOURSE CONTENT\nINNOVATIONS BY FACULTY IN TEACHING AND LEARNING\nFEEDBACK\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nSTUDENTS ROLL LIST\nPatents SOP\nSIF\nFLIPPED LEARNING\nI year I sem\nS.No\nCourse Code\nSubject\nName of the Faculty\nLink\n22PS101\nHuman Anatomy and Physiology-I\nT. Sunandha/ A. Maheshwari Goud\nWatch Video\n22PS102\nPharmaceutical Analysis I\nA. Sahithi/P. Swapna\nOpen File\n22PS103\nPharmaceutics\nN. Swapna\n22PS104\nPharmaceutical Inorganic Chemistry\nDr. B. Parijatha/ K. Anusha\n22PS105\nCommunication skills\nN. Kalyani\n22BS107\nRemedial Mathematics\nDr. P. Srinivasa Rao\nI year II sem\nVideo Link\n22PS201\nHuman Anatomy and Physiology -II\nT. Sunandha\n22PS202\nPharmaceutical Organic Chemistry-I\nY. Vishwanadham\n22PS203\nBiochemistry\nT. Vijaya\n22PS204\nPathophysiology\nA. Chaitanya\n22PS205\nComputer Applications in Pharmacy\nG. Newton\nII year I sem\n22PS301\nPharmaceutical Organic Chemistry-II\nK. Ravi Kumar/ Y. Vishwanadham\n22PS302\nPhysical Pharmaceutics-I\nDr. T. Madhurilatha\n22PS303\nPharmaceutical Microbiology\nS. Sathish\n22PS304\nPharmaceutical Engineering\nII year II sem\n22PS401\nPharmaceutical Organic Chemistry-III\nK. Ravi Kumar\n22PS402\nPhysical Pharmaceutics-II\nDr. T. Madhurilatha / V. Kalyani\n22PS403\nPharmacology-I\nA. Suvarna / Ch. Srinivas\n22PS404\nPharmacognosy and Phytochemistry-I\nB. Krishna\n22PS405\nPharmaceutical Jurisprudence\nN. Aravindha\nIII year I sem\n22PS501\nMedicinal Chemistry I\nDr. B. Madhavi Latha / K. Harin Kumar\n22PS502\nIndustrial Pharmacy I\nN. Aravinda / G. Ashvitha\n22PS503\nPharmacology II\nBibhu Prassad Moharana / K. Surya Prakash\n22PS504\nPharmacognosy and Phytochemistry - II\n22PS505\nGeneric Product Development (OE-I)\nDr. B. Sree giri Prasad\n22PS508\nCosmetic Science (OE-II)\nIII year II sem\n22PS601\nMedicinal Chemistry - II\nDr. B. Madhavi Latha\n22PS602\nPharmacology - III\nM. Bibhu Prasad / K. Surya Prakash\n22PS603\nHerbal Drug Technology\nDr. K. Vamshi Sharathnath / Md. Ashma\n22PS604\nBio pharmaceutics and Pharmacokinetics\nDr. B. Sree Giri Prasad / N. Sruthi\n22PS605\nPharmaceutical Quality Assurance (OE-I)\n22PS608\nScreening Methods in Pharmacology (OE-II)\nIV year I sem\n21PS701\nInstrumental Methods of Analysis\nA. Chaitanya / P. Swapna\nOpen Link\n21PS702\nIndustrial Pharmacy-II\nDr. S. Rajashekar\n21PS703\nPharmacy Practice\nDr. Krishna Mohan.C / A. Suvarna\n21PS704\nNovel Drug Delivery Systems\n21PS707\nPharmacovigilance\nM. Bibhu Prasad / Ch. Srinivas\n21PS708\nQuality Control and Standardisation of Herbals (OE-II)\nDr. K. Vamshi Sharathnath\nIV year II sem\n21PS801\nBiostatistics and Research Methodology\n21PS802\nSocial and Preventive Pharmacy\nM. Swapna\n21PS803\n21PS804\nExperimental Pharmacology (OE-I)\nDr. Krishna Mohan .C / T. Vijaya\nPEER REVIEW AND CRITIQUE\nClick Here",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/nnrg-logo-2025.jpeg",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0001_nnrg-logo-2025.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/pharmacy/banners/coursepharmacy.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "1920",
+            "height": "278",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3451_coursepharmacy.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS101",
+                    "Human Anatomy and Physiology-I",
+                    "T. Sunandha/ A. Maheshwari Goud",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS102",
+                    "Pharmaceutical Analysis I",
+                    "A. Sahithi/P. Swapna",
+                    "Open File"
+                ],
+                [
+                    "3",
+                    "22PS103",
+                    "Pharmaceutics",
+                    "N. Swapna",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS104",
+                    "Pharmaceutical Inorganic Chemistry",
+                    "Dr. B. Parijatha/ K. Anusha",
+                    "Watch Video"
+                ],
+                [
+                    "5",
+                    "22PS105",
+                    "Communication skills",
+                    "N. Kalyani",
+                    "Watch Video"
+                ],
+                [
+                    "6",
+                    "22BS107",
+                    "Remedial Mathematics",
+                    "Dr. P. Srinivasa Rao",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video Link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS201",
+                    "Human Anatomy and Physiology -II",
+                    "T. Sunandha",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS202",
+                    "Pharmaceutical Organic Chemistry-I",
+                    "Y. Vishwanadham",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "22PS203",
+                    "Biochemistry",
+                    "T. Vijaya",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS204",
+                    "Pathophysiology",
+                    "A. Chaitanya",
+                    "Open File"
+                ],
+                [
+                    "5",
+                    "22PS205",
+                    "Computer Applications in Pharmacy",
+                    "G. Newton",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video Link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS301",
+                    "Pharmaceutical Organic Chemistry-II",
+                    "K. Ravi Kumar/ Y. Vishwanadham",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS302",
+                    "Physical Pharmaceutics-I",
+                    "Dr. T. Madhurilatha",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "22PS303",
+                    "Pharmaceutical Microbiology",
+                    "S. Sathish",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS304",
+                    "Pharmaceutical Engineering",
+                    "Dr. T. Madhurilatha",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS401",
+                    "Pharmaceutical Organic Chemistry-III",
+                    "K. Ravi Kumar",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS402",
+                    "Physical Pharmaceutics-II",
+                    "Dr. T. Madhurilatha / V. Kalyani",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "22PS403",
+                    "Pharmacology-I",
+                    "A. Suvarna / Ch. Srinivas",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS404",
+                    "Pharmacognosy and Phytochemistry-I",
+                    "B. Krishna",
+                    "Watch Video"
+                ],
+                [
+                    "5",
+                    "22PS405",
+                    "Pharmaceutical Jurisprudence",
+                    "N. Aravindha",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS501",
+                    "Medicinal Chemistry I",
+                    "Dr. B. Madhavi Latha / K. Harin Kumar",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS502",
+                    "Industrial Pharmacy I",
+                    "N. Aravinda / G. Ashvitha",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "22PS503",
+                    "Pharmacology II",
+                    "Bibhu Prassad Moharana / K. Surya Prakash",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS504",
+                    "Pharmacognosy and Phytochemistry - II",
+                    "B. Krishna",
+                    "Watch Video"
+                ],
+                [
+                    "5",
+                    "22PS505",
+                    "Generic Product Development (OE-I)",
+                    "Dr. B. Sree giri Prasad",
+                    "Watch Video"
+                ],
+                [
+                    "6",
+                    "22PS508",
+                    "Cosmetic Science (OE-II)",
+                    "T. Vijaya",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "22PS601",
+                    "Medicinal Chemistry - II",
+                    "Dr. B. Madhavi Latha",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "22PS602",
+                    "Pharmacology - III",
+                    "M. Bibhu Prasad / K. Surya Prakash",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "22PS603",
+                    "Herbal Drug Technology",
+                    "Dr. K. Vamshi Sharathnath / Md. Ashma",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "22PS604",
+                    "Bio pharmaceutics and Pharmacokinetics",
+                    "Dr. B. Sree Giri Prasad / N. Sruthi",
+                    "Watch Video"
+                ],
+                [
+                    "5",
+                    "22PS605",
+                    "Pharmaceutical Quality Assurance (OE-I)",
+                    "S. Sathish",
+                    "Watch Video"
+                ],
+                [
+                    "6",
+                    "22PS608",
+                    "Screening Methods in Pharmacology (OE-II)",
+                    "A. Chaitanya",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "21PS701",
+                    "Instrumental Methods of Analysis",
+                    "A. Chaitanya / P. Swapna",
+                    "Open Link"
+                ],
+                [
+                    "2",
+                    "21PS702",
+                    "Industrial Pharmacy-II",
+                    "Dr. S. Rajashekar",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "21PS703",
+                    "Pharmacy Practice",
+                    "Dr. Krishna Mohan.C / A. Suvarna",
+                    "Open Link"
+                ],
+                [
+                    "4",
+                    "21PS704",
+                    "Novel Drug Delivery Systems",
+                    "Dr. B. Sree Giri Prasad",
+                    "Watch Video"
+                ],
+                [
+                    "5",
+                    "21PS707",
+                    "Pharmacovigilance",
+                    "M. Bibhu Prasad / Ch. Srinivas",
+                    "Watch Video"
+                ],
+                [
+                    "6",
+                    "21PS708",
+                    "Quality Control and Standardisation of Herbals (OE-II)",
+                    "Dr. K. Vamshi Sharathnath",
+                    "Watch Video"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [
+                "S.No",
+                "Course Code",
+                "Subject",
+                "Name of the Faculty",
+                "Video link"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "21PS801",
+                    "Biostatistics and Research Methodology",
+                    "Y. Vishwanadham",
+                    "Watch Video"
+                ],
+                [
+                    "2",
+                    "21PS802",
+                    "Social and Preventive Pharmacy",
+                    "M. Swapna",
+                    "Watch Video"
+                ],
+                [
+                    "3",
+                    "21PS803",
+                    "Pharmaceutical Jurisprudence",
+                    "Dr. S. Rajashekar",
+                    "Watch Video"
+                ],
+                [
+                    "4",
+                    "21PS804",
+                    "Experimental Pharmacology (OE-I)",
+                    "Dr. Krishna Mohan .C / T. Vijaya",
+                    "Watch Video"
+                ]
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/sop/R22sopcos23-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/PDFsopPOsPSOsAttainment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "STUDENTS ROLL LIST",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/studentlist/List_of_Pharmacy_Students_from_2018-19_to_2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Patents SOP",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/Patent SoP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SIF",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/PCI SIF 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Click Here",
+            "url": "https://nnrg.edu.in/PDF/Course/sop/Peer_Review_and_Critique.pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": [
+            "https://www.youtube.com/shorts/OW5PWR8ynes",
+            "https://www.youtube.com/shorts/YbmGHE4ulL0",
+            "https://www.youtube.com/shorts/pnb0U1sY678",
+            "https://www.youtube.com/watch?v=-1BLFeg9siI",
+            "https://www.youtube.com/watch?v=-NT0AZI8DgQ",
+            "https://www.youtube.com/watch?v=0LXj5-kmxno",
+            "https://www.youtube.com/watch?v=8JorqgvyysU",
+            "https://www.youtube.com/watch?v=B0KNRqX_Fok",
+            "https://www.youtube.com/watch?v=DG7iJPLB29w",
+            "https://www.youtube.com/watch?v=IZIwVqZBCK8",
+            "https://www.youtube.com/watch?v=Ld4mrj3W94s",
+            "https://www.youtube.com/watch?v=Neu8cTt5joQ",
+            "https://www.youtube.com/watch?v=Oa-SH9bgq7g",
+            "https://www.youtube.com/watch?v=T_dxUOea2Kc",
+            "https://www.youtube.com/watch?v=TnFoJ7Hhi-M",
+            "https://www.youtube.com/watch?v=YNstP0ESndU",
+            "https://www.youtube.com/watch?v=Ym1_V4g6CAo",
+            "https://www.youtube.com/watch?v=eE5PVfjVvbM",
+            "https://www.youtube.com/watch?v=ep_aMe5Vy9c",
+            "https://www.youtube.com/watch?v=fgPZ3qbHaFs&list=PLCZkcYWq7BF3AcwatVcdeNbYjXSqVLJMv&index=2",
+            "https://www.youtube.com/watch?v=hXvRuOzzLtY",
+            "https://www.youtube.com/watch?v=jYoTpdE38kA",
+            "https://www.youtube.com/watch?v=kBuGvgSMSRk",
+            "https://www.youtube.com/watch?v=lkrTOSUTvAg",
+            "https://www.youtube.com/watch?v=q1gihfEO8fI&t=127s",
+            "https://www.youtube.com/watch?v=r1EqhQLL3tE",
+            "https://www.youtube.com/watch?v=v-hxt_ci13U",
+            "https://www.youtube.com/watch?v=xzVblMBr1vc",
+            "https://youtu.be/3WkbXi8vA_Q?si=5b933t53qFacnisA",
+            "https://youtu.be/EjOOqsWQAMg?si=JCo0uHHcHPPMhyze",
+            "https://youtu.be/NtRlvc36zVI?si=BJbJilbITzWKNOer",
+            "https://youtu.be/WDyQHS8Hqz4?si=4S4SSZApBwETqH2x",
+            "https://youtu.be/dKubyIRiN84?si=DB7L5sFsoAGSmz_c",
+            "https://youtu.be/gmq9izMkXf0?si=U-A-qB6LqeUJt8XI",
+            "https://youtu.be/m26gr04HIVE?si=kNS74q7eNOlsame_",
+            "https://youtu.be/wxwjFVKxSVo?si=5WNDVEJQSqh22meD"
+        ]
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/sopsyllabus.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "Home",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "About NNRG",
+            "url": "https://nnrg.edu.in/about-us.php"
+        },
+        {
+            "text": "Vision, Mission, Core Values & HALLMARKS",
+            "url": "https://nnrg.edu.in/vision-and-mission.php"
+        },
+        {
+            "text": "Chairman's Desk",
+            "url": "https://nnrg.edu.in/chairman-desk.php"
+        },
+        {
+            "text": "Director's Desk",
+            "url": "https://nnrg.edu.in/director-desk.php"
+        },
+        {
+            "text": "Dean's Desk",
+            "url": "https://nnrg.edu.in/deans-desk.php"
+        },
+        {
+            "text": "Approvals / Affiliations",
+            "url": "https://nnrg.edu.in/affiliations.php"
+        },
+        {
+            "text": "UGC",
+            "url": "https://nnrg.edu.in/approvals-ugc.php"
+        },
+        {
+            "text": "AICTE",
+            "url": "https://nnrg.edu.in/approvals-aicte.php"
+        },
+        {
+            "text": "PCI",
+            "url": "https://nnrg.edu.in/approvals-pci.php"
+        },
+        {
+            "text": "JNTUH",
+            "url": "https://nnrg.edu.in/affiliations-jntuh.php"
+        },
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf"
+        },
+        {
+            "text": "Budget",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf"
+        },
+        {
+            "text": "Organizational Chart",
+            "url": "https://nnrg.edu.in/images/organization-chart.png"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf"
+        },
+        {
+            "text": "Courses Offered",
+            "url": "https://nnrg.edu.in/courses-offered.php"
+        },
+        {
+            "text": "Admission Process",
+            "url": "https://nnrg.edu.in/admission-process.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admission-fee-structure.php"
+        },
+        {
+            "text": "Academic Calendars",
+            "url": "https://nnrg.edu.in/academic-calendars.php"
+        },
+        {
+            "text": "Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "About Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "Time Tables",
+            "url": "https://nnrg.edu.in/exam-time-tables.php"
+        },
+        {
+            "text": "Results",
+            "url": "https://nnrg.edu.in/exam-results.php"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf"
+        },
+        {
+            "text": "Terms and Conditions",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-downloads.php"
+        },
+        {
+            "text": "Academic Regulations",
+            "url": "https://nnrg.edu.in/rules-and-regulations.php"
+        },
+        {
+            "text": "Committees",
+            "url": "https://nnrg.edu.in/committees.php"
+        },
+        {
+            "text": "School of Engineering",
+            "url": "https://nnrg.edu.in/school-of-engineering.php"
+        },
+        {
+            "text": "CSE",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "CSE(AI&ML)",
+            "url": "https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php"
+        },
+        {
+            "text": "CSE(DS)",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "ECE",
+            "url": "https://nnrg.edu.in/electronics-and-communication-engineering.php"
+        },
+        {
+            "text": "MECHANICAL",
+            "url": "https://nnrg.edu.in/mechanical-engineering.php"
+        },
+        {
+            "text": "CIVIL",
+            "url": "https://nnrg.edu.in/civil-engineering.php"
+        },
+        {
+            "text": "EEE",
+            "url": "https://nnrg.edu.in/electrical-and-electronics-engineering.php"
+        },
+        {
+            "text": "IT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "H&S",
+            "url": "https://nnrg.edu.in/humanities-and-sciences.php"
+        },
+        {
+            "text": "School of Pharmacy",
+            "url": "https://nnrg.edu.in/school-of-pharmacy.php"
+        },
+        {
+            "text": "School of Management Sciences",
+            "url": "https://nnrg.edu.in/school-of-management-sciences.php"
+        },
+        {
+            "text": "NPTEL Local Chapter",
+            "url": "https://nptel.ac.in/LocalChapter/statistics/421/"
+        },
+        {
+            "text": "CENTRAL LIBRARY",
+            "url": "https://nnrg.edu.in/central-library.php"
+        },
+        {
+            "text": "DIGITAL LIBRARY",
+            "url": "https://nnrg.edu.in/digital-library.php"
+        },
+        {
+            "text": "SEMINAR HALL",
+            "url": "https://nnrg.edu.in/seminar-hall.php"
+        },
+        {
+            "text": "INTERNET FACILITY",
+            "url": "https://nnrg.edu.in/internet-facility.php"
+        },
+        {
+            "text": "SPORTS & GAMES",
+            "url": "https://nnrg.edu.in/sports-and-games.php"
+        },
+        {
+            "text": "GIRLS HOSTEL",
+            "url": "https://nnrg.edu.in/girls-hostel.php"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf"
+        },
+        {
+            "text": "Anti-Ragging Cell",
+            "url": "https://nnrg.edu.in/anti-ragging-cell.php"
+        },
+        {
+            "text": "Transportation",
+            "url": "https://nnrg.edu.in/transportation.php"
+        },
+        {
+            "text": "Cafeteria",
+            "url": "https://nnrg.edu.in/cafeteria.php"
+        },
+        {
+            "text": "NCC",
+            "url": "https://nnrg.edu.in/national-cadet-crops.php"
+        },
+        {
+            "text": "NSS",
+            "url": "https://nnrg.edu.in/national-service-scheme.php"
+        },
+        {
+            "text": "CLUBS",
+            "url": "https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "text": "Elite Gathering",
+            "url": "https://nnrg.edu.in/public-speaking-club.php"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/alumni.php"
+        },
+        {
+            "text": "Women Cell",
+            "url": "https://nnrg.edu.in/women-cell.php"
+        },
+        {
+            "text": "GRIEVANCE AND READDRESSAL CELL",
+            "url": "https://nnrg.edu.in/Grievance_and_Readdressalcell.php"
+        },
+        {
+            "text": "Grievances",
+            "url": "https://nnrg.edu.in/grievances/index.php"
+        },
+        {
+            "text": "SSS",
+            "url": "https://nnrg.edu.in/sss/index.php"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf"
+        },
+        {
+            "text": "E-Content Facility",
+            "url": "https://nnrg.edu.in/e-ContentFacility.php"
+        },
+        {
+            "text": "Placement Cell",
+            "url": "https://nnrg.edu.in/placement-cell.php"
+        },
+        {
+            "text": "Training & Placement Team",
+            "url": "https://nnrg.edu.in/training-and-placement.php"
+        },
+        {
+            "text": "Placement Records",
+            "url": "https://nnrg.edu.in/placement-records.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Task",
+            "url": "https://nnrg.edu.in/task.php"
+        },
+        {
+            "text": "About IQAC",
+            "url": "https://nnrg.edu.in/iqac.php"
+        },
+        {
+            "text": "Vision and Mission",
+            "url": "https://nnrg.edu.in/iqac-vision-and-mission.php"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf"
+        },
+        {
+            "text": "Initiations",
+            "url": "https://nnrg.edu.in/iqac-initiations.php"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf"
+        },
+        {
+            "text": "AQAR Data",
+            "url": "https://nnrg.edu.in/iqac-aqar.php"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf"
+        },
+        {
+            "text": "Achievements",
+            "url": "https://nnrg.edu.in/iic-achievement.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iicevents.php"
+        },
+        {
+            "text": "About",
+            "url": "https://nnrg.edu.in/iiicabout.php"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf"
+        },
+        {
+            "text": "MoUs",
+            "url": "https://nnrg.edu.in/mous.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iiicevents.php"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/parent.php"
+        },
+        {
+            "text": "Teacher",
+            "url": "https://nnrg.edu.in/feedback/teacher.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student-online-classes.php"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer-online-classes.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/online-class-parent.php"
+        },
+        {
+            "text": "StakeHolders-AICTE",
+            "url": "https://css.aicte-india.org/login"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf"
+        },
+        {
+            "text": "events gallery",
+            "url": "https://nnrg.edu.in/events-gallery.php"
+        },
+        {
+            "text": "nnrg @ Media",
+            "url": "https://nnrg.edu.in/media-gallery.php"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "SSR",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "Contact Us",
+            "url": "https://nnrg.edu.in/contact-us.php"
+        },
+        {
+            "text": "Route Map",
+            "url": "https://nnrg.edu.in/route-map.php"
+        },
+        {
+            "text": "About Hyderabad",
+            "url": "https://nnrg.edu.in/about-hyderabad.php"
+        },
+        {
+            "text": "About Telangana",
+            "url": "https://nnrg.edu.in/about-telangana.php"
+        },
+        {
+            "text": "FAQ’S",
+            "url": "https://nnrg.edu.in/FAQS.php"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf"
+        },
+        {
+            "text": "Web Mail",
+            "url": "https://mail.hostinger.com/auth/login"
+        },
+        {
+            "text": "ERP",
+            "url": "https://nnrg.beessoftware.cloud/CloudilyaUnited"
+        },
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/sopaboutus.php"
+        },
+        {
+            "text": "VISION & MISSION",
+            "url": "https://nnrg.edu.in/sopvm.php"
+        },
+        {
+            "text": "PEOs, POs & PSOs",
+            "url": "https://nnrg.edu.in/sopobe.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/sopsyllabus.php"
+        },
+        {
+            "text": "COURSE CONTENT",
+            "url": "https://nnrg.edu.in/sopcoursecontent.php"
+        },
+        {
+            "text": "INNOVATIONS BY FACULTY IN TEACHING AND LEARNING",
+            "url": "https://nnrg.edu.in/sopiftl.php"
+        },
+        {
+            "text": "FEEDBACK",
+            "url": "https://nnrg.edu.in/sopfeedback.php"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/sop/R22sopcos23-24.pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/PDFsopPOsPSOsAttainment.pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/sopheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/sopstaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/soplabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/sopevents.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/sopfacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/sopstudentachievements.php"
+        },
+        {
+            "text": "STUDENTS ROLL LIST",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/studentlist/List_of_Pharmacy_Students_from_2018-19_to_2024-25.pdf"
+        },
+        {
+            "text": "Patents SOP",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/Patent SoP.pdf"
+        },
+        {
+            "text": "SIF",
+            "url": "https://nnrg.edu.in/PDF/events/Pharmacy/PCI SIF 2025-26.pdf"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/m26gr04HIVE?si=kNS74q7eNOlsame_"
+        },
+        {
+            "text": "Open File",
+            "url": "https://docs.google.com/presentation/d/1CKP8QrMBtzhd-ycI8UfK6rqiP8fRnivv/edit?usp=drive_link&ouid=110298901079495473806&rtpof=true&sd=true"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/gmq9izMkXf0?si=U-A-qB6LqeUJt8XI"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=T_dxUOea2Kc"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=Neu8cTt5joQ"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=YNstP0ESndU"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=TnFoJ7Hhi-M"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=TnFoJ7Hhi-M"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/dKubyIRiN84?si=DB7L5sFsoAGSmz_c"
+        },
+        {
+            "text": "Open File",
+            "url": "https://drive.google.com/file/d/1LB7TX7PHLysiFfi-dTGnGpNBPDCejz39/view"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=fgPZ3qbHaFs&list=PLCZkcYWq7BF3AcwatVcdeNbYjXSqVLJMv&index=2"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=r1EqhQLL3tE"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/3WkbXi8vA_Q?si=5b933t53qFacnisA"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=jYoTpdE38kA"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=kBuGvgSMSRk"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=Ym1_V4g6CAo"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/EjOOqsWQAMg?si=JCo0uHHcHPPMhyze"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=IZIwVqZBCK8"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/wxwjFVKxSVo?si=5WNDVEJQSqh22meD"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/WDyQHS8Hqz4?si=4S4SSZApBwETqH2x"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/shorts/YbmGHE4ulL0"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://drive.google.com/file/d/17cQazWRR4ad1Ge3y6_umSPuoe9VtmWyw/view?usp=sharing"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=-NT0AZI8DgQ"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=hXvRuOzzLtY"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=Oa-SH9bgq7g"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=-1BLFeg9siI"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://youtu.be/NtRlvc36zVI?si=BJbJilbITzWKNOer"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=lkrTOSUTvAg"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=DG7iJPLB29w"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=q1gihfEO8fI&t=127s"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=B0KNRqX_Fok"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=eE5PVfjVvbM"
+        },
+        {
+            "text": "Open Link",
+            "url": "https://drive.google.com/file/d/1dmNvFptjJAHnQcGVnVBnZOsEH8pEy91d/view?usp=drive_link"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=8JorqgvyysU"
+        },
+        {
+            "text": "Open Link",
+            "url": "https://drive.google.com/file/d/16Bq9roN7CVrqLna5JToaHoAfkX10AOkk/view"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/shorts/pnb0U1sY678"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=xzVblMBr1vc"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=0LXj5-kmxno"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=Ld4mrj3W94s"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/shorts/OW5PWR8ynes"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=ep_aMe5Vy9c"
+        },
+        {
+            "text": "Watch Video",
+            "url": "https://www.youtube.com/watch?v=v-hxt_ci13U"
+        },
+        {
+            "text": "Click Here",
+            "url": "https://nnrg.edu.in/PDF/Course/sop/Peer_Review_and_Critique.pdf"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/sopiftl.php",
+        "domain": "nnrg.edu.in",
+        "title": "Pharmacy Dept TFTL",
+        "word_count": 411,
+        "character_count": 2874,
+        "reading_time_minutes": 3,
+        "heading_count": 0,
+        "link_count": 230,
+        "department": null,
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:29.452376"
+    },
+    "checksum": "8f894e8846e237fa64073d47e72f080d731a9c8b72f0e7b57f57eef28a27c291",
+    "saved_at": "2026-12-27T07:49:32.640403+00:00"
+}

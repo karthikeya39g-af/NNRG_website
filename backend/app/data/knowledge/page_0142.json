@@ -1,0 +1,1959 @@
+{
+    "id": 142,
+    "url": "https://nnrg.edu.in/eeestaff.php",
+    "title": "EEE Dept Faculty Information",
+    "headings": [
+        {
+            "level": "H4",
+            "text": "PROFESSORS"
+        },
+        {
+            "level": "H4",
+            "text": "ASSOCIATE PROFESSORS"
+        },
+        {
+            "level": "H4",
+            "text": "ASSISTANT PROFESSORS"
+        },
+        {
+            "level": "H4",
+            "text": "HR"
+        },
+        {
+            "level": "H4",
+            "text": "LAB TECHNICIAN"
+        }
+    ],
+    "content": "ABOUT DEPARTMENT\nVISION & MISSION\nPEOs, POs & PSOs\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nFAQ's\nTEACHING FACULTY\nPROFESSORS\nDR. P. RAMESH\nDesignation\nProfessor & Head\nQualification\nM.Tech, Ph.D.\nJNTUH ID\n3173-170914-150723\nAICTE-ID\n1-3543399638\nInstitution-ID\n17F2-1631\nExperience\n14\nE-mail Id\nhod.eee@nnrg.edu.in\nFDP: -\nJournal: 20\nConference: 20\nASSOCIATE PROFESSORS\nDr. GERA KALIDAS BABU\nAssociate Professor\nB.Tech, M.Tech, Ph.D\n19150402-141742\n1-1459146233\n12F2-1095\n11\nkalidasnnrg@gmail.com\nFDP: 8\nJournal: 9\nConference: 6\nASSISTANT PROFESSORS\nDr. KARIKE SWATHI\nAssistant Professor\nM.Tech ,Ph.D(EEE)\n03150404-121541\n1-1504870216\n13F2-1231\n15\nswathi2710@gmail.com\nFDP: 11\nJournal: 6\nConference: 1\nMrs. GUTHA SRIVANI REDDY\nM.Tech\n90150404-121109\n1-2181310932\n13F2-1203\ngsrivanireddy@gmail.com\nFDP: 3\nJournal: -\nConference: 2\nMr. D. RAMESH BABU\nM.Tech (Ph.D)\n8932-151223-120834\n1-2649722385\n15F2-1473\nrameshbabu.ieee@gmail.com\nFDP: 5\nJournal: 1\nMr. B VIJAY KUMAR REDDY\nM.Tech,(PhD)\n2178-160118-220027\n1-3194911938\n16F2-1499\nvijay.nnrg@gmail.com\nFDP: 2\nJournal: 3\nMr. CH MAHESH REDDY\n61150407-152537\n1-2498677190\n14F2-1302\nreddy.mahesh715@gmail.com\nMr. L. VIJAY KUMAR\n5761-150412-164523\n21F8-1710\nlanderivijay@gmail.com\nMs. AEASHA\n2591-210322-225037\n1-9431339368\n21F4-1702\naeashamahmood26495@gmail.com\nDr. M. SHANKAR\nM.Tech,P.hD\n4631-150516-150145\n1-2902481423\n22F2-1779\n10\nshankar.m@eee.nnrg.edu.in\nFDP: 50\nJournal: 16\nMr. GUJJA SANDEEP RAO\n9260-170710-180937\n1-2502906777\n22F2-1790\nsandeeprao.g@eee.nnrg.edu.in\nJournal: 2\nConference: 3\nPOLARAJU SAIHJYOTHI\n4372-161223-164619\n1-3380344221\n23F2-1805\npolarajusaijyothi16@gmail.com\nConference: -\nNON-TEACHING STAFF\nHR\nMrs. SUJATHA.M\n20N1-1007\nsujathajakku@gmail.com\nLAB TECHNICIAN\nMr. ALAVALAPATI SUDARSHAN REDDY\nITI (ELECTRICAL)\n20N1-1005\n25\nMr. GIREDDY NARAYANA REDDY\n20N1-1006\ngnarayana9566@gmail.com",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/nnrg-logo-2025.jpeg",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0001_nnrg-logo-2025.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/banners/eee.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "1920",
+            "height": "278",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0159_eee.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/EEE_HOD2.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "",
+            "section": "PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2866_eee_hod2.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/12F2-1095.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSOCIATE PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2867_12f2-1095.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/13F2-1231.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100",
+            "height": "100%",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2868_13f2-1231.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/Srivani-Reddy.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2869_srivani-reddy.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/15F2-1473.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2870_15f2-1473.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/B-VIJAY-KUMAR-REDDY.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2871_b-vijay-kumar-reddy.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/mahesh.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2872_mahesh.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/L.Vijay Kumar.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2873_l_vijay_kumar.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/AEASHA.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2874_aeasha.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/22F2-1779.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2875_22f2-1779.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/22F2-1790.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2876_22f2-1790.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/23F2-1805.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "ASSISTANT PROFESSORS",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2877_23f2-1805.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/sujatha.M.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "HR",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2878_sujatha_m.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/Alavalapati-Sudarshan-Reddy-Lab-Technician.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "LAB TECHNICIAN",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2879_alavalapati-sudarshan-reddy-lab-technician.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/eee/Gireddy-Narayana-Reddy.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100",
+            "section": "LAB TECHNICIAN",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_2880_gireddy-narayana-reddy.jpg",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Professor & Head"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech, Ph.D."
+                ],
+                [
+                    "JNTUH ID",
+                    "3173-170914-150723"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-3543399638"
+                ],
+                [
+                    "Institution-ID",
+                    "17F2-1631"
+                ],
+                [
+                    "Experience",
+                    "14"
+                ],
+                [
+                    "E-mail Id",
+                    "hod.eee@nnrg.edu.in"
+                ],
+                [
+                    "FDP: -",
+                    "Journal: 20",
+                    "Conference: 20"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Associate Professor"
+                ],
+                [
+                    "Qualification",
+                    "B.Tech, M.Tech, Ph.D"
+                ],
+                [
+                    "JNTUH ID",
+                    "19150402-141742"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-1459146233"
+                ],
+                [
+                    "Institution-ID",
+                    "12F2-1095"
+                ],
+                [
+                    "Experience",
+                    "11"
+                ],
+                [
+                    "E-mail Id",
+                    "kalidasnnrg@gmail.com"
+                ],
+                [
+                    "FDP: 8",
+                    "Journal: 9",
+                    "Conference: 6"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech ,Ph.D(EEE)"
+                ],
+                [
+                    "JNTUH ID",
+                    "03150404-121541"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-1504870216"
+                ],
+                [
+                    "Institution-ID",
+                    "13F2-1231"
+                ],
+                [
+                    "Experience",
+                    "15"
+                ],
+                [
+                    "E-mail Id",
+                    "swathi2710@gmail.com"
+                ],
+                [
+                    "FDP: 11",
+                    "Journal: 6",
+                    "Conference: 1"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech"
+                ],
+                [
+                    "JNTUH ID",
+                    "90150404-121109"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-2181310932"
+                ],
+                [
+                    "Institution-ID",
+                    "13F2-1203"
+                ],
+                [
+                    "Experience",
+                    "6"
+                ],
+                [
+                    "E-mail Id",
+                    "gsrivanireddy@gmail.com"
+                ],
+                [
+                    "FDP: 3",
+                    "Journal: -",
+                    "Conference: 2"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech (Ph.D)"
+                ],
+                [
+                    "JNTUH ID",
+                    "8932-151223-120834"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-2649722385"
+                ],
+                [
+                    "Institution-ID",
+                    "15F2-1473"
+                ],
+                [
+                    "Experience",
+                    "6"
+                ],
+                [
+                    "E-mail Id",
+                    "rameshbabu.ieee@gmail.com"
+                ],
+                [
+                    "FDP: 5",
+                    "Journal: 1",
+                    "Conference: 2"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech,(PhD)"
+                ],
+                [
+                    "JNTUH ID",
+                    "2178-160118-220027"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-3194911938"
+                ],
+                [
+                    "Institution-ID",
+                    "16F2-1499"
+                ],
+                [
+                    "Experience",
+                    "4"
+                ],
+                [
+                    "E-mail Id",
+                    "vijay.nnrg@gmail.com"
+                ],
+                [
+                    "FDP: 2",
+                    "Journal: 3",
+                    "Conference: 2"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.TECH"
+                ],
+                [
+                    "JNTUH ID",
+                    "61150407-152537"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-2498677190"
+                ],
+                [
+                    "Institution-ID",
+                    "14F2-1302"
+                ],
+                [
+                    "Experience",
+                    "4"
+                ],
+                [
+                    "E-mail Id",
+                    "reddy.mahesh715@gmail.com"
+                ],
+                [
+                    "FDP: 2",
+                    "Journal: 1",
+                    "Conference: 1"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech"
+                ],
+                [
+                    "JNTUH ID",
+                    "5761-150412-164523"
+                ],
+                [
+                    "AICTE-ID",
+                    "-"
+                ],
+                [
+                    "Institution-ID",
+                    "21F8-1710"
+                ],
+                [
+                    "Experience",
+                    "8"
+                ],
+                [
+                    "E-mail Id",
+                    "landerivijay@gmail.com"
+                ],
+                [
+                    "FDP: 2",
+                    "Journal: -",
+                    "Conference: 1"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech"
+                ],
+                [
+                    "JNTUH ID",
+                    "2591-210322-225037"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-9431339368"
+                ],
+                [
+                    "Institution-ID",
+                    "21F4-1702"
+                ],
+                [
+                    "Experience",
+                    "8"
+                ],
+                [
+                    "E-mail Id",
+                    "aeashamahmood26495@gmail.com"
+                ],
+                [
+                    "FDP: -",
+                    "Journal: 1",
+                    "Conference: 1"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech,P.hD"
+                ],
+                [
+                    "JNTUH ID",
+                    "4631-150516-150145"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-2902481423"
+                ],
+                [
+                    "Institution-ID",
+                    "22F2-1779"
+                ],
+                [
+                    "Experience",
+                    "10"
+                ],
+                [
+                    "E-mail Id",
+                    "shankar.m@eee.nnrg.edu.in"
+                ],
+                [
+                    "FDP: 50",
+                    "Journal: 16",
+                    "Conference: 2"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech"
+                ],
+                [
+                    "JNTUH ID",
+                    "9260-170710-180937"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-2502906777"
+                ],
+                [
+                    "Institution-ID",
+                    "22F2-1790"
+                ],
+                [
+                    "Experience",
+                    "7"
+                ],
+                [
+                    "E-mail Id",
+                    "sandeeprao.g@eee.nnrg.edu.in"
+                ],
+                [
+                    "FDP: -",
+                    "Journal: 2",
+                    "Conference: 3"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "Assistant Professor"
+                ],
+                [
+                    "Qualification",
+                    "M.Tech"
+                ],
+                [
+                    "JNTUH ID",
+                    "4372-161223-164619"
+                ],
+                [
+                    "AICTE-ID",
+                    "1-3380344221"
+                ],
+                [
+                    "Institution-ID",
+                    "23F2-1805"
+                ],
+                [
+                    "Experience",
+                    "5"
+                ],
+                [
+                    "E-mail Id",
+                    "polarajusaijyothi16@gmail.com"
+                ],
+                [
+                    "FDP: -",
+                    "Journal: -",
+                    "Conference: -"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "HR"
+                ],
+                [
+                    "Qualification",
+                    "M.TECH"
+                ],
+                [
+                    "Institution-ID",
+                    "20N1-1007"
+                ],
+                [
+                    "Experience",
+                    "6"
+                ],
+                [
+                    "E-mail Id",
+                    "sujathajakku@gmail.com"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "LAB TECHNICIAN"
+                ],
+                [
+                    "Qualification",
+                    "ITI (ELECTRICAL)"
+                ],
+                [
+                    "Institution-ID",
+                    "20N1-1005"
+                ],
+                [
+                    "Experience",
+                    "25"
+                ],
+                [
+                    "E-mail Id",
+                    "-"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "",
+                    "Designation",
+                    "LAB TECHNICIAN"
+                ],
+                [
+                    "Qualification",
+                    "ITI (ELECTRICAL)"
+                ],
+                [
+                    "Experience",
+                    "25"
+                ],
+                [
+                    "Institution-ID",
+                    "20N1-1006"
+                ],
+                [
+                    "E-mail Id",
+                    "gnarayana9566@gmail.com"
+                ]
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/eee/eeecos.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/eeePOsPSOsAttainment.pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [
+            "aeashamahmood26495@gmail.com",
+            "gnarayana9566@gmail.com",
+            "gsrivanireddy@gmail.com",
+            "hod.eee@nnrg.edu.in",
+            "kalidasnnrg@gmail.com",
+            "landerivijay@gmail.com",
+            "polarajusaijyothi16@gmail.com",
+            "rameshbabu.ieee@gmail.com",
+            "reddy.mahesh715@gmail.com",
+            "sandeeprao.g@eee.nnrg.edu.in",
+            "shankar.m@eee.nnrg.edu.in",
+            "sujathajakku@gmail.com",
+            "swathi2710@gmail.com",
+            "vijay.nnrg@gmail.com"
+        ],
+        "phones": [
+            "1-1459146233",
+            "1-1504870216",
+            "1-2181310932",
+            "1-2498677190",
+            "1-2502906777",
+            "1-2649722385",
+            "1-2902481423",
+            "1-3194911938",
+            "1-3380344221",
+            "1-3543399638",
+            "1-9431339368"
+        ],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/eeestaff.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "Home",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "About NNRG",
+            "url": "https://nnrg.edu.in/about-us.php"
+        },
+        {
+            "text": "Vision, Mission, Core Values & HALLMARKS",
+            "url": "https://nnrg.edu.in/vision-and-mission.php"
+        },
+        {
+            "text": "Chairman's Desk",
+            "url": "https://nnrg.edu.in/chairman-desk.php"
+        },
+        {
+            "text": "Director's Desk",
+            "url": "https://nnrg.edu.in/director-desk.php"
+        },
+        {
+            "text": "Dean's Desk",
+            "url": "https://nnrg.edu.in/deans-desk.php"
+        },
+        {
+            "text": "Approvals / Affiliations",
+            "url": "https://nnrg.edu.in/affiliations.php"
+        },
+        {
+            "text": "UGC",
+            "url": "https://nnrg.edu.in/approvals-ugc.php"
+        },
+        {
+            "text": "AICTE",
+            "url": "https://nnrg.edu.in/approvals-aicte.php"
+        },
+        {
+            "text": "PCI",
+            "url": "https://nnrg.edu.in/approvals-pci.php"
+        },
+        {
+            "text": "JNTUH",
+            "url": "https://nnrg.edu.in/affiliations-jntuh.php"
+        },
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf"
+        },
+        {
+            "text": "Budget",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf"
+        },
+        {
+            "text": "Organizational Chart",
+            "url": "https://nnrg.edu.in/images/organization-chart.png"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf"
+        },
+        {
+            "text": "Courses Offered",
+            "url": "https://nnrg.edu.in/courses-offered.php"
+        },
+        {
+            "text": "Admission Process",
+            "url": "https://nnrg.edu.in/admission-process.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admission-fee-structure.php"
+        },
+        {
+            "text": "Academic Calendars",
+            "url": "https://nnrg.edu.in/academic-calendars.php"
+        },
+        {
+            "text": "Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "About Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "Time Tables",
+            "url": "https://nnrg.edu.in/exam-time-tables.php"
+        },
+        {
+            "text": "Results",
+            "url": "https://nnrg.edu.in/exam-results.php"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf"
+        },
+        {
+            "text": "Terms and Conditions",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-downloads.php"
+        },
+        {
+            "text": "Academic Regulations",
+            "url": "https://nnrg.edu.in/rules-and-regulations.php"
+        },
+        {
+            "text": "Committees",
+            "url": "https://nnrg.edu.in/committees.php"
+        },
+        {
+            "text": "School of Engineering",
+            "url": "https://nnrg.edu.in/school-of-engineering.php"
+        },
+        {
+            "text": "CSE",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "CSE(AI&ML)",
+            "url": "https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php"
+        },
+        {
+            "text": "CSE(DS)",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "ECE",
+            "url": "https://nnrg.edu.in/electronics-and-communication-engineering.php"
+        },
+        {
+            "text": "MECHANICAL",
+            "url": "https://nnrg.edu.in/mechanical-engineering.php"
+        },
+        {
+            "text": "CIVIL",
+            "url": "https://nnrg.edu.in/civil-engineering.php"
+        },
+        {
+            "text": "EEE",
+            "url": "https://nnrg.edu.in/electrical-and-electronics-engineering.php"
+        },
+        {
+            "text": "IT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "H&S",
+            "url": "https://nnrg.edu.in/humanities-and-sciences.php"
+        },
+        {
+            "text": "School of Pharmacy",
+            "url": "https://nnrg.edu.in/school-of-pharmacy.php"
+        },
+        {
+            "text": "School of Management Sciences",
+            "url": "https://nnrg.edu.in/school-of-management-sciences.php"
+        },
+        {
+            "text": "NPTEL Local Chapter",
+            "url": "https://nptel.ac.in/LocalChapter/statistics/421/"
+        },
+        {
+            "text": "CENTRAL LIBRARY",
+            "url": "https://nnrg.edu.in/central-library.php"
+        },
+        {
+            "text": "DIGITAL LIBRARY",
+            "url": "https://nnrg.edu.in/digital-library.php"
+        },
+        {
+            "text": "SEMINAR HALL",
+            "url": "https://nnrg.edu.in/seminar-hall.php"
+        },
+        {
+            "text": "INTERNET FACILITY",
+            "url": "https://nnrg.edu.in/internet-facility.php"
+        },
+        {
+            "text": "SPORTS & GAMES",
+            "url": "https://nnrg.edu.in/sports-and-games.php"
+        },
+        {
+            "text": "GIRLS HOSTEL",
+            "url": "https://nnrg.edu.in/girls-hostel.php"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf"
+        },
+        {
+            "text": "Anti-Ragging Cell",
+            "url": "https://nnrg.edu.in/anti-ragging-cell.php"
+        },
+        {
+            "text": "Transportation",
+            "url": "https://nnrg.edu.in/transportation.php"
+        },
+        {
+            "text": "Cafeteria",
+            "url": "https://nnrg.edu.in/cafeteria.php"
+        },
+        {
+            "text": "NCC",
+            "url": "https://nnrg.edu.in/national-cadet-crops.php"
+        },
+        {
+            "text": "NSS",
+            "url": "https://nnrg.edu.in/national-service-scheme.php"
+        },
+        {
+            "text": "CLUBS",
+            "url": "https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "text": "Elite Gathering",
+            "url": "https://nnrg.edu.in/public-speaking-club.php"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/alumni.php"
+        },
+        {
+            "text": "Women Cell",
+            "url": "https://nnrg.edu.in/women-cell.php"
+        },
+        {
+            "text": "GRIEVANCE AND READDRESSAL CELL",
+            "url": "https://nnrg.edu.in/Grievance_and_Readdressalcell.php"
+        },
+        {
+            "text": "Grievances",
+            "url": "https://nnrg.edu.in/grievances/index.php"
+        },
+        {
+            "text": "SSS",
+            "url": "https://nnrg.edu.in/sss/index.php"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf"
+        },
+        {
+            "text": "E-Content Facility",
+            "url": "https://nnrg.edu.in/e-ContentFacility.php"
+        },
+        {
+            "text": "Placement Cell",
+            "url": "https://nnrg.edu.in/placement-cell.php"
+        },
+        {
+            "text": "Training & Placement Team",
+            "url": "https://nnrg.edu.in/training-and-placement.php"
+        },
+        {
+            "text": "Placement Records",
+            "url": "https://nnrg.edu.in/placement-records.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Task",
+            "url": "https://nnrg.edu.in/task.php"
+        },
+        {
+            "text": "About IQAC",
+            "url": "https://nnrg.edu.in/iqac.php"
+        },
+        {
+            "text": "Vision and Mission",
+            "url": "https://nnrg.edu.in/iqac-vision-and-mission.php"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf"
+        },
+        {
+            "text": "Initiations",
+            "url": "https://nnrg.edu.in/iqac-initiations.php"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf"
+        },
+        {
+            "text": "AQAR Data",
+            "url": "https://nnrg.edu.in/iqac-aqar.php"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf"
+        },
+        {
+            "text": "Achievements",
+            "url": "https://nnrg.edu.in/iic-achievement.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iicevents.php"
+        },
+        {
+            "text": "About",
+            "url": "https://nnrg.edu.in/iiicabout.php"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf"
+        },
+        {
+            "text": "MoUs",
+            "url": "https://nnrg.edu.in/mous.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iiicevents.php"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/parent.php"
+        },
+        {
+            "text": "Teacher",
+            "url": "https://nnrg.edu.in/feedback/teacher.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student-online-classes.php"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer-online-classes.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/online-class-parent.php"
+        },
+        {
+            "text": "StakeHolders-AICTE",
+            "url": "https://css.aicte-india.org/login"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf"
+        },
+        {
+            "text": "events gallery",
+            "url": "https://nnrg.edu.in/events-gallery.php"
+        },
+        {
+            "text": "nnrg @ Media",
+            "url": "https://nnrg.edu.in/media-gallery.php"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "SSR",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "Contact Us",
+            "url": "https://nnrg.edu.in/contact-us.php"
+        },
+        {
+            "text": "Route Map",
+            "url": "https://nnrg.edu.in/route-map.php"
+        },
+        {
+            "text": "About Hyderabad",
+            "url": "https://nnrg.edu.in/about-hyderabad.php"
+        },
+        {
+            "text": "About Telangana",
+            "url": "https://nnrg.edu.in/about-telangana.php"
+        },
+        {
+            "text": "FAQ’S",
+            "url": "https://nnrg.edu.in/FAQS.php"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf"
+        },
+        {
+            "text": "Web Mail",
+            "url": "https://mail.hostinger.com/auth/login"
+        },
+        {
+            "text": "ERP",
+            "url": "https://nnrg.beessoftware.cloud/CloudilyaUnited"
+        },
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/eeeaboutus.php"
+        },
+        {
+            "text": "VISION & MISSION",
+            "url": "https://nnrg.edu.in/eeevm.php"
+        },
+        {
+            "text": "PEOs, POs & PSOs",
+            "url": "https://nnrg.edu.in/eeeobe.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/eeesyllabus.php"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/eee/eeecos.pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/eeePOsPSOsAttainment.pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/eeeheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/eeestaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/eeelabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/eeeevents.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/eeefacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/eeestudentachievements.php"
+        },
+        {
+            "text": "FAQ's",
+            "url": "https://nnrg.edu.in/eee-faq.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/eeestaff.php",
+        "domain": "nnrg.edu.in",
+        "title": "EEE Dept Faculty Information",
+        "word_count": 224,
+        "character_count": 1992,
+        "reading_time_minutes": 2,
+        "heading_count": 5,
+        "link_count": 182,
+        "department": "EEE",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:42.015158"
+    },
+    "checksum": "87abdde365a194fb73ace57fab51d46c55f68711a41331b621f0dc63e4907f66",
+    "saved_at": "2026-12-27T07:49:32.538530+00:00"
+}

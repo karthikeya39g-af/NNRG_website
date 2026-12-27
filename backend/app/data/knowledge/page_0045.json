@@ -1,114 +1,130 @@
 {
     "id": 45,
-    "url": "https://nnrg.edu.in/csefd.php",
-    "title": "CSE Dept Feedback",
+    "url": "https://nnrg.edu.in/feedback/parent.php",
+    "title": "Parent Feedback Form | Nalla Narasimha Reddy Group of Institution",
     "headings": [
         {
             "level": "H1",
-            "text": "FEEDBACK FORMS"
+            "text": "Parent's Feedback Form"
+        },
+        {
+            "level": "H4",
+            "text": "Feedback for Review of Syllabus"
+        },
+        {
+            "level": "H5",
+            "text": "NOTE : You are requested to give your valuable feedback on subject of your interest for the purpose of syllabus review"
+        },
+        {
+            "level": "H6",
+            "text": "*Mandatory"
         }
     ],
-    "content": "ABOUT DEPARTMENT\nVISION, MISSION & PEOs\nPOs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nSTUDENT ACADEMIC PERFORMANCE\nFEEDBACK\nFAQ'S\nFEEDBACK FORMS\nAlumni Feedback Form\nEmployer Feedback Form\nParent Feedback Form\nExit Survey Feedback Form\nTo Download Feedback Reports\nLogin",
-    "links": [
+    "content": "Parent's Feedback Form\nFeedback for Review of Syllabus\nNOTE :\nYou are requested to give your valuable feedback on subject of your interest for the purpose of syllabus review\n*Mandatory\n* Name of the parent/Guardian :\n* Name of the ward :\n*Contact No :\nE-mail I'd :\n* Name of Course :\n*Name of the Department :\n--SELECT--\nComputer Science & Engineering\nElectronics & Communication Engineering\nElectrical and Electronics Engineering\nCivil Engineering\nMechanical Engineering\nPharmacy\nManagement Sciences\nSNo\nContent\nCourse is well structured and caters to the aptitude, interest and learning outcomes of your ward\nYour ward can make a gainful career in future as a result of the course\nThe course has enabled your ward to secure overall personality development\nThere is good balance between theory and application in your ward\nOverall rating on the syllabus\nGive suggestions for improvement : (Optional)\nSubmit\nDeveloped & Maintained By\nDepartment of CSE,NNRG",
+    "images": [
         {
-            "text": "ABOUT DEPARTMENT",
-            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
-        },
-        {
-            "text": "VISION, MISSION & PEOs",
-            "url": "https://nnrg.edu.in/cse-vision-mission.php"
-        },
-        {
-            "text": "POs & PSOs",
-            "url": "https://nnrg.edu.in/cse_po_pso.php"
-        },
-        {
-            "text": "BOARD OF STUDIES",
-            "url": "https://nnrg.edu.in/csebos.php"
-        },
-        {
-            "text": "COURSE STRUCTURE",
-            "url": "https://nnrg.edu.in/csesyllabus.php"
-        },
-        {
-            "text": "COURSE OUTCOMES",
-            "url": "https://nnrg.edu.in/PDF\\CO\\cse\\cse_cos.pdf"
-        },
-        {
-            "text": "POs & PSOs ATTAINMENT",
-            "url": "https://nnrg.edu.in/PDF\\CSEPOsPSOsAttainment.pdf"
-        },
-        {
-            "text": "DEPARTMENT HEAD PROFILE",
-            "url": "https://nnrg.edu.in/cseheadprofile.php"
-        },
-        {
-            "text": "DEPARTMENT FACULTY",
-            "url": "https://nnrg.edu.in/csestaff.php"
-        },
-        {
-            "text": "DEPARTMENT LABS",
-            "url": "https://nnrg.edu.in/cselabs.php"
-        },
-        {
-            "text": "DEPARTMENT ACTIVITIES",
-            "url": "https://nnrg.edu.in/cseevents.php"
-        },
-        {
-            "text": "FACULTY ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csefacultyachievement.php"
-        },
-        {
-            "text": "STUDENTS ACHIEVEMENTS",
-            "url": "https://nnrg.edu.in/csestudentachievements.php"
-        },
-        {
-            "text": "STUDENT ACADEMIC PERFORMANCE",
-            "url": "https://nnrg.edu.in/spr/"
-        },
-        {
-            "text": "FEEDBACK",
-            "url": "https://nnrg.edu.in/csefd.php"
-        },
-        {
-            "text": "FAQ'S",
-            "url": "https://nnrg.edu.in/faq.php"
-        },
-        {
-            "text": "Alumni Feedback Form",
-            "url": "https://nnrg.edu.in/feedback/fdAlumni.php"
-        },
-        {
-            "text": "Employer Feedback Form",
-            "url": "https://nnrg.edu.in/feedback/fdEmployer.php"
-        },
-        {
-            "text": "Parent Feedback Form",
-            "url": "https://nnrg.edu.in/feedback/fdParent.php"
-        },
-        {
-            "text": "Exit Survey Feedback Form",
-            "url": "https://nnrg.edu.in/feedback/fdexitsurvey.php"
-        },
-        {
-            "text": "Login",
-            "url": "https://nnrg.edu.in/feedback/signin.php"
+            "url": "https://nnrg.edu.in/feedback/NNRG-LOGO.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "80%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0167_nnrg-logo.png",
+            "download_status": "downloaded"
         }
     ],
-    "metadata": {
-        "url": "https://nnrg.edu.in/csefd.php",
-        "domain": "nnrg.edu.in",
-        "title": "CSE Dept Feedback",
-        "word_count": 58,
-        "character_count": 431,
-        "reading_time_minutes": 1,
-        "heading_count": 1,
-        "link_count": 21,
-        "department": "Computer Science",
-        "category": "Departments",
-        "language": "en",
-        "crawled_at": "2026-07-18T19:36:54.399314"
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "Course is well structured and caters to the aptitude, interest and learning outcomes of your ward",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Your ward can make a gainful career in future as a result of the course",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "The course has enabled your ward to secure overall personality development",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "There is good balance between theory and application in your ward",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Overall rating on the syllabus",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
     },
-    "checksum": "7f1e6cdcd2e7affc721aa66d9fc04d6c0d93dcde803e25ee4df3d62cadf3646f",
-    "saved_at": "2026-07-18T19:36:54.399375"
+    "meta": {
+        "description": "Colorlib Templates",
+        "keywords": "Colorlib Templates",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/feedback/parent.php",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/parent.php",
+        "domain": "nnrg.edu.in",
+        "title": "Parent Feedback Form | Nalla Narasimha Reddy Group of Institution",
+        "word_count": 152,
+        "character_count": 956,
+        "reading_time_minutes": 1,
+        "heading_count": 4,
+        "link_count": 0,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:43:07.695996"
+    },
+    "checksum": "021695e9b35dd3f100890c4ade960dd081932665da534348bf4872380396db1f",
+    "saved_at": "2026-12-27T07:49:32.388927+00:00"
 }

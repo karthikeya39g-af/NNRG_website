@@ -20,7 +20,7 @@ export default function PlacementRecordsPage() {
       <section className="max-w-5xl mx-auto px-6 py-16">
         <div className="grid md:grid-cols-3 gap-6 mb-12">
           {[
-            { icon: TrendingUp, label: "Best Year", value: "2023-24", sub: "320 students placed", color: "text-brand-blue" },
+            { icon: TrendingUp, label: "Latest Year", value: "2025-26", sub: "340 students placed", color: "text-brand-blue" },
             { icon: Award, label: "Highest Package Ever", value: "24 LPA", sub: "Top 5 students", color: "text-brand-purple" },
             { icon: Building, label: "Total Companies", value: "150+", sub: "Across all years", color: "text-brand-red" },
           ].map((s, i) => (

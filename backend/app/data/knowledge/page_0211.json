@@ -1,0 +1,199 @@
+{
+    "id": 211,
+    "url": "https://nnrg.edu.in/feedback/fdEmployer.php",
+    "title": "Employer Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Employer Feedback *Mandatory * Name Of Employer : * Name Of The Organization : * Designation :"
+        },
+        {
+            "level": "H5",
+            "text": "*Mandatory"
+        }
+    ],
+    "content": "Login\nEmployer Feedback\n*Mandatory\nName Of Employer :\nName Of The Organization :\nDesignation :\n1:\nUnsatisfactory\n2:\nPoor\n3:\nModerate\n4:\nGood\n5:\nExcellent\nPlease rate the following features of our Alumni who are working in your organization.\nSNo\nContent\nKnowledge of Core Engineering\nProblem solving ability\nQuality of Work\nAttitude to Work\nOrganization and Planning Skills\nTime Management\nTeamwork Abilities\nVerbal Communication Skills\nWritten Communication Skills\n10\nCreativity and Innovation\n11\nDecision Making\n12\nInterpersonal Skills\n13\nInclination towards need of the society\nDesign & Developed by\nDepartment of CSE,NNRG.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/feedback/images/nnrg-logo-autonomous.webp",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "90",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_4103_nnrg-logo-autonomous.webp",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [
+                "SNo",
+                "Content",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+            ],
+            "rows": [
+                [
+                    "1",
+                    "Knowledge of Core Engineering",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "2",
+                    "Problem solving ability",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "3",
+                    "Quality of Work",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "4",
+                    "Attitude to Work",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "5",
+                    "Organization and Planning Skills",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "6",
+                    "Time Management",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "7",
+                    "Teamwork Abilities",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "8",
+                    "Verbal Communication Skills",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "9",
+                    "Written Communication Skills",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "10",
+                    "Creativity and Innovation",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "11",
+                    "Decision Making",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "12",
+                    "Interpersonal Skills",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ],
+                [
+                    "13",
+                    "Inclination towards need of the society",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                ]
+            ]
+        }
+    ],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "Login",
+            "url": "https://nnrg.edu.in/feedback/signin.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/feedback/fdEmployer.php",
+        "domain": "nnrg.edu.in",
+        "title": "Employer Feedback Form - NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 92,
+        "character_count": 625,
+        "reading_time_minutes": 1,
+        "heading_count": 2,
+        "link_count": 1,
+        "department": "Computer Science",
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:36.584260"
+    },
+    "checksum": "342993165a5fafba6c50e29d2c41160395b498021389c18cac028bd85a74643a",
+    "saved_at": "2026-12-27T07:49:32.651972+00:00"
+}

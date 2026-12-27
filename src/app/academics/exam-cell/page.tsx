@@ -2,7 +2,8 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ClipboardList, Clock, Trophy, Download, ExternalLink, CheckCircle, AlertCircle } from "lucide-react";
+import Link from "next/link";
+import { ClipboardList, Clock, Trophy, Download, ExternalLink, AlertCircle, ChevronRight } from "lucide-react";
 
 const features = [
   { icon: Clock, title: "Schedule Management", desc: "Responsible for announcement of academic schedules and preparation of exam question papers.", color: "text-brand-blue", bg: "bg-brand-blue/10" },
@@ -21,12 +22,12 @@ const upcomingExams = [
 ];
 
 const downloads = [
-  { name: "Hall Ticket Download", url: "https://www.nnrg.edu.in" },
-  { name: "Exam Time Table (I-I)", url: "https://www.nnrg.edu.in/exam-time-tables.php" },
-  { name: "Exam Results Portal", url: "https://www.nnrg.edu.in/exam-results.php" },
-  { name: "Application for Recounting", url: "https://www.nnrg.edu.in" },
-  { name: "Application for Photocopy", url: "https://www.nnrg.edu.in" },
-  { name: "Terms & Conditions", url: "https://www.nnrg.edu.in/terms-and-conditions.php" },
+  { name: "All Exam Time Tables (B.Tech / B.Pharm / MBA)", url: "/academics/exam-cell/timetables", type: "internal" as const },
+  { name: "B.Tech I-I (R-25) Regular Time Table", url: "/docs/exam-cell/BTech-I-Year-I-Sem-R25-Regular-Jan-2026.pdf", type: "download" as const },
+  { name: "B.Pharm I-I (R-25) Regular Time Table", url: "/docs/exam-cell/BPharm-I-Year-I-Sem-R25-March-2026.pdf", type: "download" as const },
+  { name: "Application for Grace Marks (R21 & R22)", url: "/docs/exam-cell/GRACE_MARKS_APPLICATION_FORM.pdf", type: "download" as const },
+  { name: "Undertaking for Grace Marks (R21 & R22)", url: "/docs/exam-cell/UNDERTAKING_FOR_GRACE_MARKS.pdf", type: "download" as const },
+  { name: "Application for Transcripts (2021-22+)", url: "/docs/exam-cell/Application-for-Transcripts.pdf", type: "download" as const },
 ];
 
 export default function ExamCellPage() {
@@ -102,10 +103,10 @@ export default function ExamCellPage() {
             ))}
           </div>
           <div className="mt-6 text-center">
-            <a href="https://www.nnrg.edu.in/exam-time-tables.php" target="_blank" rel="noopener noreferrer"
+            <Link href="/academics/exam-cell/timetables"
               className="inline-flex items-center gap-2 px-6 py-3 bg-brand-blue text-white rounded-xl font-semibold hover:bg-blue-700 transition-colors">
-              View Full Time Table <ExternalLink size={16} />
-            </a>
+              View All Time Tables &amp; Download <ChevronRight size={16} />
+            </Link>
           </div>
         </div>
       </section>
@@ -115,9 +116,9 @@ export default function ExamCellPage() {
         <div className="bg-gradient-to-br from-brand-blue to-brand-purple rounded-3xl p-10 text-center text-white">
           <Trophy size={48} className="mx-auto mb-4 opacity-80" />
           <h2 className="text-2xl font-bold mb-3">Check Examination Results</h2>
-          <p className="text-white/80 mb-8 max-w-xl mx-auto">Results for all JNTUH affiliated examinations are published on the JNTUH official portal.</p>
+          <p className="text-white/80 mb-8 max-w-xl mx-auto">Results for all JNTUH affiliated examinations are published on the NNRG &amp; JNTUH results portals.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href="https://www.nnrg.edu.in/exam-results.php" target="_blank" rel="noopener noreferrer"
+            <a href="https://nnrg.edu.in/spr/" target="_blank" rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-6 py-3 bg-white text-brand-blue rounded-xl font-bold hover:bg-gray-100 transition-colors">
               NNRG Results Portal <ExternalLink size={16} />
             </a>
@@ -132,18 +133,29 @@ export default function ExamCellPage() {
       {/* Downloads */}
       <section id="downloads" className="bg-gray-50 py-16 px-6">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold text-gray-900 mb-8">Downloads & Forms</h2>
+          <h2 className="text-2xl font-bold text-gray-900 mb-8">Downloads &amp; Forms</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {downloads.map((doc, i) => (
-              <a key={i} href={doc.url} target="_blank" rel="noopener noreferrer"
-                className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-blue/30 transition-all group">
-                <div className="flex items-center gap-3">
-                  <Download size={16} className="text-brand-blue" />
-                  <span className="font-medium text-gray-800 text-sm group-hover:text-brand-blue transition-colors">{doc.name}</span>
-                </div>
-                <ExternalLink size={14} className="text-gray-300 group-hover:text-brand-blue transition-colors" />
-              </a>
-            ))}
+            {downloads.map((doc, i) =>
+              doc.type === "internal" ? (
+                <Link key={i} href={doc.url}
+                  className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-blue/30 transition-all group">
+                  <div className="flex items-center gap-3">
+                    <ClipboardList size={16} className="text-brand-purple flex-shrink-0" />
+                    <span className="font-medium text-gray-800 text-sm group-hover:text-brand-blue transition-colors">{doc.name}</span>
+                  </div>
+                  <ChevronRight size={16} className="text-gray-400 group-hover:text-brand-blue transition-colors flex-shrink-0" />
+                </Link>
+              ) : (
+                <a key={i} href={doc.url} download
+                  className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-blue/30 transition-all group">
+                  <div className="flex items-center gap-3">
+                    <Download size={16} className="text-brand-blue flex-shrink-0" />
+                    <span className="font-medium text-gray-800 text-sm group-hover:text-brand-blue transition-colors">{doc.name}</span>
+                  </div>
+                  <span className="text-xs font-semibold text-brand-blue bg-brand-blue/10 px-2.5 py-1 rounded-lg flex-shrink-0">PDF</span>
+                </a>
+              )
+            )}
           </div>
         </div>
       </section>
@@ -154,7 +166,7 @@ export default function ExamCellPage() {
           <AlertCircle className="text-brand-orange flex-shrink-0" size={36} />
           <div>
             <h3 className="font-bold text-gray-900 mb-2">Exam Cell Contact</h3>
-            <p className="text-gray-600">For exam-related queries, contact the Examination Cell at <span className="font-semibold text-brand-blue">exams@nnrg.edu.in</span> or call <span className="font-semibold">+91-8647-252366</span> during office hours (9 AM – 5 PM, Mon–Sat).</p>
+            <p className="text-gray-600">For exam-related queries, contact the Examination Branch at <span className="font-semibold text-brand-blue">admin@nnrg.edu.in</span> or call <span className="font-semibold">+91 9885294439</span> during office hours (9 AM – 5 PM, Mon–Sat).</p>
           </div>
         </div>
       </section>

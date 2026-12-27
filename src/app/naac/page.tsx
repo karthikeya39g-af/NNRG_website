@@ -102,12 +102,17 @@ export default function NAACPage() {
         {/* Documents */}
         <h2 className="text-2xl font-bold text-gray-900 mb-6">NAAC Documents</h2>
         <div className="grid sm:grid-cols-2 gap-4">
-          {["NAAC Certificate (A+ Grade)", "Self Study Report (SSR)", "NAAC Peer Team Report", "IQAC Annual Report", "Best Practices Document", "Institutional Distinctiveness"].map((doc, i) => (
-            <a key={i} href="https://www.nnrg.edu.in" target="_blank" rel="noopener noreferrer"
+          {[
+            { title: "NAAC Accreditation Certificate", url: "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf" },
+            { title: "Self Study Report (SSR)", url: "https://nnrg.edu.in/PDF/NNRG-SSR.pdf" },
+            { title: "NAAC Peer Team Recommendations", url: "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf" },
+            { title: "IQAC AQAR Data", url: "https://nnrg.edu.in/iqac-aqar.php" },
+          ].map((doc, i) => (
+            <a key={i} href={doc.url} target="_blank" rel="noopener noreferrer"
               className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-purple/30 transition-all group">
               <div className="flex items-center gap-3">
                 <Download size={16} className="text-brand-purple" />
-                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-purple transition-colors">{doc}</span>
+                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-purple transition-colors">{doc.title}</span>
               </div>
               <ExternalLink size={14} className="text-gray-300 group-hover:text-brand-purple" />
             </a>

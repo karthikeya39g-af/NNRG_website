@@ -130,16 +130,23 @@ export default function NIRFPage() {
       <section className="max-w-5xl mx-auto px-6 py-16">
         <h2 className="text-2xl font-bold text-gray-900 mb-8">NIRF Reports & Downloads</h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {["NIRF 2024 — Overall", "NIRF 2024 — Engineering", "NIRF 2024 — Pharmacy", "NIRF 2023 — Overall", "NIRF 2023 — Engineering", "NIRF 2022 — Overall"].map((doc, i) => (
+          {[
+            { title: "NIRF 2026 — Overall", url: "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf" },
+            { title: "NIRF 2026 — Engineering", url: "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf" },
+            { title: "NIRF 2026 — Pharmacy", url: "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf" },
+            { title: "NIRF 2026 — Management (MBA)", url: "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf" },
+            { title: "NIRF 2025 — Overall", url: "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf" },
+            { title: "NIRF 2025 — Engineering", url: "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf" },
+          ].map((doc, i) => (
             <a key={i}
-              href="https://www.nnrg.edu.in"
+              href={doc.url}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-between bg-white rounded-xl px-5 py-4 shadow-sm border border-gray-100 hover:shadow-md hover:border-brand-purple/30 transition-all group"
             >
               <div className="flex items-center gap-3">
                 <Award size={16} className="text-brand-purple" />
-                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-purple transition-colors">{doc}</span>
+                <span className="font-medium text-gray-800 text-sm group-hover:text-brand-purple transition-colors">{doc.title}</span>
               </div>
               <Download size={14} className="text-gray-300 group-hover:text-brand-purple transition-colors" />
             </a>

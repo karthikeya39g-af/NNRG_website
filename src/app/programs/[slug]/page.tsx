@@ -32,7 +32,7 @@ export default function DepartmentPage() {
         {slug === 'cse-ds' && (
           <div 
             className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40" 
-            style={{ backgroundImage: "url('/images/chatgpt-banner.png')" }} 
+            style={{ backgroundImage: "url('/images/nnrg/banner-ds-hod.jpeg')" }} 
           />
         )}
         <div className="absolute inset-0 bg-black/40" />
@@ -138,8 +138,12 @@ export default function DepartmentPage() {
       {/* HOD */}
       <section className="max-w-5xl mx-auto px-6 py-16">
         <div className="bg-gradient-to-br from-brand-blue to-brand-purple rounded-3xl p-10 text-white flex flex-col md:flex-row items-center gap-8">
-          <div className="w-28 h-28 rounded-full bg-white/20 flex items-center justify-center text-5xl flex-shrink-0">
-            👨‍🏫
+          <div className="w-28 h-28 rounded-full bg-white/20 flex items-center justify-center text-5xl flex-shrink-0 overflow-hidden border-2 border-white/30">
+            {dept.hodPhoto ? (
+              <img src={dept.hodPhoto} alt={dept.hodName} className="w-full h-full object-cover object-top" />
+            ) : (
+              "👨‍🏫"
+            )}
           </div>
           <div>
             <p className="text-white/70 font-medium text-sm uppercase tracking-wider mb-2">Head of Department</p>

@@ -20,7 +20,7 @@ export default function About() {
       bgColor: "bg-brand-blue/10",
       borderColor: "border-brand-blue/20",
       title: "Inception & Growth",
-      content: "The Department of Data Science was established in the year 2021 with an initial intake of 60 students, which was later increased to 120 students in 2023 due to the growing demand in the field. Since its inception, the department has been progressing in strength, infrastructure, and academic excellence."
+      content: "The Department of Data Science was established in the year 2021 with an initial intake of 60 students, which was subsequently expanded to 180 students (126 A-Category and 54 B-Category) due to growing industry demand. Since its inception, the department has been progressing in strength, infrastructure, and academic excellence."
     },
     {
       icon: BrainCircuit,
@@ -108,7 +108,7 @@ export default function About() {
                 <section.icon className={`w-8 h-8 ${section.color}`} strokeWidth={2.5} />
               </div>
               <h3 className="text-2xl font-bold text-gray-900 mb-4">{section.title}</h3>
-              <p className="text-gray-600 text-lg leading-relaxed flex-grow">
+              <p className="text-gray-600 text-lg leading-relaxed flex-grow text-justify">
                 {section.content}
               </p>
             </motion.div>
@@ -129,7 +129,7 @@ export default function About() {
             <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6 leading-tight">
               Bridging the Gap Between <br className="hidden md:block" /> Academia and Industry
             </h2>
-            <p className="text-lg md:text-xl text-white/90 max-w-4xl mx-auto font-medium leading-relaxed">
+            <p className="text-lg md:text-xl text-white/90 max-w-4xl mx-auto font-medium leading-relaxed text-justify">
               The teaching faculty is deeply committed to academic and research excellence, constantly updating themselves with emerging technologies to impart cutting-edge knowledge. With a vision to bridge the gap between academia and industry, the Department of Data Science is grooming the next generation of professionals to excel in the rapidly evolving world of data.
             </p>
           </div>

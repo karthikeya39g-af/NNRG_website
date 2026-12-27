@@ -1,0 +1,58 @@
+{
+    "id": 215,
+    "url": "https://nnrg.edu.in/recruitment/login.php",
+    "title": "NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+    "headings": [
+        {
+            "level": "H2",
+            "text": "Login"
+        }
+    ],
+    "content": "Login\nUsername\nPassword",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/recruitment/NNRG-LOGO.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "85%",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3233_nnrg-logo.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [],
+    "documents": [],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "Colorlib Templates",
+        "keywords": "Colorlib Templates",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "",
+        "last_modified": ""
+    },
+    "links": [],
+    "metadata": {
+        "url": "https://nnrg.edu.in/recruitment/login.php",
+        "domain": "nnrg.edu.in",
+        "title": "NNRG Group Engineering,Pharmacy,MBA College Hyderabad JNTU",
+        "word_count": 3,
+        "character_count": 23,
+        "reading_time_minutes": 1,
+        "heading_count": 1,
+        "link_count": 0,
+        "department": null,
+        "category": "General",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:45:38.615190"
+    },
+    "checksum": "16500ede73589e5dd065bb3d34e2e5a0a8934c5c055161a86d0e81330758f195",
+    "saved_at": "2026-12-27T07:49:32.653107+00:00"
+}

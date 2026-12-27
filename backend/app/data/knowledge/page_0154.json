@@ -1,0 +1,1552 @@
+{
+    "id": 154,
+    "url": "https://nnrg.edu.in/ecelabs.php",
+    "title": "ECE Dept Laboratories",
+    "headings": [
+        {
+            "level": "H3",
+            "text": "ELECTRONIC DEVICES & CIRCUITS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "ELECTRONIC CIRCUITS ANALYSIS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "ANALOG & DIGITAL COMMUNICATIONS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "BASIC SIMULATION LAB"
+        },
+        {
+            "level": "H3",
+            "text": "DIGITAL SIGNAL PROCESSING LAB"
+        },
+        {
+            "level": "H3",
+            "text": "MICROPROCESSORS & MICRCONTROLLERS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "DIGITAL & ANALOG IC APPLICATIONS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "E-CAD AND VLSI LAB"
+        },
+        {
+            "level": "H3",
+            "text": "MICROWAVE ENGINEERING LAB"
+        },
+        {
+            "level": "H3",
+            "text": "EMBEDDED SYSTEMS LAB"
+        },
+        {
+            "level": "H3",
+            "text": "DIGITAL SYSTEM DESIGN LAB"
+        },
+        {
+            "level": "H3",
+            "text": "DATA COMMUNICATION & NETWORKS LAB"
+        }
+    ],
+    "content": "ABOUT DEPARTMENT\nVISION & MISSION\nPEOs, POs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nCOURSE CONTENT\nINNOVATIONS BY FACULTY IN TEACHING AND LEARNING\nFEEDBACK\nACADEMIC PLAN\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nFAQ'S\nSTUDENTS ROLL LIST\nELECTRONIC DEVICES & CIRCUITS LAB\nOBJECTIVE\nThis is our busiest set of laboratories, in terms of utilization. This is the main lab where basic experiments like device characteristics and basic analog circuits are held. This lab is sufficient to hold a number of experiments suitable for giving students enough exposure to enable them, to easily adopt experiments in more advanced laboratories in the department.\nAll basic electronic devices and their characteristics & applications can be studied. Using these devices the small electronic circuits can de designed, constructed and verified. In order to introduce the students with basic components of electronics this lab is furnished with analog & digital storage Oscilloscopes, function generators and digital multi-meters. Students can perform experiments on P-N junction diode, Zener Diode, rectifiers, filters, transistor biasing and their characteristics in different modes, UJT characteristics, FETs characteristics, CE& CC amplifier, FET amplifier.\nMajor Equipment\n1. Ammeters\n2. Digital Multi-meter\n3. Dual Regulated Power Supply\n4. Cathode Ray Oscilloscope (30 MHz)\n5. Function Generator\n6. Decade Resistance Box\n7. Decade Capacitance Box\n8. Decade Inductance Box\n9. Digital IC Trainer Kit\n10. CRO Probes\nELECTRONIC CIRCUITS ANALYSIS LAB\nThis Lab familiarize the students with the fundamentals of analog electronics. This Lab is equipped with a wide range of devices, which helps the students to undergo intensive training and provides a deep insight into the world of electronics.\nThis lab provides a skeleton of applied electronics. In this lab, experiments for Electronic Circuits & Pulse Circuits are carried out. Electronic Circuits & Pulse Circuit experiments are designed to understand the working principles of the Linear & Non- Linear behavior of semiconductor components. It also gives the basic idea for the analysis and design of electronic circuits like clipper, clamper, amplifiers, oscillators, multi vibrators, etc.\n1. Bread Boards\n2. Cathode Ray Oscilloscope(20 MHz & 30 MHz)\n3. Voltmeters\n4. Ammeters\n5. Digital Multimeter\n6. Dual Regulated DC Power Supply\n7. CRO (30MHz)\n8. Function Generator ( 2MHz & 10MHz)\n9. Frequency Counter\n10. Decade Resistance Box\n11. Decade Capacitance Box\n12. Decade Inductance Box\n13. Linear and Digital IC Tester/span>\n14. LCR Meter\n15. Softwares-Multisim, P-Spice, Proteus\nANALOG & DIGITAL COMMUNICATIONS LAB\nWe live in an age where various forms of electronic communication are rapidly expanding and the need for new engineering graduates who are prepared to innovate, create, and work with these systems is evident. The communications lab presently serves to give the ECE students a laboratory experience in basic electronic communications systems.\nThe concepts of all type of modulation & demodulation can be studied. The recent communication techniques can be demonstrated with available equipments. Students conduct experiments in a communication lab where they become acquainted with oscilloscopes, signal generator, spectrum analyzers and RF Generators. Measurement of common signals such as sinusoids and periodic square waves are conducted in both the time and frequency domain. The training and experience that ECE students gain in this laboratory enhance their understanding of analog communication systems. This lab has highly advanced digital storage oscilloscopes and spectrum analyzer.\n1 analog signal sampling and reconstructing unit\n2 pulse amplitude modulation and demodulation unit\n3 pulse width modulation\n4 pulse position modulation\n5 Time Division Multiplexer and Demultiplexer trainer kit\n6 AM/FM modulation and demodulation\n7 Spectrum Analyzer\n8 DSB/SSB AM Transmitter\n9 DSB/SSB AM Receiver\n10 Frequency Division Multiplexer and Demultiplexer\n11 CRO (30 MHz)\n12 Digital Storage CRO (25 MHz)\n13 Computers, Function Generator\n14 RF Signal Generator\n15 Frequency Counter\nBASIC SIMULATION LAB\nThis laboratory caters for the growing requirements of the graduate students of the college. It is connected with the College LAN and is used for a wide variety of applications.It also provides support for parallel and distributed programming. It is equipped with 30 latest computers and remains busy during all working days.\nThe aim of this laboratory is to provide required computing and simulations facilities to the undergraduate students in order to meet their requirements of computer engineering profession. The main emphasis is to do the project work on designing electronics and digital circuits using latest application packages such as MATLAB, PSPICE, and other engineering packages which are heavily used by the undergraduate students.\nDIGITAL SIGNAL PROCESSING LAB\nDigital Signal Processing (DSP) is concerned with the representation of signals as a sequence of numbers and the operations carried out on the signals to extract specific information contained in them. The objective of the laboratory is to enable the students simulate and experiment with digital signals and systems and apply the theory they have studied in DSP courses. Students can implement digital signal processing algorithms using different computational platforms and DSP tools. They can critically analyze the behavior of their implementation, and observe the specific limitations inherent to the computational platform and tools.\nThe laboratory combines both hardware and software facilities. The DSP lab is equipped with 30 sets of personal computers; Texas Instruments 10 DSP cards (TMS320C6713).The software includes Code Composer Studio, MATLAB etc.\nMICROPROCESSORS & MICRCONTROLLERS LAB\nA comprehensive undergraduate engineering program must provide opportunities for the application of theoretical concepts to the solution of realistic engineering problems. Advances in digital concepts will be studied in the subject of Microprocessors & Microcontrollers. This lab will be enabling the undergraduate students to work with various microprocessors & microcontrollers. Laying a strong foundation for electronic engineers, this lab makes the students to understand the fundamentals of interfacing, of microprocessors and microcontrollers with input, output devices. This Lab is where our students gain practical experience in the use of basic hardware components. Through experiments, students become familiar with 8086 & 8088 microprocessors and also with 8051 microcontrollers.\n1. 8086 Microprocessors\n2. 8051 Microcontrollers\n3. Analog to Digital Converter interfacing kits\n4. Digital to Analog Converter interfacing kits\n5. Stepper motor control interfacing kit\n6. Personal Computers\nDIGITAL & ANALOG IC APPLICATIONS LAB\nA comprehensive undergraduate engineering program must provide opportunities for the application of theoretical concepts to the solution of realistic engineering problems. As analog concepts are integrated into the undergraduate engineering curriculum, this lab will enable them to work with analog & digital IC’S. Laying a strong foundation for electronic engineers this lab makes the students understand the fundamentals of linear IC’s. This Lab is where our students gain practical experience in the use of basic hardware components. Through experiments, students become familiar with IC 555 timer and its applications, voltage regulators using various IC’s, IC 741 operational amplifier and its various applications like adder, subtractor, comparator, integrator, differentiator , waveform generators and filters.\n1. Oscilloscopes, Function Generators\n2. Analog IC Testers\n3. Digital IC Testers\n4. Linear & Digital Trainer Kits\n5. Ammeters, Voltmeters & Multimeters\n6. Decade Resistance, Inductance & Capacitance Boxes\n7. Dual Regulated Power Supply\n8. Personal Computers\nE-CAD AND VLSI LAB\nVLSI is an assembly of millions of transistors on a single chip that works flawlessly to realize miracles as varied multimedia, mobile communication etc. The VLSI design laboratory is established with the aim of conducting research in various aspects of the ever growing field of Very Large Scale Integration (VLSI) and establishing links between industrial companies.This lab provides basic and advanced facilities for UG coursework related experiments, in the area of device modeling, simulation and various aspects of advanced VLSI design.\nThe lab also has a very rich wealth of state-of-art systems and tools for design and testing which includes Hardware Facilities, EDA tools and Softw are’s. While retaining the salient features of Microelectronics stream, this program includes new lecture and laboratory based experiments specially designed to cater to the needs of the industry.\nMICROWAVE ENGINEERING LAB\nWe live in an age where various forms of electronic communication are rapidly expanding and the need for new engineering graduates who are prepared to innovate, create, and work with these systems is evident. The microwave engineering and digital communications lab presently serves to give the ECE students a laboratory experience in basic electronic communications systems.\nThe concepts of all type of modulation & demodulation can be studied. The recent communication techniques can be demonstrated with available equipments. Students conduct experiments in a microwave engineering & digital communication lab where they become acquainted with oscilloscopes, signal generators and spectrum analyzers. Measurement of common signals such as sinusoids and periodic square waves are conducted in both the time and frequency domain. The training and experience that ECE students gain in this laboratory enhance their understanding of digital communication systems.In this Lab students are given hands-on experience on setting up the microwave bench for studying the characteristics of microwave sources, scattering parameters of microwave components and radiation pattern of microwave antennas. This Lab fills the gap between theory and experimental techniques. Students will also get exposure to the use of microwave test equipment for making measurements of frequency, VSWR, attenuation, S-parameters, impedance and guide wavelength.\n1. Microwave bench\n2. Klystron power supply\n3. VSWR meters\n4. Fixed attenuator\n5. Directional coupler\n6. Magic Tee\n7. E-plane tee\n8. H-plane tee\n9. Circulator\n10. Antenna parameter measurement Trainer\nEMBEDDED SYSTEMS LAB\nThe Division of Embedded System Lab was started in the year 2013 for Post-Graduate course in M.Tech – VLSI and Embedded Systems. This course being offered for Full-Time to encourage fresh and practicing engineers to enhance their professional skill in this field. Our vision is to set up Research facilities with lab infrastructure and manpower to create exposure and proficiency in Embedded system by providing training in all domains of embedded system with ARM 7 kits, VLSI with Cadence tool and FPGA/CPLD hardware kits.\nThe syllabus is focusing on various areas like Interfacing 8 bit LED and Switch interface, implement buzzer interface on IDE environment, demonstrate SD-MMC card interface, application which creates tasks and sets the time slice, interfacing of basic audio processing on IDE environment.\nDIGITAL SYSTEM DESIGN LAB\nObjectives of the DSD Lab are :-\n1. To understand common forms of number representation in logic circuits.\n2. To learn basic techniques for the design of digital circuits and fundamental concepts used in the design of digital systems.\n3. To understand the concepts of combinational logic circuits and sequential circuits.\n4. To understand the Realization of Logic Gates Using Diodes & Transistors.\nThis lab drives the students to emphasize on digital Circuits. This lab also develops keen interest in digital circuit designing. Prior to this designing part, students are supposed to analyze the digital logic families and design of various circuits & systems by using these logic families.\n1. Digital IC Trainer with built-in clock generator and I/O ports (18 No’s).\n2. 30 to 40 varieties of 74 series TTL Integrated Circuit Components like IC 7483, 7485, 74180, 7411, 7476, 7400, 7402, 7404, 7406, IC 7408, 7432, 7486.\n3. Jumpers, Connectors.\n4. Breadboards\nDATA COMMUNICATION & NETWORKS LAB\nThis lab's main objective is to provide students with an overview of the concepts and fundamentals of data communication and computer networks. Topics to be covered include: data communication concepts and techniques in layered network architecture, error detection and correction mechanisms in Data Link layer, multiple access protocols, ip addressing, routing in Network layer, different routing protocols, concepts of process to process delivery in Transport layer, congestion control techniques, different Application layer protocols and some modern techniques of communication.\nSoftware Description: Network Simulator (NS2) is an open-source simulation tool that runs on Linux. It is a discrete event simulator targeted at networking research and provides substantial support for simulation of routing, multicast protocols and IP protocols, such as UDP, TCP, RTP and SRM over wired and wireless (local and satellite) networks.",
+    "images": [
+        {
+            "url": "https://nnrg.edu.in/images/nnrg-logo-2025.jpeg",
+            "alt": "nnrg header logo",
+            "title": "",
+            "caption": "",
+            "width": "",
+            "height": "",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_0001_nnrg-logo-2025.jpeg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/banners/labece.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "1920",
+            "height": "278",
+            "section": "",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3089_labece.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/ElectronicDevicesandCircuitsLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "ELECTRONIC DEVICES & CIRCUITS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3090_electronicdevicesandcircuitslab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/ElectronicCircuitsandPulseCircuitsLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "ELECTRONIC CIRCUITS ANALYSIS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3091_electroniccircuitsandpulsecircuitslab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/AnalogCommunicationLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "ANALOG & DIGITAL COMMUNICATIONS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3092_analogcommunicationlab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/BasicSimulationLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "BASIC SIMULATION LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3093_basicsimulationlab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/dspBSLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "DIGITAL SIGNAL PROCESSING LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3094_dspbslab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/MicroprocessorMicrocontrollerLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "MICROPROCESSORS & MICRCONTROLLERS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3095_microprocessormicrocontrollerlab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/ElectronicCircuitsPulseCircuits.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "DIGITAL & ANALOG IC APPLICATIONS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3096_electroniccircuitspulsecircuits.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/RDVLSILab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "E-CAD AND VLSI LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3097_rdvlsilab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/microwaveengineeringLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "MICROWAVE ENGINEERING LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3098_microwaveengineeringlab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/EmbeddedSystemsLab.jpg",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "EMBEDDED SYSTEMS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3099_embeddedsystemslab.jpg",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/DSDL.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "DIGITAL SYSTEM DESIGN LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3100_dsdl.png",
+            "download_status": "downloaded"
+        },
+        {
+            "url": "https://nnrg.edu.in/images/ece/labs/DCNLAB.png",
+            "alt": "",
+            "title": "",
+            "caption": "",
+            "width": "100%",
+            "height": "100%",
+            "section": "DATA COMMUNICATION & NETWORKS LAB",
+            "local_path": "/home/karthikeya/Downloads/nnrg-campus-navigator/backend/app/data/images/img_3101_dcnlab.png",
+            "download_status": "downloaded"
+        }
+    ],
+    "tables": [
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "This is our busiest set of laboratories, in terms of utilization. This is the main lab where basic experiments like device characteristics and basic analog circuits are held. This lab is sufficient to hold a number of experiments suitable for giving students enough exposure to enable them, to easily adopt experiments in more advanced laboratories in the department. All basic electronic devices and their characteristics & applications can be studied. Using these devices the small electronic circuits can de designed, constructed and verified. In order to introduce the students with basic components of electronics this lab is furnished with analog & digital storage Oscilloscopes, function generators and digital multi-meters. Students can perform experiments on P-N junction diode, Zener Diode, rectifiers, filters, transistor biasing and their characteristics in different modes, UJT characteristics, FETs characteristics, CE& CC amplifier, FET amplifier."
+                ],
+                [
+                    "Major Equipment",
+                    "1. Ammeters 2. Digital Multi-meter 3. Dual Regulated Power Supply 4. Cathode Ray Oscilloscope (30 MHz) 5. Function Generator 6. Decade Resistance Box 7. Decade Capacitance Box 8. Decade Inductance Box 9. Digital IC Trainer Kit 10. CRO Probes"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "This Lab familiarize the students with the fundamentals of analog electronics. This Lab is equipped with a wide range of devices, which helps the students to undergo intensive training and provides a deep insight into the world of electronics. This lab provides a skeleton of applied electronics. In this lab, experiments for Electronic Circuits & Pulse Circuits are carried out. Electronic Circuits & Pulse Circuit experiments are designed to understand the working principles of the Linear & Non- Linear behavior of semiconductor components. It also gives the basic idea for the analysis and design of electronic circuits like clipper, clamper, amplifiers, oscillators, multi vibrators, etc."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1. Bread Boards 2. Cathode Ray Oscilloscope(20 MHz & 30 MHz) 3. Voltmeters 4. Ammeters 5. Digital Multimeter 6. Dual Regulated DC Power Supply 7. CRO (30MHz) 8. Function Generator ( 2MHz & 10MHz) 9. Frequency Counter 10. Decade Resistance Box 11. Decade Capacitance Box 12. Decade Inductance Box 13. Linear and Digital IC Tester/span> 14. LCR Meter 15. Softwares-Multisim, P-Spice, Proteus"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "We live in an age where various forms of electronic communication are rapidly expanding and the need for new engineering graduates who are prepared to innovate, create, and work with these systems is evident. The communications lab presently serves to give the ECE students a laboratory experience in basic electronic communications systems. The concepts of all type of modulation & demodulation can be studied. The recent communication techniques can be demonstrated with available equipments. Students conduct experiments in a communication lab where they become acquainted with oscilloscopes, signal generator, spectrum analyzers and RF Generators. Measurement of common signals such as sinusoids and periodic square waves are conducted in both the time and frequency domain. The training and experience that ECE students gain in this laboratory enhance their understanding of analog communication systems. This lab has highly advanced digital storage oscilloscopes and spectrum analyzer."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1 analog signal sampling and reconstructing unit 2 pulse amplitude modulation and demodulation unit 3 pulse width modulation 4 pulse position modulation 5 Time Division Multiplexer and Demultiplexer trainer kit 6 AM/FM modulation and demodulation 7 Spectrum Analyzer 8 DSB/SSB AM Transmitter 9 DSB/SSB AM Receiver 10 Frequency Division Multiplexer and Demultiplexer 11 CRO (30 MHz) 12 Digital Storage CRO (25 MHz) 13 Computers, Function Generator 14 RF Signal Generator 15 Frequency Counter"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "This laboratory caters for the growing requirements of the graduate students of the college. It is connected with the College LAN and is used for a wide variety of applications.It also provides support for parallel and distributed programming. It is equipped with 30 latest computers and remains busy during all working days. The aim of this laboratory is to provide required computing and simulations facilities to the undergraduate students in order to meet their requirements of computer engineering profession. The main emphasis is to do the project work on designing electronics and digital circuits using latest application packages such as MATLAB, PSPICE, and other engineering packages which are heavily used by the undergraduate students."
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "Digital Signal Processing (DSP) is concerned with the representation of signals as a sequence of numbers and the operations carried out on the signals to extract specific information contained in them. The objective of the laboratory is to enable the students simulate and experiment with digital signals and systems and apply the theory they have studied in DSP courses. Students can implement digital signal processing algorithms using different computational platforms and DSP tools. They can critically analyze the behavior of their implementation, and observe the specific limitations inherent to the computational platform and tools. The laboratory combines both hardware and software facilities. The DSP lab is equipped with 30 sets of personal computers; Texas Instruments 10 DSP cards (TMS320C6713).The software includes Code Composer Studio, MATLAB etc."
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "A comprehensive undergraduate engineering program must provide opportunities for the application of theoretical concepts to the solution of realistic engineering problems. Advances in digital concepts will be studied in the subject of Microprocessors & Microcontrollers. This lab will be enabling the undergraduate students to work with various microprocessors & microcontrollers. Laying a strong foundation for electronic engineers, this lab makes the students to understand the fundamentals of interfacing, of microprocessors and microcontrollers with input, output devices. This Lab is where our students gain practical experience in the use of basic hardware components. Through experiments, students become familiar with 8086 & 8088 microprocessors and also with 8051 microcontrollers."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1. 8086 Microprocessors 2. 8051 Microcontrollers 3. Analog to Digital Converter interfacing kits 4. Digital to Analog Converter interfacing kits 5. Stepper motor control interfacing kit 6. Personal Computers"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "A comprehensive undergraduate engineering program must provide opportunities for the application of theoretical concepts to the solution of realistic engineering problems. As analog concepts are integrated into the undergraduate engineering curriculum, this lab will enable them to work with analog & digital IC’S. Laying a strong foundation for electronic engineers this lab makes the students understand the fundamentals of linear IC’s. This Lab is where our students gain practical experience in the use of basic hardware components. Through experiments, students become familiar with IC 555 timer and its applications, voltage regulators using various IC’s, IC 741 operational amplifier and its various applications like adder, subtractor, comparator, integrator, differentiator , waveform generators and filters."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1. Oscilloscopes, Function Generators 2. Analog IC Testers 3. Digital IC Testers 4. Linear & Digital Trainer Kits 5. Ammeters, Voltmeters & Multimeters 6. Decade Resistance, Inductance & Capacitance Boxes 7. Dual Regulated Power Supply 8. Personal Computers"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "VLSI is an assembly of millions of transistors on a single chip that works flawlessly to realize miracles as varied multimedia, mobile communication etc. The VLSI design laboratory is established with the aim of conducting research in various aspects of the ever growing field of Very Large Scale Integration (VLSI) and establishing links between industrial companies.This lab provides basic and advanced facilities for UG coursework related experiments, in the area of device modeling, simulation and various aspects of advanced VLSI design. The lab also has a very rich wealth of state-of-art systems and tools for design and testing which includes Hardware Facilities, EDA tools and Softw are’s. While retaining the salient features of Microelectronics stream, this program includes new lecture and laboratory based experiments specially designed to cater to the needs of the industry."
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "We live in an age where various forms of electronic communication are rapidly expanding and the need for new engineering graduates who are prepared to innovate, create, and work with these systems is evident. The microwave engineering and digital communications lab presently serves to give the ECE students a laboratory experience in basic electronic communications systems. The concepts of all type of modulation & demodulation can be studied. The recent communication techniques can be demonstrated with available equipments. Students conduct experiments in a microwave engineering & digital communication lab where they become acquainted with oscilloscopes, signal generators and spectrum analyzers. Measurement of common signals such as sinusoids and periodic square waves are conducted in both the time and frequency domain. The training and experience that ECE students gain in this laboratory enhance their understanding of digital communication systems.In this Lab students are given hands-on experience on setting up the microwave bench for studying the characteristics of microwave sources, scattering parameters of microwave components and radiation pattern of microwave antennas. This Lab fills the gap between theory and experimental techniques. Students will also get exposure to the use of microwave test equipment for making measurements of frequency, VSWR, attenuation, S-parameters, impedance and guide wavelength."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1. Microwave bench 2. Klystron power supply 3. VSWR meters 4. Fixed attenuator 5. Directional coupler 6. Magic Tee 7. E-plane tee 8. H-plane tee 9. Circulator 10. Antenna parameter measurement Trainer"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "The Division of Embedded System Lab was started in the year 2013 for Post-Graduate course in M.Tech – VLSI and Embedded Systems. This course being offered for Full-Time to encourage fresh and practicing engineers to enhance their professional skill in this field. Our vision is to set up Research facilities with lab infrastructure and manpower to create exposure and proficiency in Embedded system by providing training in all domains of embedded system with ARM 7 kits, VLSI with Cadence tool and FPGA/CPLD hardware kits. The syllabus is focusing on various areas like Interfacing 8 bit LED and Switch interface, implement buzzer interface on IDE environment, demonstrate SD-MMC card interface, application which creates tasks and sets the time slice, interfacing of basic audio processing on IDE environment."
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "Objectives of the DSD Lab are :- 1. To understand common forms of number representation in logic circuits. 2. To learn basic techniques for the design of digital circuits and fundamental concepts used in the design of digital systems. 3. To understand the concepts of combinational logic circuits and sequential circuits. 4. To understand the Realization of Logic Gates Using Diodes & Transistors.\n\nThis lab drives the students to emphasize on digital Circuits. This lab also develops keen interest in digital circuit designing. Prior to this designing part, students are supposed to analyze the digital logic families and design of various circuits & systems by using these logic families."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "1. Digital IC Trainer with built-in clock generator and I/O ports (18 No’s). 2. 30 to 40 varieties of 74 series TTL Integrated Circuit Components like IC 7483, 7485, 74180, 7411, 7476, 7400, 7402, 7404, 7406, IC 7408, 7432, 7486. 3. Jumpers, Connectors. 4. Breadboards"
+                ]
+            ]
+        },
+        {
+            "caption": "",
+            "headers": [],
+            "rows": [
+                [
+                    "OBJECTIVE",
+                    "This lab's main objective is to provide students with an overview of the concepts and fundamentals of data communication and computer networks. Topics to be covered include: data communication concepts and techniques in layered network architecture, error detection and correction mechanisms in Data Link layer, multiple access protocols, ip addressing, routing in Network layer, different routing protocols, concepts of process to process delivery in Transport layer, congestion control techniques, different Application layer protocols and some modern techniques of communication."
+                ],
+                [
+                    "MAJOR EQUIPMENT",
+                    "Software Description: Network Simulator (NS2) is an open-source simulation tool that runs on Linux. It is a discrete event simulator targeted at networking research and provides substantial support for simulation of routing, multicast protocols and IP protocols, such as UDP, TCP, RTP and SRM over wired and wireless (local and satellite) networks."
+                ]
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "ACADEMIC PLAN",
+            "url": "https://nnrg.edu.in/PDF/26-27 ECE Sem-I Academic Plan and Calender.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/ece/ECE 2026-27 Sem I COS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/21_25_ATTAINMENTS.pdf",
+            "extension": ".pdf"
+        },
+        {
+            "text": "STUDENTS ROLL LIST",
+            "url": "https://nnrg.edu.in/PDF/events/ECE/ECE STUDENTS ROLL LIST.pdf",
+            "extension": ".pdf"
+        }
+    ],
+    "contact_info": {
+        "emails": [],
+        "phones": [],
+        "social_links": []
+    },
+    "meta": {
+        "description": "",
+        "keywords": "",
+        "og_title": "",
+        "og_description": "",
+        "og_image": "",
+        "canonical": "https://nnrg.edu.in/ecelabs.php",
+        "last_modified": ""
+    },
+    "links": [
+        {
+            "text": "",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "Home",
+            "url": "https://nnrg.edu.in/"
+        },
+        {
+            "text": "About NNRG",
+            "url": "https://nnrg.edu.in/about-us.php"
+        },
+        {
+            "text": "Vision, Mission, Core Values & HALLMARKS",
+            "url": "https://nnrg.edu.in/vision-and-mission.php"
+        },
+        {
+            "text": "Chairman's Desk",
+            "url": "https://nnrg.edu.in/chairman-desk.php"
+        },
+        {
+            "text": "Director's Desk",
+            "url": "https://nnrg.edu.in/director-desk.php"
+        },
+        {
+            "text": "Dean's Desk",
+            "url": "https://nnrg.edu.in/deans-desk.php"
+        },
+        {
+            "text": "Approvals / Affiliations",
+            "url": "https://nnrg.edu.in/affiliations.php"
+        },
+        {
+            "text": "UGC",
+            "url": "https://nnrg.edu.in/approvals-ugc.php"
+        },
+        {
+            "text": "AICTE",
+            "url": "https://nnrg.edu.in/approvals-aicte.php"
+        },
+        {
+            "text": "PCI",
+            "url": "https://nnrg.edu.in/approvals-pci.php"
+        },
+        {
+            "text": "JNTUH",
+            "url": "https://nnrg.edu.in/affiliations-jntuh.php"
+        },
+        {
+            "text": "mandatory disclosure",
+            "url": "https://nnrg.edu.in/PDF/Mandatory_Disclosure_NNRG_UP.pdf"
+        },
+        {
+            "text": "NBA",
+            "url": "https://nnrg.edu.in/PDF/NBA_Accreditation_Updated.pdf"
+        },
+        {
+            "text": "Certification",
+            "url": "https://nnrg.edu.in/PDF/nnrg_NAAC_Accreditation_Certificate.pdf"
+        },
+        {
+            "text": "GOVERNING BODY",
+            "url": "https://nnrg.edu.in/PDF/GOVERNING-BODY-COMMITTEE-NNRG-2025-26.pdf"
+        },
+        {
+            "text": "Budget",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "2024-25",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2024_25.pdf"
+        },
+        {
+            "text": "2023-24",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2023-24.pdf"
+        },
+        {
+            "text": "2022-23",
+            "url": "https://nnrg.edu.in/PDF/ITR_ 2022-23.pdf"
+        },
+        {
+            "text": "Organizational Chart",
+            "url": "https://nnrg.edu.in/images/organization-chart.png"
+        },
+        {
+            "text": "ACADEMIC COUNCIL",
+            "url": "https://nnrg.edu.in/PDF/committies/12_INSTITUTION_ACADEMIC_COUNCIL.pdf"
+        },
+        {
+            "text": "Courses Offered",
+            "url": "https://nnrg.edu.in/courses-offered.php"
+        },
+        {
+            "text": "Admission Process",
+            "url": "https://nnrg.edu.in/admission-process.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admission-fee-structure.php"
+        },
+        {
+            "text": "Academic Calendars",
+            "url": "https://nnrg.edu.in/academic-calendars.php"
+        },
+        {
+            "text": "Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "About Examination Cell",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        },
+        {
+            "text": "Time Tables",
+            "url": "https://nnrg.edu.in/exam-time-tables.php"
+        },
+        {
+            "text": "Results",
+            "url": "https://nnrg.edu.in/exam-results.php"
+        },
+        {
+            "text": "B.Tech & B.Pharm",
+            "url": "https://nnrg.edu.in/PDF/I B.Tech-B.Pharm I SEM Examination Notification.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/I MBA I SEM  Examination Notification.pdf"
+        },
+        {
+            "text": "Terms and Conditions",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-downloads.php"
+        },
+        {
+            "text": "Academic Regulations",
+            "url": "https://nnrg.edu.in/rules-and-regulations.php"
+        },
+        {
+            "text": "Committees",
+            "url": "https://nnrg.edu.in/committees.php"
+        },
+        {
+            "text": "School of Engineering",
+            "url": "https://nnrg.edu.in/school-of-engineering.php"
+        },
+        {
+            "text": "CSE",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "CSE(AI&ML)",
+            "url": "https://nnrg.edu.in/artificial-intelligence-and-machine-learning.php"
+        },
+        {
+            "text": "CSE(DS)",
+            "url": "https://nnrg.edu.in/data-science.php"
+        },
+        {
+            "text": "ECE",
+            "url": "https://nnrg.edu.in/electronics-and-communication-engineering.php"
+        },
+        {
+            "text": "MECHANICAL",
+            "url": "https://nnrg.edu.in/mechanical-engineering.php"
+        },
+        {
+            "text": "CIVIL",
+            "url": "https://nnrg.edu.in/civil-engineering.php"
+        },
+        {
+            "text": "EEE",
+            "url": "https://nnrg.edu.in/electrical-and-electronics-engineering.php"
+        },
+        {
+            "text": "IT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "H&S",
+            "url": "https://nnrg.edu.in/humanities-and-sciences.php"
+        },
+        {
+            "text": "School of Pharmacy",
+            "url": "https://nnrg.edu.in/school-of-pharmacy.php"
+        },
+        {
+            "text": "School of Management Sciences",
+            "url": "https://nnrg.edu.in/school-of-management-sciences.php"
+        },
+        {
+            "text": "NPTEL Local Chapter",
+            "url": "https://nptel.ac.in/LocalChapter/statistics/421/"
+        },
+        {
+            "text": "CENTRAL LIBRARY",
+            "url": "https://nnrg.edu.in/central-library.php"
+        },
+        {
+            "text": "DIGITAL LIBRARY",
+            "url": "https://nnrg.edu.in/digital-library.php"
+        },
+        {
+            "text": "SEMINAR HALL",
+            "url": "https://nnrg.edu.in/seminar-hall.php"
+        },
+        {
+            "text": "INTERNET FACILITY",
+            "url": "https://nnrg.edu.in/internet-facility.php"
+        },
+        {
+            "text": "SPORTS & GAMES",
+            "url": "https://nnrg.edu.in/sports-and-games.php"
+        },
+        {
+            "text": "GIRLS HOSTEL",
+            "url": "https://nnrg.edu.in/girls-hostel.php"
+        },
+        {
+            "text": "SERVICE RULES & CODE OF CONDUCT",
+            "url": "https://nnrg.edu.in/PDF/Service Rules&CodeofConduct.pdf"
+        },
+        {
+            "text": "HANDBOOK",
+            "url": "https://nnrg.edu.in/PDF/humanvaluesandprofessionalethics.pdf"
+        },
+        {
+            "text": "REPORT",
+            "url": "https://nnrg.edu.in/PDF/report.pdf"
+        },
+        {
+            "text": "COURSE CONTENT AND STRUCTURE",
+            "url": "https://nnrg.edu.in/PDF/course content and course structure.pdf"
+        },
+        {
+            "text": "PROFESSIONAL CODE",
+            "url": "https://innovate.mygov.in/wp-content/uploads/2019/06/mygov15596510111.pdf"
+        },
+        {
+            "text": "Anti-Ragging Cell",
+            "url": "https://nnrg.edu.in/anti-ragging-cell.php"
+        },
+        {
+            "text": "Transportation",
+            "url": "https://nnrg.edu.in/transportation.php"
+        },
+        {
+            "text": "Cafeteria",
+            "url": "https://nnrg.edu.in/cafeteria.php"
+        },
+        {
+            "text": "NCC",
+            "url": "https://nnrg.edu.in/national-cadet-crops.php"
+        },
+        {
+            "text": "NSS",
+            "url": "https://nnrg.edu.in/national-service-scheme.php"
+        },
+        {
+            "text": "CLUBS",
+            "url": "https://nnrg.edu.in/clubs.php"
+        },
+        {
+            "text": "Elite Gathering",
+            "url": "https://nnrg.edu.in/public-speaking-club.php"
+        },
+        {
+            "text": "student attributes facilitation",
+            "url": "https://nnrg.edu.in/PDF/studentattributesfacilitation.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/alumni.php"
+        },
+        {
+            "text": "Women Cell",
+            "url": "https://nnrg.edu.in/women-cell.php"
+        },
+        {
+            "text": "GRIEVANCE AND READDRESSAL CELL",
+            "url": "https://nnrg.edu.in/Grievance_and_Readdressalcell.php"
+        },
+        {
+            "text": "Grievances",
+            "url": "https://nnrg.edu.in/grievances/index.php"
+        },
+        {
+            "text": "SSS",
+            "url": "https://nnrg.edu.in/sss/index.php"
+        },
+        {
+            "text": "IT Policy",
+            "url": "https://nnrg.edu.in/PDF/NNRG-IT-Policy.pdf"
+        },
+        {
+            "text": "OMBUDSPERSON",
+            "url": "https://nnrg.edu.in/PDF/713Ombudsperson-Cir.pdf"
+        },
+        {
+            "text": "RTI",
+            "url": "https://nnrg.edu.in/rti.pdf"
+        },
+        {
+            "text": "E-Content Facility",
+            "url": "https://nnrg.edu.in/e-ContentFacility.php"
+        },
+        {
+            "text": "Placement Cell",
+            "url": "https://nnrg.edu.in/placement-cell.php"
+        },
+        {
+            "text": "Training & Placement Team",
+            "url": "https://nnrg.edu.in/training-and-placement.php"
+        },
+        {
+            "text": "Placement Records",
+            "url": "https://nnrg.edu.in/placement-records.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Task",
+            "url": "https://nnrg.edu.in/task.php"
+        },
+        {
+            "text": "About IQAC",
+            "url": "https://nnrg.edu.in/iqac.php"
+        },
+        {
+            "text": "Vision and Mission",
+            "url": "https://nnrg.edu.in/iqac-vision-and-mission.php"
+        },
+        {
+            "text": "Perspective Plan & Deployment",
+            "url": "https://nnrg.edu.in/PDF/iqac/perspectiveplandeployment.pdf"
+        },
+        {
+            "text": "Composition",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac-committe_26.pdf"
+        },
+        {
+            "text": "Initiations",
+            "url": "https://nnrg.edu.in/iqac-initiations.php"
+        },
+        {
+            "text": "BEST PRACTICES",
+            "url": "https://nnrg.edu.in/PDF/iqac/best_practices.pdf"
+        },
+        {
+            "text": "Maintanance Procedures",
+            "url": "https://nnrg.edu.in/PDF/iqac/maintanance_procedures.pdf"
+        },
+        {
+            "text": "2026 - 2027",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2026-27.pdf"
+        },
+        {
+            "text": "2025 - 2026",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2025-26.pdf"
+        },
+        {
+            "text": "2024 - 2025",
+            "url": "https://nnrg.edu.in/PDF/iqac/MOM 2024-25.pdf"
+        },
+        {
+            "text": "2023 - 2024",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2023-24.pdf"
+        },
+        {
+            "text": "2022 - 2023",
+            "url": "https://nnrg.edu.in/PDF/iqac/MoM 2022-23.pdf"
+        },
+        {
+            "text": "2020 - 2021",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2020-21.pdf"
+        },
+        {
+            "text": "2019 - 2020",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2019-20.pdf"
+        },
+        {
+            "text": "2018 - 2019",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2018-19.pdf"
+        },
+        {
+            "text": "2017 - 2018",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 2017-18.pdf"
+        },
+        {
+            "text": "2016 - 2017",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac 16-17.pdf"
+        },
+        {
+            "text": "2015 - 2016",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac15-16.pdf"
+        },
+        {
+            "text": "2014 - 2015",
+            "url": "https://nnrg.edu.in/PDF/iqac/iqac2014-15.pdf"
+        },
+        {
+            "text": "Feedback And Action Taken",
+            "url": "https://nnrg.edu.in/PDF/Feedback.pdf"
+        },
+        {
+            "text": "AQAR Data",
+            "url": "https://nnrg.edu.in/iqac-aqar.php"
+        },
+        {
+            "text": "Self Appraisal",
+            "url": "https://nnrg.edu.in/PDF/Self-Appraisal.pdf"
+        },
+        {
+            "text": "NAAC Peer Team RECOMMENDATIONS-2018",
+            "url": "https://nnrg.edu.in/PDF/NAAC-RECOMMENDATIONS2018.pdf"
+        },
+        {
+            "text": "Policies",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Policies.pdf"
+        },
+        {
+            "text": "Team",
+            "url": "https://nnrg.edu.in/PDF/committies/17_R&D_Cell.pdf"
+        },
+        {
+            "text": "Advisory Board",
+            "url": "https://nnrg.edu.in/PDF/R&I/Institute_R&D_Advisory_Committee.pdf"
+        },
+        {
+            "text": "Funding Agencies Pursuing PhD's Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Listoffundingagenciesn.pdf"
+        },
+        {
+            "text": "Pursuing PhD's",
+            "url": "https://nnrg.edu.in/PDF/R&I/FacultypursuingPhD.pdf"
+        },
+        {
+            "text": "Publicications",
+            "url": "https://nnrg.edu.in/PDF/R&I/Publications.pdf"
+        },
+        {
+            "text": "IIC Team",
+            "url": "https://nnrg.edu.in/PDF/iic/IIC-Members-2022-23.pdf"
+        },
+        {
+            "text": "Achievements",
+            "url": "https://nnrg.edu.in/iic-achievement.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iicevents.php"
+        },
+        {
+            "text": "About",
+            "url": "https://nnrg.edu.in/iiicabout.php"
+        },
+        {
+            "text": "Functions",
+            "url": "https://nnrg.edu.in/PDF/iiic/FUNCTIONS OF IIIC.pdf"
+        },
+        {
+            "text": "IIIC Team",
+            "url": "https://nnrg.edu.in/PDF/iiic/IIIC TEAM2024-25.pdf"
+        },
+        {
+            "text": "MoUs",
+            "url": "https://nnrg.edu.in/mous.php"
+        },
+        {
+            "text": "Internships",
+            "url": "https://nnrg.edu.in/iiicinternships.php"
+        },
+        {
+            "text": "Activities",
+            "url": "https://nnrg.edu.in/iiicevents.php"
+        },
+        {
+            "text": "ARIIA",
+            "url": "https://nnrg.edu.in/PDF/ARIIA/ARIIA_2021_Report.pdf"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/parent.php"
+        },
+        {
+            "text": "Teacher",
+            "url": "https://nnrg.edu.in/feedback/teacher.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student.php"
+        },
+        {
+            "text": "Student",
+            "url": "https://nnrg.edu.in/feedback/student-online-classes.php"
+        },
+        {
+            "text": "Alumni",
+            "url": "https://nnrg.edu.in/feedback/alumni-online-classes.php"
+        },
+        {
+            "text": "Employer",
+            "url": "https://nnrg.edu.in/feedback/employer-online-classes.php"
+        },
+        {
+            "text": "Parent",
+            "url": "https://nnrg.edu.in/feedback/online-class-parent.php"
+        },
+        {
+            "text": "StakeHolders-AICTE",
+            "url": "https://css.aicte-india.org/login"
+        },
+        {
+            "text": "Feedback Report",
+            "url": "https://nnrg.edu.in/PDF/FeedbackReport.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2026/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2025/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2024/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2023/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-OVERALL.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2022/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-Overall.pdf"
+        },
+        {
+            "text": "Engineering",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-ENGG.pdf"
+        },
+        {
+            "text": "Pharmacy",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-PHARMACY.pdf"
+        },
+        {
+            "text": "MBA",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NNRGNIRF-MBA.pdf"
+        },
+        {
+            "text": "Overall Score",
+            "url": "https://nnrg.edu.in/PDF/NIRF/2021/NIRF-SCORE2020-21.pdf"
+        },
+        {
+            "text": "events gallery",
+            "url": "https://nnrg.edu.in/events-gallery.php"
+        },
+        {
+            "text": "nnrg @ Media",
+            "url": "https://nnrg.edu.in/media-gallery.php"
+        },
+        {
+            "text": "NAAC",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "SSR",
+            "url": "https://nnrg.edu.in/PDF/NNRG-SSR.pdf"
+        },
+        {
+            "text": "Contact Us",
+            "url": "https://nnrg.edu.in/contact-us.php"
+        },
+        {
+            "text": "Route Map",
+            "url": "https://nnrg.edu.in/route-map.php"
+        },
+        {
+            "text": "About Hyderabad",
+            "url": "https://nnrg.edu.in/about-hyderabad.php"
+        },
+        {
+            "text": "About Telangana",
+            "url": "https://nnrg.edu.in/about-telangana.php"
+        },
+        {
+            "text": "FAQ’S",
+            "url": "https://nnrg.edu.in/FAQS.php"
+        },
+        {
+            "text": "Online Payement Policy",
+            "url": "https://nnrg.edu.in/PDF/ONLINE PAYMENT TERMS AND CONDITIONS.pdf"
+        },
+        {
+            "text": "Web Mail",
+            "url": "https://mail.hostinger.com/auth/login"
+        },
+        {
+            "text": "ERP",
+            "url": "https://nnrg.beessoftware.cloud/CloudilyaUnited"
+        },
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/eceaboutus.php"
+        },
+        {
+            "text": "VISION & MISSION",
+            "url": "https://nnrg.edu.in/ecevm.php"
+        },
+        {
+            "text": "PEOs, POs & PSOs",
+            "url": "https://nnrg.edu.in/eceobe.php"
+        },
+        {
+            "text": "BOARD OF STUDIES",
+            "url": "https://nnrg.edu.in/ecebos.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/ecesyllabus.php"
+        },
+        {
+            "text": "COURSE CONTENT",
+            "url": "https://nnrg.edu.in/ececoursecontent.php"
+        },
+        {
+            "text": "INNOVATIONS BY FACULTY IN TEACHING AND LEARNING",
+            "url": "https://nnrg.edu.in/eceiftl.php"
+        },
+        {
+            "text": "FEEDBACK",
+            "url": "https://nnrg.edu.in/ecefeedback.php"
+        },
+        {
+            "text": "ACADEMIC PLAN",
+            "url": "https://nnrg.edu.in/PDF/26-27 ECE Sem-I Academic Plan and Calender.pdf"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF/CO/ece/ECE 2026-27 Sem I COS.pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF/21_25_ATTAINMENTS.pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/eceheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/ecestaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/ecelabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/eceevents.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/ecefacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/ecestudentachievements.php"
+        },
+        {
+            "text": "FAQ'S",
+            "url": "https://nnrg.edu.in/ece-faq.php"
+        },
+        {
+            "text": "STUDENTS ROLL LIST",
+            "url": "https://nnrg.edu.in/PDF/events/ECE/ECE STUDENTS ROLL LIST.pdf"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/ecelabs.php",
+        "domain": "nnrg.edu.in",
+        "title": "ECE Dept Laboratories",
+        "word_count": 1969,
+        "character_count": 13424,
+        "reading_time_minutes": 10,
+        "heading_count": 12,
+        "link_count": 188,
+        "department": "ECE",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-12-27T07:44:49.391998"
+    },
+    "checksum": "3108e29f1c3e21c4546889291dab48052bdc5c010f3438de8846eafe81fda364",
+    "saved_at": "2026-12-27T07:49:32.560352+00:00"
+}

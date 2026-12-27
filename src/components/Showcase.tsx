@@ -8,23 +8,23 @@ const SHOWCASE_CARDS = [
   {
     title: "Industry-Focused Curriculum",
     desc: "Our curriculum is designed in collaboration with industry trends, combining strong theoretical foundations with hands-on projects. Students learn modern technologies that prepare them for the future of AI, Data Science, and intelligent computing.",
-    img: "/images/card1.png",
+    img: "/images/nnrg/gallery/academic_01.jpg",
     icon: Target,
     textColor: "text-brand-red",
     bgColor: "bg-brand-red/10"
   },
   {
     title: "Advanced Computing Labs",
-    desc: "Experience learning in cutting-edge laboratories equipped with over 400 Linux systems, high-performance computing resources, and specialized AI & Machine Learning environments that encourage experimentation and innovation.",
-    img: "/images/card2.png",
+    desc: "Experience learning in cutting-edge laboratories equipped with Linux and Windows systems, high-performance computing resources, and specialized AI & Machine Learning environments that encourage experimentation and innovation.",
+    img: "/images/nnrg/gallery/academic_02.jpg",
     icon: Monitor,
     textColor: "text-brand-blue",
     bgColor: "bg-brand-blue/10"
   },
   {
     title: "Research & Innovation",
-    desc: "Innovation is at the heart of our department. Students actively participate in research, hackathons, AI projects, robotics development, and technical competitions, transforming creative ideas into impactful solutions.",
-    img: "/images/card3.png",
+    desc: "Innovation is at the heart of our department. Students actively participate in research, Smart India Hackathon, MSME Idea Hackathon, robotics development, and technical competitions, transforming creative ideas into impactful solutions.",
+    img: "/images/nnrg/gallery/technical_09.jpeg",
     icon: Lightbulb,
     textColor: "text-brand-purple",
     bgColor: "bg-brand-purple/10"
@@ -32,15 +32,15 @@ const SHOWCASE_CARDS = [
   {
     title: "Expert Faculty & Mentorship",
     desc: "Learn from experienced faculty members who combine academic excellence with industry knowledge. Personalized mentorship, technical guidance, and continuous support help students grow both professionally and personally.",
-    img: "/images/card4.png",
+    img: "/images/nnrg/event-campus-connect.jpg",
     icon: Users,
     textColor: "text-indigo-600",
     bgColor: "bg-indigo-600/10"
   },
   {
     title: "Career & Placement Excellence",
-    desc: "From internships to campus placements, our Training & Placement Cell equips students with technical skills, interview preparation, and industry exposure, connecting them with leading recruiters and exciting career opportunities.",
-    img: "/images/card5.png",
+    desc: "From internships to campus placements, our Training & Placement Cell equips students with technical skills, interview preparation, and industry exposure, connecting them with leading recruiters like TCS, Infosys, and Sutherland.",
+    img: "/images/nnrg/event-alumni.jpg",
     icon: Briefcase,
     textColor: "text-emerald-600",
     bgColor: "bg-emerald-600/10"

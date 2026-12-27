@@ -2,18 +2,21 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
 
 
+def _normalize_domain(netloc: str) -> str:
+    domain = netloc.lower().strip()
+    if domain.startswith("www."):
+        domain = domain[4:]
+    return domain
+
+
 def extract_links(html: str, base_url: str):
     """
-    Extract all internal links from a webpage.
+    Extract all internal HTML page links from a webpage.
     """
-
     soup = BeautifulSoup(html, "html.parser")
-
     links = set()
+    base_domain = _normalize_domain(urlparse(base_url).netloc)
 
-    base_domain = urlparse(base_url).netloc
-
-    # File types to ignore
     ignore_extensions = (
         ".pdf",
         ".jpg",
@@ -22,6 +25,9 @@ def extract_links(html: str, base_url: str):
         ".gif",
         ".svg",
         ".webp",
+        ".bmp",
+        ".ico",
+        ".avif",
         ".zip",
         ".rar",
         ".doc",
@@ -38,35 +44,25 @@ def extract_links(html: str, base_url: str):
     )
 
     for tag in soup.find_all("a", href=True):
-
         href = tag["href"].strip()
+        if not href or href.startswith(("mailto:", "tel:", "javascript:", "#")):
+            continue
 
-        # Convert relative URL to absolute URL
-        full_url = urljoin(base_url, href)
-
-        # Normalize Windows-style slashes
-        full_url = full_url.replace("\\", "/")
-
+        full_url = urljoin(base_url, href).replace("\\", "/")
         parsed = urlparse(full_url)
 
-        # Ignore external websites
-        if parsed.netloc != base_domain:
+        if parsed.scheme not in ("http", "https"):
             continue
 
-        # Ignore anchors (#section)
-        if parsed.fragment:
+        if _normalize_domain(parsed.netloc) != base_domain:
             continue
 
-        # Remove query parameters and fragments
         clean_url = parsed._replace(query="", fragment="").geturl()
 
-        # Ignore files
         if clean_url.lower().endswith(ignore_extensions):
             continue
 
-        # Remove trailing slash
         clean_url = clean_url.rstrip("/")
-
         links.add(clean_url)
 
     return sorted(links)

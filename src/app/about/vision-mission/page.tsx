@@ -16,9 +16,12 @@ const values = [
 const peos = [
   "Graduates will have the ability to apply their knowledge of mathematics, science, and engineering to solve complex engineering problems.",
   "Graduates will demonstrate competency in their chosen career through continuous professional development and lifelong learning.",
-  "Graduates will effectively communicate ideas and work collaboratively in multidisciplinary teams.",
-  "Graduates will exhibit professional, ethical, and societal responsibility in their engineering practice.",
-  "Graduates will be capable of entrepreneurial and innovative thinking that contributes to economic growth.",
+  "Graduates will exhibit professional, ethical, and societal responsibility while working collaboratively in multidisciplinary teams.",
+];
+
+const psos = [
+  "Apply foundational knowledge of data science, statistics, and computing techniques to effectively analyze data and develop solutions for real-world problems.",
+  "Ability to develop and apply machine learning and data analytics models for intelligent decision-making in real-world applications.",
 ];
 
 export default function VisionMissionPage() {
@@ -55,10 +58,14 @@ export default function VisionMissionPage() {
             <div className="w-14 h-14 rounded-2xl bg-brand-blue/10 flex items-center justify-center mb-6">
               <Eye className="text-brand-blue" size={28} />
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Our Vision</h2>
-            <p className="text-gray-600 text-lg leading-relaxed">
-              To be a globally recognized institution of excellence, producing innovative, ethical, and socially responsible professionals who contribute significantly to the advancement of technology, business, and society.
-            </p>
+            <h2 className="text-2xl font-bold text-gray-900 mb-4 font-poppins">Our Vision</h2>
+            <blockquote className="border-l-4 border-brand-blue pl-5 py-3 bg-blue-50/50 rounded-r-2xl font-serif italic text-gray-800 text-xl leading-relaxed text-justify">
+              &ldquo;To be a premier institution ensuring globally competent and ethically strong professionals.&rdquo;
+            </blockquote>
+            <div className="mt-6 pt-5 border-t border-gray-100 text-sm text-gray-600 flex flex-wrap gap-2">
+              <span className="px-3 py-1 rounded-full bg-brand-blue/10 text-brand-blue font-semibold">Motto: &ldquo;Dream Big and Aim High&rdquo;</span>
+              <span className="px-3 py-1 rounded-full bg-gray-100 text-gray-700 font-medium">Discipline &bull; Hard Work &bull; Respect &amp; Values</span>
+            </div>
           </motion.div>
 
           {/* Mission */}
@@ -71,21 +78,21 @@ export default function VisionMissionPage() {
             <div className="w-14 h-14 rounded-2xl bg-brand-purple/10 flex items-center justify-center mb-6">
               <Target className="text-brand-purple" size={28} />
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-4">Our Mission</h2>
-            <ul className="space-y-3">
+            <h2 className="text-2xl font-bold text-gray-900 mb-4 font-poppins">Our Mission</h2>
+            <div className="space-y-3">
               {[
-                "To impart quality technical and management education through innovative teaching-learning methods.",
-                "To promote research, innovation, and entrepreneurship for societal development.",
-                "To establish strong industry-academia linkages for enhanced employability.",
-                "To inculcate ethical values, leadership skills, and a spirit of lifelong learning.",
-                "To create an inclusive, safe, and inspiring learning environment.",
+                "To provide higher education by refining the traditional methods of teaching to make globally competent professionals.",
+                "To impart quality education by providing the state of the art infrastructure and innovative research facilities.",
+                "To practise and promote high standards of professional ethics, transparency and accountability.",
               ].map((m, i) => (
-                <li key={i} className="flex gap-3 text-gray-600">
-                  <span className="w-6 h-6 rounded-full bg-brand-purple/20 text-brand-purple font-bold text-xs flex items-center justify-center flex-shrink-0 mt-0.5">{i + 1}</span>
-                  <span>{m}</span>
-                </li>
+                <div key={i} className="flex items-start gap-4 p-3.5 rounded-2xl bg-purple-50/40 border border-purple-100">
+                  <span className="px-2.5 py-1 rounded-full bg-gradient-to-br from-brand-purple to-brand-blue text-white font-bold text-xs flex-shrink-0 mt-0.5">
+                    M{i + 1}
+                  </span>
+                  <span className="text-gray-700 text-sm leading-relaxed text-justify">{m}</span>
+                </div>
               ))}
-            </ul>
+            </div>
           </motion.div>
         </div>
       </section>
@@ -117,29 +124,55 @@ export default function VisionMissionPage() {
         </div>
       </section>
 
-      {/* PEOs */}
+      {/* PEOs & PSOs */}
       <section className="bg-gray-50 py-20 px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">Program Educational Objectives (PEOs)</h2>
-            <p className="text-gray-500">Long-term goals that our graduates are expected to achieve after graduation.</p>
+        <div className="max-w-4xl mx-auto space-y-16">
+          <div>
+            <div className="text-center mb-10">
+              <h2 className="text-3xl font-bold text-gray-900 mb-3">Program Educational Objectives (PEOs)</h2>
+              <p className="text-gray-500">Three core long-term objectives our graduates achieve after graduation.</p>
+            </div>
+            <div className="space-y-4">
+              {peos.map((peo, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="flex items-center gap-5 bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
+                >
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-brand-blue to-brand-purple flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    PEO{i + 1}
+                  </div>
+                  <p className="text-gray-700 leading-relaxed text-justify">{peo}</p>
+                </motion.div>
+              ))}
+            </div>
           </div>
-          <div className="space-y-4">
-            {peos.map((peo, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.1 }}
-                className="flex gap-5 bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
-              >
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-brand-blue to-brand-purple flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
-                  PEO{i + 1}
-                </div>
-                <p className="text-gray-700 leading-relaxed">{peo}</p>
-              </motion.div>
-            ))}
+
+          <div>
+            <div className="text-center mb-10">
+              <h2 className="text-3xl font-bold text-gray-900 mb-3">Program Specific Outcomes (PSOs)</h2>
+              <p className="text-gray-500">Specialized competencies in Data Science, Machine Learning, and Analytics.</p>
+            </div>
+            <div className="space-y-4">
+              {psos.map((pso, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="flex items-center gap-5 bg-white rounded-2xl p-6 shadow-sm border border-gray-100"
+                >
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-brand-purple to-brand-red flex items-center justify-center text-white font-bold text-sm flex-shrink-0">
+                    PSO{i + 1}
+                  </div>
+                  <p className="text-gray-700 leading-relaxed text-justify">{pso}</p>
+                </motion.div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
